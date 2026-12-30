@@ -1,0 +1,60 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",9,128,0,6651,326150,04,013
+"Alameda County, California",6,245,0,13241,326150,06,001
+"Los Angeles County, California",21,467,0,30494,326150,06,037
+"Nevada County, California",3,9,0,248,326150,06,057
+"Orange County, California",18,599,0,41885,326150,06,059
+"Riverside County, California",3,260,0,16417,326150,06,065
+"San Bernardino County, California",9,322,0,18447,326150,06,071
+"San Diego County, California",5,38,0,2321,326150,06,073
+"Ventura County, California",3,27,0,1545,326150,06,111
+"Boulder County, Colorado",3,26,0,1103,326150,08,013
+"Denver County, Colorado",3,102,0,6723,326150,08,031
+"Northeastern Connecticut Planning Region, Connecticut",3,187,0,18518,326150,09,150
+"Broward County, Florida",5,29,0,1958,326150,12,011
+"Hillsborough County, Florida",3,114,0,5107,326150,12,057
+"Miami-Dade County, Florida",3,108,0,5911,326150,12,086
+"Orange County, Florida",3,59,0,4106,326150,12,095
+"Fulton County, Georgia",3,60,0,4506,326150,13,121
+"Whitfield County, Georgia",4,121,0,6244,326150,13,313
+"Cook County, Illinois",7,322,0,21245,326150,17,031
+"DuPage County, Illinois",3,271,0,21274,326150,17,043
+"Will County, Illinois",3,84,0,11842,326150,17,197
+"Winnebago County, Illinois",3,30,0,1383,326150,17,201
+"Elkhart County, Indiana",15,1705,0,88760,326150,18,039
+"Jefferson County, Kentucky",4,237,0,23390,326150,21,111
+"Essex County, Massachusetts",3,480,0,34160,326150,25,009
+"Middlesex County, Massachusetts",3,230,0,27170,326150,25,017
+"Worcester County, Massachusetts",4,233,0,12014,326150,25,027
+"Genesee County, Michigan",3,369,0,14543,326150,26,049
+"Kent County, Michigan",9,628,0,34513,326150,26,081
+"Oakland County, Michigan",6,157,0,9988,326150,26,125
+"Lee County, Mississippi",13,871,0,39079,326150,28,081
+"St. Louis County, Missouri",5,128,0,14106,326150,29,189
+"Bergen County, New Jersey",3,106,0,5644,326150,34,003
+"Union County, New Jersey",4,43,0,1555,326150,34,039
+"Doña Ana County, New Mexico",3,145,0,8169,326150,35,013
+"Catawba County, North Carolina",7,1050,0,45154,326150,37,035
+"Davidson County, North Carolina",3,19,0,633,326150,37,057
+"Guilford County, North Carolina",8,475,0,22997,326150,37,081
+"Iredell County, North Carolina",3,81,0,4981,326150,37,097
+"Randolph County, North Carolina",3,78,0,2083,326150,37,151
+"Butler County, Ohio",3,158,0,13594,326150,39,017
+"Hamilton County, Ohio",3,71,0,2674,326150,39,061
+"Summit County, Ohio",5,159,0,10207,326150,39,153
+"Tulsa County, Oklahoma",4,196,0,10378,326150,40,143
+"Washington County, Oregon",3,240,0,13113,326150,41,067
+"Bucks County, Pennsylvania",3,116,0,8692,326150,42,017
+"Luzerne County, Pennsylvania",3,171,0,11114,326150,42,079
+"Providence County, Rhode Island",4,86,0,4863,326150,44,007
+"Hamilton County, Tennessee",3,245,0,10432,326150,47,065
+"Rutherford County, Tennessee",3,169,0,9236,326150,47,149
+"Dallas County, Texas",13,313,0,18928,326150,48,113
+"El Paso County, Texas",3,147,0,6653,326150,48,141
+"Harris County, Texas",13,329,0,21024,326150,48,201
+"Tarrant County, Texas",6,335,0,31237,326150,48,439
+"Salt Lake County, Utah",5,78,0,3786,326150,49,035
+"Richmond city, Virginia",3,274,0,13820,326150,51,760
+"King County, Washington",3,77,0,3245,326150,53,033
+"Dane County, Wisconsin",3,210,0,16634,326150,55,025
+"Waukesha County, Wisconsin",4,32,0,2309,326150,55,133

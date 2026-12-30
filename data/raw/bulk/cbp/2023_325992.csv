@@ -1,0 +1,8 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Los Angeles County, California",7,45,0,2855,325992,06,037
+"San Diego County, California",4,12,0,1156,325992,06,073
+"Miami-Dade County, Florida",3,10,0,696,325992,12,086
+"Kings County, New York",4,25,0,915,325992,36,047
+"Monroe County, New York",3,1921,0,133071,325992,36,055
+"Cuyahoga County, Ohio",3,143,0,13876,325992,39,035
+"Tulsa County, Oklahoma",3,11,0,417,325992,40,143

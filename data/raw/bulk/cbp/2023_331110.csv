@@ -1,0 +1,30 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Jefferson County, Alabama",3,677,0,82092,331110,01,073
+"Mississippi County, Arkansas",4,2965,0,440303,331110,05,093
+"Los Angeles County, California",11,48,0,3094,331110,06,037
+"Orange County, California",3,6,0,502,331110,06,059
+"San Bernardino County, California",3,4,0,353,331110,06,071
+"San Diego County, California",3,8,0,360,331110,06,073
+"Pueblo County, Colorado",3,1174,0,108508,331110,08,101
+"Lake County, Indiana",4,7386,0,872817,331110,18,089
+"Porter County, Indiana",3,5211,0,571978,331110,18,127
+"Macomb County, Michigan",7,110,0,7986,331110,26,099
+"Oakland County, Michigan",3,149,0,10448,331110,26,125
+"Clark County, Nevada",3,14,0,1266,331110,32,003
+"Erie County, New York",3,143,0,13782,331110,36,029
+"Union County, North Carolina",4,1637,0,156875,331110,37,179
+"Cuyahoga County, Ohio",4,2158,0,278293,331110,39,035
+"Stark County, Ohio",6,1566,0,122188,331110,39,151
+"Allegheny County, Pennsylvania",6,4632,0,488104,331110,42,003
+"Berks County, Pennsylvania",3,2237,0,350777,331110,42,011
+"Butler County, Pennsylvania",3,1232,0,129690,331110,42,019
+"Cambria County, Pennsylvania",3,155,0,13241,331110,42,021
+"Chester County, Pennsylvania",3,828,0,82508,331110,42,029
+"Venango County, Pennsylvania",3,285,0,20006,331110,42,121
+"Westmoreland County, Pennsylvania",4,791,0,62576,331110,42,129
+"Shelby County, Tennessee",3,601,0,83680,331110,47,157
+"Dallas County, Texas",3,7,0,305,331110,48,113
+"Harris County, Texas",11,172,0,14520,331110,48,201
+"San Patricio County, Texas",3,1023,0,126299,331110,48,409
+"Bayamón Municipio, Puerto Rico",3,14,0,311,331110,72,021
+"Ponce Municipio, Puerto Rico",4,74,0,2025,331110,72,113

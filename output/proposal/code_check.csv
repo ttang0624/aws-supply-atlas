@@ -1,0 +1,238 @@
+node_id,node_name,system,code,official_description,expected_fit,baci_code
+facility,Hyperscale / AI datacenter campus,NAICS2022,518210,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",,
+ai_server,AI accelerator server (GPU / Trainium node),HS2022,847150,"Units of automatic data processing machines; processing units other than those of item no. 8471.41 or 8471.49, whether or not containing in the same housing one or two of the following types of unit: storage units, input units or output units",approximate,847150
+ai_server,AI accelerator server (GPU / Trainium node),NAICS2022,334111,Electronic Computer Manufacturing,approximate,
+gp_server,General-purpose CPU server,HS2022,847150,"Units of automatic data processing machines; processing units other than those of item no. 8471.41 or 8471.49, whether or not containing in the same housing one or two of the following types of unit: storage units, input units or output units",approximate,847150
+gp_server,General-purpose CPU server,NAICS2022,334111,Electronic Computer Manufacturing,approximate,
+storage_sys,Storage servers & arrays,HS2022,847170,Units of automatic data processing machines; storage units,approximate,847170
+storage_sys,Storage servers & arrays,NAICS2022,334112,Computer Storage Device Manufacturing,approximate,
+rack,Server racks & enclosures,HS2022,940320,"Furniture; metal, other than for office use",poor,940320
+rack,Server racks & enclosures,HS2022,732690,Iron or steel; articles n.e.c. in heading 7326,poor,732690
+rack,Server racks & enclosures,NAICS2022,332322,Sheet Metal Work Manufacturing,poor,
+server_psu,Server power supply / power shelf,HS2022,850440,Electrical static converters,poor,850440
+server_psu,Server power supply / power shelf,NAICS2022,335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing,poor,
+gpu,GPU / AI accelerator (packaged),HS2022,854231,"Electronic integrated circuits; processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",poor,854231
+gpu,GPU / AI accelerator (packaged),HS2022,847330,"Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471",poor,847330
+gpu,GPU / AI accelerator (packaged),NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+cpu,Server CPU,HS2022,854231,"Electronic integrated circuits; processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",poor,854231
+cpu,Server CPU,NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+hbm,High-bandwidth memory (HBM stacks),HS2022,854232,Electronic integrated circuits; memories,poor,854232
+hbm,High-bandwidth memory (HBM stacks),NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+dram,Server DRAM modules,HS2022,847330,"Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471",approximate,847330
+dram,Server DRAM modules,HS2022,854232,Electronic integrated circuits; memories,approximate,854232
+dram,Server DRAM modules,NAICS2022,334413,Semiconductor and Related Device Manufacturing,approximate,
+ssd,Solid-state drives / NAND flash,HS2022,852351,"Semiconductor media; solid-state non-volatile storage devices, whether or not recorded, excluding products of Chapter 37",approximate,852351
+ssd,Solid-state drives / NAND flash,HS2022,854232,Electronic integrated circuits; memories,approximate,854232
+ssd,Solid-state drives / NAND flash,NAICS2022,334112,Computer Storage Device Manufacturing,approximate,
+hdd,Hard disk drives,HS2022,847170,Units of automatic data processing machines; storage units,approximate,847170
+hdd,Hard disk drives,NAICS2022,334112,Computer Storage Device Manufacturing,approximate,
+pcba,Server motherboard / accelerator baseboard (assembled),HS2022,847330,"Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471",approximate,847330
+pcba,Server motherboard / accelerator baseboard (assembled),NAICS2022,334418,Printed Circuit Assembly (Electronic Assembly) Manufacturing,approximate,
+bare_pcb,Bare printed circuit board (high layer count),HS2022,853400,Circuits; printed,approximate,853400
+bare_pcb,Bare printed circuit board (high layer count),NAICS2022,334412,Bare Printed Circuit Board Manufacturing,approximate,
+ic_substrate,IC package substrate (ABF / BT),HS2022,853400,Circuits; printed,poor,853400
+ic_substrate,IC package substrate (ABF / BT),NAICS2022,334412,Bare Printed Circuit Board Manufacturing,poor,
+adv_pkg,Advanced packaging (2.5D / CoWoS-type),NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+logic_wafer,Leading-edge logic wafer fabrication (<=5nm),HS2022,854231,"Electronic integrated circuits; processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",poor,854231
+logic_wafer,Leading-edge logic wafer fabrication (<=5nm),NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+mem_wafer,DRAM / NAND wafer fabrication,HS2022,854232,Electronic integrated circuits; memories,poor,854232
+mem_wafer,DRAM / NAND wafer fabrication,NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+passives,Passive components (MLCC & tantalum capacitors & inductors),HS2022,853224,"Electrical capacitors; fixed, ceramic dielectric, multilayer",approximate,853224
+passives,Passive components (MLCC & tantalum capacitors & inductors),HS2022,853221,"Electrical capacitors; fixed, tantalum",approximate,853221
+passives,Passive components (MLCC & tantalum capacitors & inductors),HS2022,850450,Electrical inductors; n.e.c. in heading no. 8504,approximate,850450
+passives,Passive components (MLCC & tantalum capacitors & inductors),NAICS2022,334416,"Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing",approximate,
+connectors,High-speed board connectors,HS2022,853669,"Electrical apparatus; plugs and sockets, for a voltage not exceeding 1000 volts",approximate,853669
+connectors,High-speed board connectors,NAICS2022,334417,Electronic Connector Manufacturing,approximate,
+si_wafer,Prime polished silicon wafers (300mm),HS2022,381800,"Chemical elements; doped for use in electronics, in the form of discs, wafers or similar forms; chemical compounds doped for use in electronics",approximate,381800
+si_wafer,Prime polished silicon wafers (300mm),NAICS2022,334413,Semiconductor and Related Device Manufacturing,approximate,
+photoresist,Photoresists & lithography materials,HS2022,370790,"Photographic goods; chemical preparations other than sensitised emulsions, put up in measured portions or put up for retail sale in a form ready for use",poor,370790
+photoresist,Photoresists & lithography materials,NAICS2022,325992,"Photographic Film, Paper, Plate, Chemical, and Copy Toner Manufacturing",poor,
+wet_chem,High-purity process chemicals (HF / H2SO4 / H2O2),HS2022,281111,Hydrogen fluoride (hydrofluoric acid),approximate,281111
+wet_chem,High-purity process chemicals (HF / H2SO4 / H2O2),HS2022,280700,Sulphuric acid; oleum,approximate,280700
+wet_chem,High-purity process chemicals (HF / H2SO4 / H2O2),HS2022,284700,Hydrogen peroxide; whether or not solidified with urea,approximate,284700
+wet_chem,High-purity process chemicals (HF / H2SO4 / H2O2),NAICS2022,325180,Other Basic Inorganic Chemical Manufacturing,approximate,
+spec_gas,Electronic specialty gases (NF3 / WF6 / etc.),HS2022,281290,Halides and halide oxides of non-metals; excluding chloride,poor,281290
+spec_gas,Electronic specialty gases (NF3 / WF6 / etc.),HS2022,282619,Fluorides; other than of aluminium,poor,282619
+spec_gas,Electronic specialty gases (NF3 / WF6 / etc.),NAICS2022,325120,Industrial Gas Manufacturing,poor,
+fab_tools,Semiconductor fab equipment (lithography / deposition / etch),HS2022,848620,Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor devices or of electronic integrated circuits,approximate,848620
+fab_tools,Semiconductor fab equipment (lithography / deposition / etch),NAICS2022,333242,Semiconductor Machinery Manufacturing,approximate,
+abf_film,Build-up dielectric film,HS2022,392099,"Plastics; plates, sheets, film, foil and strip (not self-adhesive), of plastics n.e.c. in heading no. 3920, non-cellular and not reinforced, laminated, supported or similarly combined with other materials",poor,392099
+abf_film,Build-up dielectric film,NAICS2022,326113,Unlaminated Plastics Film and Sheet (except Packaging) Manufacturing,poor,
+ccl,Copper-clad laminate,HS2022,741021,"Copper; foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of refined copper",approximate,741021
+ccl,Copper-clad laminate,NAICS2022,326130,"Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing",approximate,
+cu_foil,Electrodeposited copper foil,HS2022,741011,"Copper; foil, not backed, of a thickness not exceeding 0.15mm, of refined copper",approximate,741011
+cu_foil,Electrodeposited copper foil,NAICS2022,331420,"Copper Rolling, Drawing, Extruding, and Alloying",approximate,
+glass_cloth,E-glass / low-Dk glass fiber cloth,HS2022,701963,"Glass fibres; mechanically bonded fabrics and closed woven fabrics, plain weave, of yarns, not coated or laminated (other than rovings)",approximate,701963
+glass_cloth,E-glass / low-Dk glass fiber cloth,NAICS2022,327212,Other Pressed and Blown Glass and Glassware Manufacturing,approximate,
+switch,Datacenter switches & routers (Ethernet / InfiniBand),HS2022,851762,"Communication apparatus (excluding telephone sets or base stations); machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",approximate,851762
+switch,Datacenter switches & routers (Ethernet / InfiniBand),NAICS2022,334210,Telephone Apparatus Manufacturing,approximate,
+transceiver,Optical transceivers (400G / 800G / 1.6T),HS2022,851762,"Communication apparatus (excluding telephone sets or base stations); machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",poor,851762
+transceiver,Optical transceivers (400G / 800G / 1.6T),HS2022,851779,"Communication apparatus; parts, other than aerials and aerial reflectors of all kinds",poor,851779
+transceiver,Optical transceivers (400G / 800G / 1.6T),NAICS2022,334210,Telephone Apparatus Manufacturing,poor,
+fiber_cable,Fiber-optic cable,HS2022,854470,Insulated electric conductors; optical fibre cables,exact,854470
+fiber_cable,Fiber-optic cable,NAICS2022,335921,Fiber Optic Cable Manufacturing,exact,
+dac_cable,Copper interconnect cables (DAC / AEC),HS2022,854442,"Insulated electric conductors; for a voltage not exceeding 1000 volts, fitted with connectors",approximate,854442
+dac_cable,Copper interconnect cables (DAC / AEC),NAICS2022,335929,Other Communication and Energy Wire Manufacturing,approximate,
+switch_asic,Switch ASIC,HS2022,854231,"Electronic integrated circuits; processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",poor,854231
+switch_asic,Switch ASIC,HS2022,854239,Electronic integrated circuits; n.e.c. in heading no. 8542,poor,854239
+switch_asic,Switch ASIC,NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+laser,Laser diodes & photonic ICs (InP / silicon photonics),HS2022,854149,"Electrical apparatus; photosensitive semiconductor devices, diodes other than light emitting diodes and photovoltaic cells whether or not assembled in modules or made up into panels",poor,854149
+laser,Laser diodes & photonic ICs (InP / silicon photonics),NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+optical_fiber,Optical fiber & preform,HS2022,900110,"Optical fibres, optical fibre bundles and cables; excluding those of heading no. 8544",approximate,900110
+optical_fiber,Optical fiber & preform,NAICS2022,327212,Other Pressed and Blown Glass and Glassware Manufacturing,approximate,
+inp_wafer,Indium phosphide / GaAs substrates,HS2022,381800,"Chemical elements; doped for use in electronics, in the form of discs, wafers or similar forms; chemical compounds doped for use in electronics",poor,381800
+inp_wafer,Indium phosphide / GaAs substrates,NAICS2022,334413,Semiconductor and Related Device Manufacturing,poor,
+hv_xfmr,Substation power transformer (>10 MVA),HS2022,850423,"Electrical transformers; liquid dielectric, having a power handling capacity exceeding 10,000kVA",exact,850423
+hv_xfmr,Substation power transformer (>10 MVA),NAICS2022,335311,"Power, Distribution, and Specialty Transformer Manufacturing",exact,
+mv_xfmr,Medium-voltage distribution transformer,HS2022,850422,"Electrical transformers; liquid dielectric, having a power handling capacity exceeding 650kVA but not exceeding 10,000kVA",approximate,850422
+mv_xfmr,Medium-voltage distribution transformer,HS2022,850433,"Transformers; n.e.c. in item no. 8504.2, having a power handling capacity exceeding 16kVA but not exceeding 500kVA",approximate,850433
+mv_xfmr,Medium-voltage distribution transformer,NAICS2022,335311,"Power, Distribution, and Specialty Transformer Manufacturing",approximate,
+switchgear,MV / LV switchgear & switchboards,HS2022,853720,"Boards, panels, consoles, desks and other bases; for electric control or the distribution of electricity, (other than switching apparatus of heading no. 8517), for a voltage exceeding 1000 volts",approximate,853720
+switchgear,MV / LV switchgear & switchboards,HS2022,853710,"Boards, panels, consoles, desks and other bases; for electric control or the distribution of electricity, (other than switching apparatus of heading no. 8517), for a voltage not exceeding 1000 volts",approximate,853710
+switchgear,MV / LV switchgear & switchboards,NAICS2022,335313,Switchgear and Switchboard Apparatus Manufacturing,approximate,
+breakers,Circuit breakers,HS2022,853521,"Electrical apparatus; automatic circuit breakers, for a voltage exceeding 1000 volts but less than 72.5kV",approximate,853521
+breakers,Circuit breakers,HS2022,853529,"Electrical apparatus; automatic circuit breakers, for a voltage of 72.5kV or more",approximate,853529
+breakers,Circuit breakers,HS2022,853620,"Electrical apparatus; automatic circuit breakers, for a voltage not exceeding 1000 volts",approximate,853620
+breakers,Circuit breakers,NAICS2022,335313,Switchgear and Switchboard Apparatus Manufacturing,approximate,
+ups,Uninterruptible power supply systems,HS2022,850440,Electrical static converters,poor,850440
+ups,Uninterruptible power supply systems,NAICS2022,335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing,poor,
+pdu_busway,PDUs / busway / remote power panels,HS2022,853710,"Boards, panels, consoles, desks and other bases; for electric control or the distribution of electricity, (other than switching apparatus of heading no. 8517), for a voltage not exceeding 1000 volts",poor,853710
+pdu_busway,PDUs / busway / remote power panels,HS2022,853690,"Electrical apparatus; n.e.c. in heading no. 8536, for switching or protecting electrical circuits, for a voltage not exceeding 1000 volts",poor,853690
+pdu_busway,PDUs / busway / remote power panels,NAICS2022,335313,Switchgear and Switchboard Apparatus Manufacturing,poor,
+genset,Diesel backup generator sets,HS2022,850213,"Electric generating sets; with compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of an output exceeding 375kVA",approximate,850213
+genset,Diesel backup generator sets,NAICS2022,335312,Motor and Generator Manufacturing,approximate,
+mv_cable,Medium & high-voltage power cable,HS2022,854460,Insulated electric conductors; for a voltage exceeding 1000 volts,approximate,854460
+mv_cable,Medium & high-voltage power cable,NAICS2022,335929,Other Communication and Energy Wire Manufacturing,approximate,
+lv_cable,Low-voltage building wire & cable,HS2022,854449,"Insulated electric conductors; for a voltage not exceeding 1000 volts, not fitted with connectors",approximate,854449
+lv_cable,Low-voltage building wire & cable,NAICS2022,335929,Other Communication and Energy Wire Manufacturing,approximate,
+power_semi,Power semiconductors (IGBT / SiC MOSFET),HS2022,854129,"Electrical apparatus; transistors, (other than photosensitive), with a dissipation rate of 1W or more",approximate,854129
+power_semi,Power semiconductors (IGBT / SiC MOSFET),NAICS2022,334413,Semiconductor and Related Device Manufacturing,approximate,
+battery_li,Lithium-ion battery packs (UPS / BBU / BESS),HS2022,850760,"Electric accumulators; lithium-ion, including separators, whether or not rectangular (including square)",approximate,850760
+battery_li,Lithium-ion battery packs (UPS / BBU / BESS),NAICS2022,335910,Battery Manufacturing,approximate,
+battery_pb,Lead-acid (VRLA) batteries,HS2022,850720,"Electric accumulators; lead-acid, (other than for starting piston engines), including separators, whether or not rectangular (including square)",approximate,850720
+battery_pb,Lead-acid (VRLA) batteries,NAICS2022,335910,Battery Manufacturing,approximate,
+goes,Grain-oriented electrical steel,HS2022,722511,"Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, grain-oriented",exact,722511
+goes,Grain-oriented electrical steel,HS2022,722611,"Steel, alloy; flat-rolled, width less than 600mm, of silicon-electrical steel, grain-oriented",exact,722611
+goes,Grain-oriented electrical steel,NAICS2022,331110,Iron and Steel Mills and Ferroalloy Manufacturing,exact,
+xfmr_oil,Transformer insulating oil / ester fluid,HS2022,271019,"Petroleum oils and oils from bituminous minerals, not containing biodiesel, not crude, not waste oils; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; not light oils and preparations",poor,271000
+xfmr_oil,Transformer insulating oil / ester fluid,HS2022,151800,"Animal, vegetable or microbial fats, oils and their fractions; boiled, oxidised, dehydrated or otherwise chemically modified, excluding those of heading no. 1516, inedible mixtures or preparations of fats, oils or their fractions, n.e.c. in chapter 15",poor,151800
+xfmr_oil,Transformer insulating oil / ester fluid,NAICS2022,324191,Petroleum Lubricating Oil and Grease Manufacturing,poor,
+bushings,Transformer bushings & tap changers,HS2022,853590,"Electrical apparatus; n.e.c. in heading no. 8535, for switching or protecting electrical circuits, for a voltage exceeding 1000 volts",poor,853590
+bushings,Transformer bushings & tap changers,HS2022,854690,Electrical insulators; other than of glass and ceramics,poor,854690
+bushings,Transformer bushings & tap changers,NAICS2022,335313,Switchgear and Switchboard Apparatus Manufacturing,poor,
+cu_wire,Copper wire & winding (magnet) wire,HS2022,740811,"Copper; wire, of refined copper, of which the maximum cross-sectional dimension exceeds 6mm",approximate,740811
+cu_wire,Copper wire & winding (magnet) wire,HS2022,854411,"Insulated electric conductors; winding wire, of copper",approximate,854411
+cu_wire,Copper wire & winding (magnet) wire,NAICS2022,331420,"Copper Rolling, Drawing, Extruding, and Alloying",approximate,
+cu_wire,Copper wire & winding (magnet) wire,NAICS2022,335929,Other Communication and Energy Wire Manufacturing,approximate,
+engine,Large reciprocating diesel engines,HS2022,840890,"Engines; compression-ignition internal combustion piston engines (diesel or semi-diesel engines), of a kind used for other than marine propulsion or the vehicles of chapter 87",approximate,840890
+engine,Large reciprocating diesel engines,NAICS2022,333618,Other Engine Equipment Manufacturing,approximate,
+alternator,Alternators (>750 kVA),HS2022,850164,"Electric generators; AC generators, (alternators), other than photovoltaic generators, of an output exceeding 750kVA",approximate,850164
+alternator,Alternators (>750 kVA),NAICS2022,335312,Motor and Generator Manufacturing,approximate,
+steel,Carbon steel (flat & long products),HS2022,720851,"Iron or non-alloy steel; (not in coils), flat-rolled, of a width 600mm or more, hot-rolled, without patterns in relief, of a thickness exceeding 10mm",approximate,720851
+steel,Carbon steel (flat & long products),HS2022,721420,"Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling",approximate,721420
+steel,Carbon steel (flat & long products),NAICS2022,331110,Iron and Steel Mills and Ferroalloy Manufacturing,approximate,
+chiller,Chillers (air- / water-cooled),HS2022,841869,Refrigerating or freezing equipment; n.e.c. in heading no. 8418,approximate,841869
+chiller,Chillers (air- / water-cooled),NAICS2022,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,approximate,
+crah,CRAH / CRAC units & fan walls,HS2022,841582,"Air conditioning machines; containing a motor driven fan, other than window or wall types, incorporating a refrigerating unit",approximate,841582
+crah,CRAH / CRAC units & fan walls,HS2022,841583,"Air conditioning machines; containing a motor driven fan, other than window or wall types, not incorporating a refrigerating unit",approximate,841583
+crah,CRAH / CRAC units & fan walls,NAICS2022,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,approximate,
+cooling_tower,Cooling towers & dry coolers,HS2022,841989,"Machinery, plant and laboratory equipment; for treating materials by change of temperature, other than for making hot drinks or cooking or heating food",poor,841989
+cooling_tower,Cooling towers & dry coolers,NAICS2022,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,poor,
+cdu,Liquid-cooling coolant distribution units,HS2022,841950,Heat exchange units; not used for domestic purposes,poor,841950
+cdu,Liquid-cooling coolant distribution units,NAICS2022,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,poor,
+cold_plate,Direct-to-chip cold plates & manifolds,HS2022,841950,Heat exchange units; not used for domestic purposes,poor,841950
+cold_plate,Direct-to-chip cold plates & manifolds,HS2022,847330,"Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471",poor,847330
+cold_plate,Direct-to-chip cold plates & manifolds,NAICS2022,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing,poor,
+compressor,Refrigeration compressors,HS2022,841430,Compressors; of a kind used in refrigerating equipment,approximate,841430
+compressor,Refrigeration compressors,NAICS2022,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,approximate,
+pumps,Centrifugal pumps,HS2022,841370,"Pumps; centrifugal, n.e.c. in heading no. 8413, for liquids",approximate,841370
+pumps,Centrifugal pumps,NAICS2022,333914,"Measuring, Dispensing, and Other Pumping Equipment Manufacturing",approximate,
+fans,Industrial fans & EC motors,HS2022,841459,Fans; n.e.c. in item no. 8414.51,approximate,841459
+fans,Industrial fans & EC motors,NAICS2022,333413,Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing,approximate,
+heat_exch,Heat exchangers & coils,HS2022,841950,Heat exchange units; not used for domestic purposes,approximate,841950
+heat_exch,Heat exchangers & coils,NAICS2022,332410,Power Boiler and Heat Exchanger Manufacturing,approximate,
+refrigerant,Refrigerants (HFC / HFO),HS2022,290345,"Saturated fluorinated derivatives of acyclic hydrocarbons; 1,1,1,2-tetrafluoroethane (HFC-134a) and 1,1,2,2-tetrafluoroethane (HFC-134)",approximate,290345
+refrigerant,Refrigerants (HFC / HFO),HS2022,290351,"Unsaturated fluorinated derivatives of acyclic hydrocarbons; 2,3,3,3-tetrafluoropropene (HFO-1234yf), 1,3,3,3-tetrafluoropropene (HFO-1234ze) and (Z)-1,1,1,4,4,4-hexafluoro-2-butene (HFO-1336mzz)",approximate,290351
+refrigerant,Refrigerants (HFC / HFO),NAICS2022,325120,Industrial Gas Manufacturing,approximate,
+cu_tube,Copper tube,HS2022,741110,"Copper; tubes and pipes, of refined copper",approximate,741110
+cu_tube,Copper tube,NAICS2022,331420,"Copper Rolling, Drawing, Extruding, and Alloying",approximate,
+struct_steel,Fabricated structural steel,HS2022,730890,"Iron or steel; structures and parts thereof, n.e.c. in heading 7308",approximate,730890
+struct_steel,Fabricated structural steel,NAICS2022,332312,Fabricated Structural Metal Manufacturing,approximate,
+concrete,Ready-mix & precast concrete,HS2022,382450,Mortars and concretes; non-refractory,poor,382450
+concrete,Ready-mix & precast concrete,HS2022,681091,"Cement, concrete or artificial stone; prefabricated structural components for building or civil engineering, whether or not reinforced",poor,681091
+concrete,Ready-mix & precast concrete,NAICS2022,327320,Ready-Mix Concrete Manufacturing,poor,
+concrete,Ready-mix & precast concrete,NAICS2022,327390,Other Concrete Product Manufacturing,poor,
+rebar,Reinforcing bar,HS2022,721420,"Iron or non-alloy steel; bars and rods, hot-rolled, hot-drawn or hot-extruded, containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling",exact,721420
+rebar,Reinforcing bar,NAICS2022,331110,Iron and Steel Mills and Ferroalloy Manufacturing,exact,
+cement,Portland cement,HS2022,252329,"Cement; portland, other than white, whether or not artificially coloured",exact,252329
+cement,Portland cement,NAICS2022,327310,Cement Manufacturing,exact,
+aggregates,Crushed stone & sand,HS2022,251710,"Pebbles, gravel, broken or crushed stone; of a kind commonly used for concrete aggregates, for road metalling or for railway or other ballast, shingle and flint, whether or not heat-treated",approximate,251710
+aggregates,Crushed stone & sand,HS2022,250510,"Sands; natural, silica and quartz sands, whether or not coloured",approximate,250510
+aggregates,Crushed stone & sand,NAICS2022,212321,Construction Sand and Gravel Mining,approximate,
+aggregates,Crushed stone & sand,NAICS2022,212312,Crushed and Broken Limestone Mining and Quarrying,approximate,
+fire_supp,Fire detection & suppression systems,HS2022,842410,Fire extinguishers; whether or not charged,approximate,842410
+fire_supp,Fire detection & suppression systems,HS2022,853110,"Signalling apparatus; electric, sound or visual, burglar or fire alarms and similar, other than those of heading no. 8512 or 8530",approximate,853110
+fire_supp,Fire detection & suppression systems,NAICS2022,333998,All Other Miscellaneous General Purpose Machinery Manufacturing,approximate,
+fire_supp,Fire detection & suppression systems,NAICS2022,334290,Other Communications Equipment Manufacturing,approximate,
+construction_svc,"General contracting, electrical & mechanical installation",NAICS2022,236220,Commercial and Institutional Building Construction,,
+construction_svc,"General contracting, electrical & mechanical installation",NAICS2022,238210,Electrical Contractors and Other Wiring Installation Contractors,,
+construction_svc,"General contracting, electrical & mechanical installation",NAICS2022,238220,"Plumbing, Heating, and Air-Conditioning Contractors",,
+transmission,Transmission lines & utility substations,HS2022,730820,"Iron or steel; structures and parts thereof, towers and lattice masts",poor,730820
+transmission,Transmission lines & utility substations,HS2022,761410,"Aluminium; stranded wire, cables, plaited bands and the like, (not electrically insulated), with steel core",poor,761410
+transmission,Transmission lines & utility substations,NAICS2022,237130,Power and Communication Line and Related Structures Construction,poor,
+gas_turbine,Gas turbines (CCGT / peakers),HS2022,841182,"Turbines; gas-turbines (excluding turbo-jets and turbo-propellers), of a power exceeding 5000kW",approximate,841182
+gas_turbine,Gas turbines (CCGT / peakers),NAICS2022,333611,Turbine and Turbine Generator Set Units Manufacturing,approximate,
+solar_pv,Solar PV modules,HS2022,854143,"Electrical apparatus; photosensitive semiconductor devices, photovoltaic cells assembled in modules or made up into panels",exact,854143
+solar_pv,Solar PV modules,NAICS2022,334413,Semiconductor and Related Device Manufacturing,exact,
+wind,Wind turbine generator sets,HS2022,850231,"Electric generating sets; wind-powered, (excluding those with spark-ignition or compression-ignition internal combustion piston engines)",approximate,850231
+wind,Wind turbine generator sets,NAICS2022,333611,Turbine and Turbine Generator Set Units Manufacturing,approximate,
+bess,Grid-scale battery storage,HS2022,850760,"Electric accumulators; lithium-ion, including separators, whether or not rectangular (including square)",approximate,850760
+bess,Grid-scale battery storage,NAICS2022,335910,Battery Manufacturing,approximate,
+nuclear,Nuclear (SMR) reactors & fuel,HS2022,840110,Nuclear reactors,approximate,840110
+nuclear,Nuclear (SMR) reactors & fuel,HS2022,284420,"Uranium; enriched in U235, plutonium, their compounds, alloys dispersions (including cermets), ceramic products and mixtures containing uranium enriched in U235, plutonium or compounds of these products",approximate,284420
+nuclear,Nuclear (SMR) reactors & fuel,NAICS2022,332410,Power Boiler and Heat Exchanger Manufacturing,approximate,
+nuclear,Nuclear (SMR) reactors & fuel,NAICS2022,325180,Other Basic Inorganic Chemical Manufacturing,approximate,
+polysilicon,Polysilicon,HS2022,280461,Silicon; containing by weight not less than 99.99% of silicon,approximate,280461
+polysilicon,Polysilicon,NAICS2022,325180,Other Basic Inorganic Chemical Manufacturing,approximate,
+quartz,High-purity quartz,HS2022,250610,Quartz; other than natural sands,approximate,250610
+quartz,High-purity quartz,NAICS2022,212322,Industrial Sand Mining,approximate,
+cu_refined,Refined copper (cathode),HS2022,740311,"Copper; refined, unwrought, cathodes and sections of cathodes",exact,740311
+cu_refined,Refined copper (cathode),NAICS2022,331420,"Copper Rolling, Drawing, Extruding, and Alloying",exact,
+cu_ore,Copper ores & concentrates,HS2022,260300,Copper ores and concentrates,exact,260300
+cu_ore,Copper ores & concentrates,NAICS2022,212230,"Copper, Nickel, Lead, and Zinc Mining",exact,
+aluminium,Unwrought aluminium,HS2022,760110,"Aluminium; unwrought, (not alloyed)",exact,760110
+aluminium,Unwrought aluminium,NAICS2022,331313,Alumina Refining and Primary Aluminum Production,exact,
+bauxite,Bauxite,HS2022,260600,Aluminium ores and concentrates,exact,260600
+bauxite,Bauxite,NAICS2022,212290,Other Metal Ore Mining,exact,
+iron_ore,Iron ore,HS2022,260111,Iron ores and concentrates; non-agglomerated,exact,260111
+iron_ore,Iron ore,NAICS2022,212210,Iron Ore Mining,exact,
+gallium_germanium,"Gallium, germanium, indium (unwrought)",HS2022,811292,"Gallium, germanium, indium, niobium (columbium) and vanadium; articles thereof, unwrought, including waste and scrap, powders",poor,811292
+gallium_germanium,"Gallium, germanium, indium (unwrought)",NAICS2022,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,poor,
+tantalum,Tantalum,HS2022,810320,"Tantalum; unwrought, including bars and rods obtained simply by sintering, powders",approximate,810320
+tantalum,Tantalum,NAICS2022,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,approximate,
+rare_earths,Rare-earth metals (magnets),HS2022,280530,"Earth-metals, rare; scandium and yttrium, whether or not intermixed or interalloyed",approximate,280530
+rare_earths,Rare-earth metals (magnets),NAICS2022,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,approximate,
+helium,Helium,HS2022,280429,"Gases, rare; other than argon",poor,280429
+helium,Helium,NAICS2022,325120,Industrial Gas Manufacturing,poor,
+neon,Neon (lithography laser gas),HS2022,280429,"Gases, rare; other than argon",poor,280429
+neon,Neon (lithography laser gas),NAICS2022,325120,Industrial Gas Manufacturing,poor,
+fluorspar,Acid-grade fluorspar,HS2022,252922,Fluorspar; containing by weight more than 97% of calcium fluoride,exact,252922
+fluorspar,Acid-grade fluorspar,NAICS2022,212390,Other Nonmetallic Mineral Mining and Quarrying,exact,
+lithium,Lithium carbonate & hydroxide,HS2022,283691,Carbonates; lithium carbonate,exact,283691
+lithium,Lithium carbonate & hydroxide,HS2022,282520,Lithium oxide and hydroxide,exact,282520
+lithium,Lithium carbonate & hydroxide,NAICS2022,325180,Other Basic Inorganic Chemical Manufacturing,exact,
+graphite,Graphite (natural & synthetic),HS2022,250410,"Graphite; natural, in powder or in flakes",approximate,250410
+graphite,Graphite (natural & synthetic),HS2022,380110,Graphite; artificial,approximate,380110
+graphite,Graphite (natural & synthetic),NAICS2022,212390,Other Nonmetallic Mineral Mining and Quarrying,approximate,
+graphite,Graphite (natural & synthetic),NAICS2022,335991,Carbon and Graphite Product Manufacturing,approximate,
+nickel_cobalt,Nickel & cobalt (unwrought),HS2022,750210,"Nickel; unwrought, not alloyed",approximate,750210
+nickel_cobalt,Nickel & cobalt (unwrought),HS2022,810520,"Cobalt; mattes and other intermediate products of cobalt metallurgy, unwrought cobalt, powders",approximate,810520
+nickel_cobalt,Nickel & cobalt (unwrought),NAICS2022,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,approximate,
+lead,Refined lead,HS2022,780110,"Lead; unwrought, refined",approximate,780110
+lead,Refined lead,NAICS2022,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,approximate,
+tin,Tin (solder),HS2022,800110,"Tin; unwrought, not alloyed",approximate,800110
+tin,Tin (solder),NAICS2022,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,approximate,
+gold,Gold (bonding & plating),HS2022,710812,"Metals; gold, non-monetary, unwrought (but not powder)",approximate,710812
+gold,Gold (bonding & plating),NAICS2022,212220,Gold Ore and Silver Ore Mining,approximate,
+tungsten,Tungsten ores,HS2022,261100,Tungsten ores and concentrates,approximate,261100
+tungsten,Tungsten ores,NAICS2022,212290,Other Metal Ore Mining,approximate,

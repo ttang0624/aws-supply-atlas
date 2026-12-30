@@ -1,0 +1,11 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Los Angeles County, California",8,201,0,17475,335311,06,037
+"Orange County, California",3,190,0,8411,335311,06,059
+"Cook County, Illinois",6,43,0,3809,335311,17,031
+"DuPage County, Illinois",3,651,0,51437,335311,17,043
+"Middlesex County, Massachusetts",4,424,0,42041,335311,25,017
+"Jones County, Mississippi",3,3973,0,207907,335311,28,067
+"Washington County, Pennsylvania",3,345,0,25689,335311,42,125
+"Harris County, Texas",7,365,0,29843,335311,48,201
+"Salt Lake County, Utah",3,19,0,1067,335311,49,035
+"Waukesha County, Wisconsin",3,1109,0,85575,335311,55,133

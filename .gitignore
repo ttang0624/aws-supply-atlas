@@ -1,0 +1,14 @@
+# Secrets and local clutter
+.env
+.pgpass
+__pycache__/
+.DS_Store
+
+# Licensed exports (subscription databases) never leave the local machine
+data/raw/subscription/
+
+# Large or restricted downloads. URLs and checksums: data/raw/sources_manifest.csv; steps: README.md
+data/raw/sec/docs/
+data/raw/bulk/baci/*.zip
+data/raw/bulk/lbnl_queued_up/
+data/raw/bulk/hs/

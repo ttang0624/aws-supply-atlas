@@ -1,0 +1,11 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",5,40,0,4405,333316,04,013
+"Los Angeles County, California",20,252,0,18875,333316,06,037
+"Orange County, California",8,354,0,43108,333316,06,059
+"San Diego County, California",6,36,0,2479,333316,06,073
+"Santa Clara County, California",4,86,0,6848,333316,06,085
+"Ventura County, California",5,30,0,1219,333316,06,111
+"Hennepin County, Minnesota",3,98,0,10341,333316,27,053
+"Suffolk County, New York",3,74,0,4532,333316,36,103
+"Dallas County, Texas",3,57,0,3796,333316,48,113
+"Salt Lake County, Utah",3,84,0,9563,333316,49,035

@@ -1,0 +1,167 @@
+source_node,target_node,evidence_grade,source_url,source_title,source_publisher,source_date,access_date,notes
+chiller,sys_cooling,A,https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers,Cooling Water Efficiency Opportunities for Federal Data Centers,US DOE FEMP,2026-11-16,2026-11-22,FEMP: chillers move heat from CHW loop to condenser loop in data centers
+crah,sys_cooling,A,https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers,Cooling Water Efficiency Opportunities for Federal Data Centers,US DOE FEMP,2026-11-16,2026-11-22,FEMP: CRAH units on chilled water cool computer-room air
+cooling_tower,sys_cooling,A,https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers,Cooling Water Efficiency Opportunities for Federal Data Centers,US DOE FEMP,2026-11-16,2026-11-22,FEMP: cooling towers final heat-rejection stage
+cdu,sys_cooling,A,https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers,Cooling Water Efficiency Opportunities for Federal Data Centers,US DOE FEMP,2026-11-16,2026-11-22,FEMP: direct liquid cooling uses CDUs and recirculating water loop
+rdhx,sys_cooling,A,https://www.ashrae.org/File%20Library/Technical%20Resources/Bookstore/Emergence-and-Expansion-of-Liquid-Cooling-in-Mainstream-Data-Centers_WP.pdf,Emergence and Expansion of Liquid Cooling in Mainstream Data Centers (white paper),ASHRAE TC 9.9,2021,2026-11-22,ASHRAE TC9.9: rear door heat exchangers as coupled coils
+dry_cooler,sys_cooling,A,https://www.ashrae.org/File%20Library/Technical%20Resources/Bookstore/Emergence-and-Expansion-of-Liquid-Cooling-in-Mainstream-Data-Centers_WP.pdf,Emergence and Expansion of Liquid Cooling in Mainstream Data Centers (white paper),ASHRAE TC 9.9,2021,2026-11-22,ASHRAE TC9.9: warm-water liquid cooling can reject heat without chillers; dry-cooler identity is inference
+immersion_fluid,sys_cooling,A,https://www.ashrae.org/File%20Library/Technical%20Resources/Bookstore/Emergence-and-Expansion-of-Liquid-Cooling-in-Mainstream-Data-Centers_WP.pdf,Emergence and Expansion of Liquid Cooling in Mainstream Data Centers (white paper),ASHRAE TC 9.9,2021,2026-11-22,ASHRAE TC9.9: single/two-phase immersion cooling
+chw_piping,sys_cooling,A,https://www.ashrae.org/File%20Library/Technical%20Resources/Bookstore/Emergence-and-Expansion-of-Liquid-Cooling-in-Mainstream-Data-Centers_WP.pdf,Emergence and Expansion of Liquid Cooling in Mainstream Data Centers (white paper),ASHRAE TC 9.9,2021,2026-11-22,"ASHRAE TC9.9: cost of additional piping, heat exchangers and controls for liquid cooling"
+cold_plate,cdu,A,https://www.ashrae.org/File%20Library/Technical%20Resources/Bookstore/Emergence-and-Expansion-of-Liquid-Cooling-in-Mainstream-Data-Centers_WP.pdf,Emergence and Expansion of Liquid Cooling in Mainstream Data Centers (white paper),ASHRAE TC 9.9,2021,2026-11-22,"Cold plates fed by CDU secondary loop (ASHRAE example: CDU 750 kW / 8 racks, direct on-chip cold plates)"
+cold_plate,ai_server,B,https://www.fibermall.com/blog/nvidia-gb200-liquid-cooling-plate.htm,NVIDIA GB200 liquid cooling plate,FiberMall blog,2025-09-26,2026-11-22,GB200 compute trays use copper skived cold plates
+cdu,ai_server,B,https://www.vertiv.cn/4a480e/globalassets/shared/vertiv-coolchipcdu-2300kw-_datasheet_global-english_sl-80607.pdf,Vertiv CoolChip CDU 2300kW data sheet (SL-80607),Vertiv,2026,2026-11-22,CDU serves direct-to-chip AI/HPC racks
+tcs_manifold,cdu,B,https://lenovopress.lenovo.com/lp2018.pdf,Lenovo Neptune Direct Water-Cooling Standards,Lenovo Press,n.d. (accessed 2026),2026-11-22,TCS loop hoses/manifolds connect CDU to servers
+tcs_manifold,ai_server,B,https://www.fibermall.com/blog/nvidia-gb200-liquid-cooling-plate.htm,NVIDIA GB200 liquid cooling plate,FiberMall blog,2025-09-26,2026-11-22,GB200 rack liquid tubing stainless or EPDM
+comp_centrifugal,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/centravac-data-center-chiller.html,CenTraVac Water-Cooled Data Center Chillers,Trane,n.d. (accessed 2026),2026-11-22,CenTraVac data center chiller: multistage direct-drive centrifugal
+compressor,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/ascend-acr-data-center-chiller.html,Ascend ACR Air-Cooled Data Center Chiller,Trane,n.d. (accessed 2026),2026-11-22,Ascend ACR: variable-speed screw compressors
+compressor,crah,C,,,,,2026-11-22,ASSUMPTION: DX CRAC units contain compressors (industry knowledge)
+mag_bearing,comp_centrifugal,B,https://assets.danfoss.com/documents/97652/AD272566724554en-000101.pdf,Danfoss Turbocor oil-free centrifugal compressors for air-conditioning systems (DTCC.PB.004.A1.22),Danfoss,2018-05,2026-11-22,Turbocor: 1 axial + 2 radial magnetic bearings with sensors
+pm_motor,comp_centrifugal,B,https://assets.danfoss.com/documents/97652/AD272566724554en-000101.pdf,Danfoss Turbocor oil-free centrifugal compressors for air-conditioning systems (DTCC.PB.004.A1.22),Danfoss,2018-05,2026-11-22,Rotor shaft acts as rotor of PM synchronous motor
+pm_motor,compressor,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/ascend-acr-data-center-chiller.html,Ascend ACR Air-Cooled Data Center Chiller,Trane,n.d. (accessed 2026),2026-11-22,Ascend ACR screw compressors with permanent-magnet motors
+vfd,comp_centrifugal,B,https://assets.danfoss.com/documents/97652/AD272566724554en-000101.pdf,Danfoss Turbocor oil-free centrifugal compressors for air-conditioning systems (DTCC.PB.004.A1.22),Danfoss,2018-05,2026-11-22,IGBT inverter VFD drives motor speed
+vfd,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/centravac-data-center-chiller.html,CenTraVac Water-Cooled Data Center Chillers,Trane,n.d. (accessed 2026),2026-11-22,CenTraVac starter/drive options 380V-13.8kV (AFD)
+vfd,compressor,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/ascend-acr-data-center-chiller.html,Ascend ACR Air-Cooled Data Center Chiller,Trane,n.d. (accessed 2026),2026-11-22,Variable-speed screw compressors (drive type not named)
+vfd,pumps,C,,,,,2026-11-22,ASSUMPTION: Variable-speed pumping (industry knowledge)
+vfd,cdu,C,,,,,2026-11-22,ASSUMPTION: CDU pump speed control (industry knowledge)
+power_semi,vfd,B,https://assets.danfoss.com/documents/97652/AD272566724554en-000101.pdf,Danfoss Turbocor oil-free centrifugal compressors for air-conditioning systems (DTCC.PB.004.A1.22),Danfoss,2018-05,2026-11-22,IGBT is the inverter switching device
+ndfeb_magnet,pm_motor,A,https://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf,Rare Earth Permanent Magnets: Supply Chain Deep Dive Assessment,US DOE,2022-02-24,2026-11-22,DOE: sintered NdFeB magnets used in advanced motor and drive systems; HVAC compressor application is inference
+cu_wire,pm_motor,C,,,,,2026-11-22,ASSUMPTION: Stator windings (industry knowledge)
+ndpr_oxide,ndfeb_magnet,A,https://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf,Rare Earth Permanent Magnets: Supply Chain Deep Dive Assessment,US DOE,2022-02-24,2026-11-22,"Sintered NdFeB rely on Nd, Pr; Dy/Tb for demagnetization resistance"
+rare_earths,ndpr_oxide,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf,Mineral Commodity Summaries 2026: Rare Earths,USGS,2026-02,2026-11-22,Bastnaesite (Mountain Pass) and monazite concentrates separated to oxides
+shell_tube_hx,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/centravac-data-center-chiller.html,CenTraVac Water-Cooled Data Center Chillers,Trane,n.d. (accessed 2026),2026-11-22,Water-cooled chillers use evaporator/condenser bundles; Trane brochure refers to enhanced tubes (tube material not stated)
+cu_tube,shell_tube_hx,B,https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm,Trane Technologies plc Form 10-K FY2025,SEC EDGAR,2026-02-05,2026-11-22,"Trane sources steel, copper, aluminum for components it manufactures; enhanced copper tube identity is inference"
+steel,shell_tube_hx,B,https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm,Trane Technologies plc Form 10-K FY2025,SEC EDGAR,2026-02-05,2026-11-22,Steel among principal commodities (shells/tube sheets inference)
+fin_coil,chiller,C,,,,,2026-11-22,ASSUMPTION: Air-cooled chiller condenser coils ('open V coil'; material not stated on Trane page)
+bphe,cdu,C,,,,,2026-11-22,ASSUMPTION: Vertiv: liquid-to-liquid HX; brazed-plate type is ASSUMPTION
+bphe,chiller,C,,,,,2026-11-22,ASSUMPTION: Free-cooling/economizer HX on chillers (Trane CVHH integrated free cooling); plate type ASSUMPTION
+refrigerant,chiller,A,https://www.epa.gov/climate-hfcs-reduction/technology-transitions-sector-tables,Technology Transitions HFC Restrictions by Sector (sector tables),US EPA,2026-08-28,2026-11-22,EPA GWP limits for chillers and data center cooling
+refrigerant,crah,A,https://www.epa.gov/climate-hfcs-reduction/technology-transitions-sector-tables,Technology Transitions HFC Restrictions by Sector (sector tables),US EPA,2026-08-28,2026-11-22,EPA: data centers / computer room air conditioning GWP 700 from 2027
+r1233zd,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/centravac-data-center-chiller.html,CenTraVac Water-Cooled Data Center Chillers,Trane,n.d. (accessed 2026),2026-11-22,CDHH/CVHH use R-1233zd
+r1233zd,chiller,B,https://achrnews.com/articles/139190-york-yz-magnetic-bearing-centrifugal-chiller-is-optimized-for-ultimate-performance-with-new-low-gwp-refrigerant,YORK YZ Magnetic Bearing Centrifugal Chiller is optimized ... new low GWP refrigerant,ACHR News,2018-01-05,2026-11-22,"York YZ optimized for R-1233zd(E), GWP 1"
+r1234ze,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/ascend-acr-data-center-chiller.html,Ascend ACR Air-Cooled Data Center Chiller,Trane,n.d. (accessed 2026),2026-11-22,Ascend ACR data center chiller uses R-1234ze
+r1234ze,compressor,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/ascend-acr-data-center-chiller.html,Ascend ACR Air-Cooled Data Center Chiller,Trane,n.d. (accessed 2026),2026-11-22,Screw compressor charged with R-1234ze
+r134a,comp_centrifugal,B,https://assets.danfoss.com/documents/97652/AD272566724554en-000101.pdf,Danfoss Turbocor oil-free centrifugal compressors for air-conditioning systems (DTCC.PB.004.A1.22),Danfoss,2018-05,2026-11-22,Turbocor optimized for HFC-134a
+r134a,chiller,B,https://assets.danfoss.com/documents/97652/AD272566724554en-000101.pdf,Danfoss Turbocor oil-free centrifugal compressors for air-conditioning systems (DTCC.PB.004.A1.22),Danfoss,2018-05,2026-11-22,Turbocor chillers run HFC-134a
+r513a,chiller,C,,,,,2026-11-22,ASSUMPTION: R-513A screw chiller option (search snippets of Trane/Carrier pages; pages not opened)
+r134a,r513a,C,,,,,2026-11-22,ASSUMPTION: R-513A = R-1234yf/R-134a blend (ASHRAE 34; not opened)
+r1234yf,r513a,C,,,,,2026-11-22,ASSUMPTION: Blend component (ASHRAE 34; not opened)
+tce,r134a,B,https://patents.google.com/patent/US5654494A/en,"US5654494A Process for the manufacture of 1,1,1,2-tetrafluoroethane",AlliedSignal (now Honeywell) / Google Patents,1997-08-05,2026-11-22,TCE + HF -> HCFC-133a -> HFC-134a
+hf_anhydrous,r134a,B,https://patents.google.com/patent/US5654494A/en,"US5654494A Process for the manufacture of 1,1,1,2-tetrafluoroethane",AlliedSignal (now Honeywell) / Google Patents,1997-08-05,2026-11-22,"HF fluorinating agent, Cr2O3 catalyst"
+hfc245fa,r1234ze,B,https://patents.google.com/patent/US7485760B2/en,US7485760B2 Integrated HFC trans-1234ze manufacture process,Honeywell (now Solstice Advanced Materials) / Google Patents,2009-02-03,2026-11-22,Catalytic dehydrofluorination of HFC-245fa
+hf_anhydrous,hfc245fa,B,https://patents.google.com/patent/US7485760B2/en,US7485760B2 Integrated HFC trans-1234ze manufacture process,Honeywell (now Solstice Advanced Materials) / Google Patents,2009-02-03,2026-11-22,HF recycled to upstream 245fa-forming reaction
+hcc240fa,hfc245fa,B,https://patents.google.com/patent/US7485760B2/en,US7485760B2 Integrated HFC trans-1234ze manufacture process,Honeywell (now Solstice Advanced Materials) / Google Patents,2009-02-03,2026-11-22,Background: HCC-240fa precursor in prior-art routes
+hcc240fa,r1233zd,C,,,,,2026-11-22,ASSUMPTION: 240fa + HF -> 1233zd (industry knowledge)
+hf_anhydrous,r1233zd,C,,,,,2026-11-22,ASSUMPTION: Fluorination with HF (industry knowledge)
+hf_anhydrous,r1234yf,B,https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm,The Chemours Company Form 10-K FY2025,SEC EDGAR,2026-02-24,2026-11-22,Chemours: HF among raw materials of refrigerant segment (Opteon YF maker)
+fluorspar,hf_anhydrous,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf,Mineral Commodity Summaries 2026: Fluorspar,USGS,2026-02,2026-11-22,CaF2 used to produce anhydrous HF in LA and TX; HF feedstock for refrigerants
+sulfuric_acid,hf_anhydrous,B,https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm,The Chemours Company Form 10-K FY2025,SEC EDGAR,2026-02-24,2026-11-22,Chemours lists fluorspar and sulfur among raw materials (H2SO4 route inference)
+sulfur,sulfuric_acid,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+chlorine,tce,B,https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm,The Chemours Company Form 10-K FY2025,SEC EDGAR,2026-02-24,2026-11-22,"Chemours raw materials: chlorinated organics, chlorine, ethylene"
+ethylene,tce,B,https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm,The Chemours Company Form 10-K FY2025,SEC EDGAR,2026-02-24,2026-11-22,Chemours raw materials include ethylene
+chlorine,hcc240fa,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+fans,crah,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,EC fans under floor or in cabinet
+fans,cooling_tower,B,https://www.baltimoreaircoil.com/products/cooling-towers,Cooling Towers (product range),Baltimore Aircoil Company,n.d. (accessed 2026),2026-11-22,Axial / centrifugal fans by tower model
+fans,dry_cooler,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+ec_motor,fans,B,https://mag.ebmpapst.com/en/products/motors/external-rotor-motors-need-no-rare-earth-magnets_7753/,External rotor motors need no rare earth magnets,ebm-papst mag,2013-09,2026-11-22,EC external-rotor motors drive ebm-papst fans
+ferrite_magnet,ec_motor,B,https://mag.ebmpapst.com/en/products/motors/external-rotor-motors-need-no-rare-earth-magnets_7753/,External rotor motors need no rare earth magnets,ebm-papst mag,2013-09,2026-11-22,Hard ferrite magnets; no rare earths
+ndfeb_magnet,ec_motor,B,https://mag.ebmpapst.com/en/products/motors/external-rotor-motors-need-no-rare-earth-magnets_7753/,External rotor motors need no rare earth magnets,ebm-papst mag,2013-09,2026-11-22,Only internal-rotor PM designs need NdFeB/SmCo; CONFLICT with draft rare_earths->fans
+cu_wire,ec_motor,C,,,,,2026-11-22,ASSUMPTION: Windings
+fin_coil,crah,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,Coil of copper tubes and aluminum fins
+fin_coil,rdhx,C,,,,,2026-11-22,ASSUMPTION: RDHx coils (industry knowledge)
+fin_coil,dry_cooler,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+cu_tube,fin_coil,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,Copper tubes in CW coil
+al_fin_stock,fin_coil,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,Aluminum fins
+aluminium,al_fin_stock,C,,,,,2026-11-22,ASSUMPTION: Rolled from aluminium alloy
+cu_refined,cu_tube,A,https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm,Mueller Industries Form 10-K FY2025,SEC EDGAR,2026-02-25,2026-11-22,Mueller manufactures copper tube; refined cathode/scrap feed is inference
+cu_refined,cu_plate,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+cu_refined,braze_alloy,C,,,,,2026-11-22,ASSUMPTION: Cu-P / Cu-Ag-P fillers
+control_valve,crah,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,2-way/3-way modulating CW valve rated 400 psi
+control_valve,cdu,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+air_filter,crah,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,MERV8 / MERV11 4-inch pleated filters
+hvac_controls,crah,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,iCOM controller modulates valve and fans
+hvac_controls,cdu,B,https://www.vertiv.cn/4a480e/globalassets/shared/vertiv-coolchipcdu-2300kw-_datasheet_global-english_sl-80607.pdf,Vertiv CoolChip CDU 2300kW data sheet (SL-80607),Vertiv,2026,2026-11-22,"Integrated controls, 7-inch HMI, Modbus RTU/TCP"
+hvac_controls,chiller,B,https://www.trane.com/commercial/north-america/us/en/products-systems/chillers/data-center-chillers/centravac-data-center-chiller.html,CenTraVac Water-Cooled Data Center Chillers,Trane,n.d. (accessed 2026),2026-11-22,Symbio 800 controller
+steel,crah,B,https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf,Liebert CW guide specifications,Vertiv,n.d.,2026-11-22,Welded tubular steel frame
+water_treat,cooling_tower,A,https://www.energy.gov/node/849241,Best Management Practice #10: Cooling Tower Management,US DOE FEMP,2026-05-26,2026-11-22,"Corrosion/scale inhibitors, biological fouling inhibitors, acid"
+sulfuric_acid,water_treat,A,https://www.energy.gov/node/849241,Best Management Practice #10: Cooling Tower Management,US DOE FEMP,2026-05-26,2026-11-22,Sulfuric acid used for scale control
+pumps,cooling_tower,C,,,,,2026-11-22,ASSUMPTION: Condenser water pumps (industry knowledge)
+pumps,chiller,C,,,,,2026-11-22,ASSUMPTION: Primary CHW pumps (industry knowledge)
+steel,cooling_tower,C,,,,,2026-11-22,ASSUMPTION: Galvanized/stainless structure ASSUMPTION
+pumps,cdu,B,https://www.vertiv.cn/4a480e/globalassets/shared/vertiv-coolchipcdu-2300kw-_datasheet_global-english_sl-80607.pdf,Vertiv CoolChip CDU 2300kW data sheet (SL-80607),Vertiv,2026,2026-11-22,Redundant pumps
+uqd,cold_plate,B,https://www.fibermall.com/blog/nvidia-gb200-liquid-cooling-plate.htm,NVIDIA GB200 liquid cooling plate,FiberMall blog,2025-09-26,2026-11-22,GB200 spec: CEJN or CPC UQD04 quick connectors
+uqd,tcs_manifold,B,https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf,Gates UQD couplings spec sheet,Gates,n.d.,2026-11-22,UQD couplings for hyperscale rack ecosystems (OCP)
+ss_316,uqd,B,https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf,Gates UQD couplings spec sheet,Gates,n.d.,2026-11-22,316L stainless steel body
+epdm_rubber,uqd,B,https://www.gates.com/content/dam/documents-library/flyers/uqd-couplings-spec-sheet-letter-na-en.pdf,Gates UQD couplings spec sheet,Gates,n.d.,2026-11-22,EPDM seals
+epdm_rubber,tcs_manifold,B,https://lenovopress.lenovo.com/lp2018.pdf,Lenovo Neptune Direct Water-Cooling Standards,Lenovo Press,n.d. (accessed 2026),2026-11-22,"EPDM hoses required, peroxide-cured preferred"
+ss_316,tcs_manifold,B,https://lenovopress.lenovo.com/lp2018.pdf,Lenovo Neptune Direct Water-Cooling Standards,Lenovo Press,n.d. (accessed 2026),2026-11-22,"Low-carbon solution-treated stainless, TIG/MIG welded"
+ss_316,chw_piping,B,https://lenovopress.lenovo.com/lp2018.pdf,Lenovo Neptune Direct Water-Cooling Standards,Lenovo Press,n.d. (accessed 2026),2026-11-22,Stainless allowed wetted metal
+ss_316,bphe,C,,,,,2026-11-22,ASSUMPTION: Plate material ASSUMPTION
+cu_tube,chw_piping,B,https://lenovopress.lenovo.com/lp2018.pdf,Lenovo Neptune Direct Water-Cooling Standards,Lenovo Press,n.d. (accessed 2026),2026-11-22,Copper alloys allowed wetted metals; brazed joints
+steel,chw_piping,C,,,,,2026-11-22,ASSUMPTION: Carbon steel CHW mains (industry knowledge)
+control_valve,chw_piping,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+chw_piping,cdu,B,https://www.vertiv.cn/4a480e/globalassets/shared/vertiv-coolchipcdu-2300kw-_datasheet_global-english_sl-80607.pdf,Vertiv CoolChip CDU 2300kW data sheet (SL-80607),Vertiv,2026,2026-11-22,6-inch sanitary flange piping connections
+cu_plate,cold_plate,B,https://www.fibermall.com/blog/nvidia-gb200-liquid-cooling-plate.htm,NVIDIA GB200 liquid cooling plate,FiberMall blog,2025-09-26,2026-11-22,"Copper cold plate (385 W/mK), fins skived from copper base"
+cu_plate,cold_plate,B,https://www.datacenterknowledge.com/cooling/skived-coldplates-technical-brief,"Skived Coldplates Technical Brief (sponsored, CoolIT)",Data Center Knowledge,2021-02-01,2026-11-22,Skiving forms fins and base from one piece
+ni_plating,cold_plate,C,,,,,2026-11-22,ASSUMPTION: Nickel-plated copper common (vendor search snippets only); OCP planning note on Ni-plated brass
+braze_alloy,cold_plate,B,https://www.opencompute.org/wp-content/uploads/2026/10/OCP-Cold-Plate-Test-Specification-V1.0.0.pdf,Single-Phase Direct-to-Chip Cold Plate Test Specification 1.0.0,Open Compute Project,2026-09-03,2026-11-22,Brazing materials tested in coolant (ASTM D7933)
+braze_alloy,fin_coil,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+braze_alloy,bphe,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+nickel_cobalt,ni_plating,C,,,,,2026-11-22,ASSUMPTION: Nickel anode/salts
+nickel_cobalt,ss_316,C,,,,,2026-11-22,ASSUMPTION: Austenitic stainless contains ~10-14% Ni
+nickel_cobalt,braze_alloy,C,,,,,2026-11-22,ASSUMPTION: Ni-based braze fillers
+coolant_pg25,cdu,B,https://www.vertiv.cn/4a480e/globalassets/shared/vertiv-coolchipcdu-2300kw-_datasheet_global-english_sl-80607.pdf,Vertiv CoolChip CDU 2300kW data sheet (SL-80607),Vertiv,2026,2026-11-22,Secondary fluid treated water or PG mix
+coolant_pg25,cold_plate,B,https://www.opencompute.org/documents/base-specification-for-single-phase-water-based-cold-plate-coolant-v1-3-final-pdf,Base Specification for Single Phase Water-Based Cold Plate Coolants v1.3,Open Compute Project,2026-08-06,2026-11-22,Water- or PG-based coolant through cold plates
+propylene_glycol,coolant_pg25,B,https://lenovopress.lenovo.com/lp2018.pdf,Lenovo Neptune Direct Water-Cooling Standards,Lenovo Press,n.d. (accessed 2026),2026-11-22,PG25 one of two common secondary fluids
+propylene_oxide,propylene_glycol,A,https://www.sec.gov/Archives/edgar/data/1751788/000175178826000018/dow-20251231.htm,Dow Inc Form 10-K FY2025,SEC EDGAR,2026-02-03,2026-11-22,Dow: world's largest producer of propylene oxide and propylene glycol
+azole_inhibitor,coolant_pg25,B,https://www.opencompute.org/documents/base-specification-for-single-phase-water-based-cold-plate-coolant-v1-3-final-pdf,Base Specification for Single Phase Water-Based Cold Plate Coolants v1.3,Open Compute Project,2026-08-06,2026-11-22,"Copper corrosion inhibitor (azoles), biocide/preservative"
+azole_inhibitor,water_treat,C,,,,,2026-11-22,ASSUMPTION: Azoles also used in tower programs (industry knowledge)
+immersion_fluid,ai_server,B,https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm,The Chemours Company Form 10-K FY2025,SEC EDGAR,2026-02-24,2026-11-22,Opteon 2P50 targets data center AI computing cooling
+hf_anhydrous,fk5112,C,,,,,2026-11-22,ASSUMPTION: Fluorochemical route
+wf_beams,struct_steel,A,https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm,Nucor Corp Form 10-K FY2025,SEC EDGAR,2026-02-25,2026-11-22,Wide-flange beams for fabricators
+steel_deck_joist,struct_steel,A,https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm,Nucor Corp Form 10-K FY2025,SEC EDGAR,2026-02-25,2026-11-22,"Steel joists, joist girders, steel deck"
+eaf_steel,wf_beams,A,https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm,Nucor Corp Form 10-K FY2025,SEC EDGAR,2026-02-25,2026-11-22,Nucor makes steel principally from scrap (EAF)
+eaf_steel,rebar,A,https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm,Commercial Metals Co Form 10-K FY2026,SEC EDGAR,2026-10-16,2026-11-22,EAF mini/micro mills make rebar
+eaf_steel,steel,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel.pdf,Mineral Commodity Summaries 2026: Iron and Steel,USGS,2026-02,2026-11-22,102 EAF minimills
+steel_scrap,eaf_steel,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-scrap.pdf,Mineral Commodity Summaries 2026: Iron and Steel Scrap,USGS,2026-02,2026-11-22,Scrap leading input to raw steel
+steel_scrap,eaf_steel,A,https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm,Nucor Corp Form 10-K FY2025,SEC EDGAR,2026-02-25,2026-11-22,~20M gross tons scrap recycled 2025
+pig_iron_dri,eaf_steel,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-scrap.pdf,Mineral Commodity Summaries 2026: Iron and Steel Scrap,USGS,2026-02,2026-11-22,Scrap used with pig iron and DRI
+iron_ore,pig_iron_dri,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-scrap.pdf,Mineral Commodity Summaries 2026: Iron and Steel Scrap,USGS,2026-02,2026-11-22,Recycling 1 t steel conserves 1.1 t iron ore
+graphite_electrode,eaf_steel,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+steel,steel_deck_joist,A,https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm,Nucor Corp Form 10-K FY2025,SEC EDGAR,2026-02-25,2026-11-22,Deck/joists from Nucor steel
+struct_steel,sys_construct,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel.pdf,Mineral Commodity Summaries 2026: Iron and Steel,USGS,2026-02,2026-11-22,Construction = 31% of US steel shipments
+rebar,concrete,A,https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm,Commercial Metals Co Form 10-K FY2026,SEC EDGAR,2026-10-16,2026-11-22,Rebar for foundational phases
+cement,concrete,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf,Mineral Commodity Summaries 2026: Cement,USGS,2026-02,2026-11-22,70-75% of cement sales to ready-mix
+clinker,cement,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf,Mineral Commodity Summaries 2026: Cement,USGS,2026-02,2026-11-22,Clinker production / imports
+limestone,clinker,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,Mineral Commodity Summaries 2026: Stone (Crushed),USGS,2026-02,2026-11-22,17% of crushed stone used for cement manufacturing
+limestone,cement,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf,Mineral Commodity Summaries 2026: Cement,USGS,2026-02,2026-11-22,Portland-limestone cement 95% of blended shipments
+gypsum,cement,C,,,,,2026-11-22,ASSUMPTION: Set retarder
+scm,cement,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf,Mineral Commodity Summaries 2026: Cement,USGS,2026-02,2026-11-22,SCMs in blended cements
+scm,concrete,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf,Mineral Commodity Summaries 2026: Cement,USGS,2026-02,2026-11-22,SCMs in concrete cement paste
+aggregates,concrete,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-sand-gravel.pdf,Mineral Commodity Summaries 2026: Sand and Gravel (Construction),USGS,2026-02,2026-11-22,42% of construction sand/gravel used as PCC aggregate
+aggregates,concrete,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,Mineral Commodity Summaries 2026: Stone (Crushed),USGS,2026-02,2026-11-22,72% of crushed stone as construction aggregate
+admixtures,concrete,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+concrete,sys_construct,A,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf,Mineral Commodity Summaries 2026: Cement,USGS,2026-02,2026-11-22,Ready-mix and concrete products
+roofing,sys_construct,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+steel_deck_joist,roofing,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+insulation,roofing,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+insulation,chw_piping,C,,,,,2026-11-22,ASSUMPTION: CHW pipe insulation
+insulation,sys_construct,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+gypsum,gypsum_board,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+gypsum_board,sys_construct,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+cable_tray,sys_construct,A,https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm,Vertiv Holdings Co Form 10-K FY2025,SEC EDGAR,2026-02-13,2026-11-22,SmartRun pre-engineered overhead infrastructure
+aluminium,cable_tray,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+prefab_module,sys_construct,A,https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm,Vertiv Holdings Co Form 10-K FY2025,SEC EDGAR,2026-02-13,2026-11-22,"Prefabricated, factory-integrated infrastructure; Pelzer SC"
+prefab_module,sys_power,A,https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm,Vertiv Holdings Co Form 10-K FY2025,SEC EDGAR,2026-02-13,2026-11-22,Integrated power systems / modular solutions
+fire_supp,sys_construct,A,https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm,Johnson Controls International plc Form 10-K FY2026,SEC EDGAR,2026-11-12,2026-11-22,JCI fire detection and suppression for data center customers
+clean_agent,fire_supp,A,https://www.epa.gov/snap/substitutes-total-flooding-agents,Substitutes in Total Flooding Agents (SNAP),US EPA,2026-03-18,2026-11-22,Total flooding agents per NFPA 2001
+clean_agent,fire_supp,A,https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm,Johnson Controls International plc Form 10-K FY2026,SEC EDGAR,2026-11-12,2026-11-22,Fluorochemicals used in fire suppression among raw materials
+fk5112,clean_agent,A,https://www.epa.gov/snap/substitutes-total-flooding-agents,Substitutes in Total Flooding Agents (SNAP),US EPA,2026-03-18,2026-11-22,"FK-5-1-12 acceptable, GWP<1"
+hfc227ea,clean_agent,A,https://www.epa.gov/snap/substitutes-total-flooding-agents,Substitutes in Total Flooding Agents (SNAP),US EPA,2026-03-18,2026-11-22,"HFC-227ea acceptable, GWP 3220"
+hf_anhydrous,hfc227ea,C,,,,,2026-11-22,ASSUMPTION: Fluorochemical route
+sprinkler,fire_supp,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+vesda,fire_supp,C,,,,,2026-11-22,ASSUMPTION: Industry knowledge
+construction_svc,sys_construct,A,https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm,Johnson Controls International plc Form 10-K FY2026,SEC EDGAR,2026-11-12,2026-11-22,"JCI installs, commissions and services HVAC/fire systems; trades NAICS from structure"
+steel,sprinkler,C,,,,,2026-11-22,ASSUMPTION: Steel sprinkler pipe
+heat_exch,chiller,C,,,,,2026-11-22,ASSUMPTION: Umbrella retained; see split nodes
+heat_exch,crah,C,,,,,2026-11-22,ASSUMPTION: Umbrella retained
+heat_exch,cdu,C,,,,,2026-11-22,ASSUMPTION: Umbrella retained

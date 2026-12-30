@@ -1,0 +1,28 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",6,358,0,25937,334412,04,013
+"Alameda County, California",4,222,0,14674,334412,06,001
+"Los Angeles County, California",18,589,0,88004,334412,06,037
+"Orange County, California",31,2243,0,146437,334412,06,059
+"Riverside County, California",3,49,0,3089,334412,06,065
+"San Bernardino County, California",3,97,0,7364,334412,06,071
+"San Diego County, California",13,715,0,43612,334412,06,073
+"Santa Clara County, California",34,3626,0,276751,334412,06,085
+"Boulder County, Colorado",3,180,0,11176,334412,08,013
+"Capitol Planning Region, Connecticut",5,623,0,39215,334412,09,110
+"Cook County, Illinois",12,564,0,26406,334412,17,031
+"DuPage County, Illinois",18,496,0,24078,334412,17,043
+"Kane County, Illinois",3,63,0,3445,334412,17,089
+"Essex County, Massachusetts",4,78,0,6870,334412,25,009
+"Middlesex County, Massachusetts",8,150,0,13155,334412,25,017
+"Wayne County, Michigan",3,76,0,3830,334412,26,163
+"Hennepin County, Minnesota",4,353,0,21279,334412,27,053
+"Hillsborough County, New Hampshire",3,444,0,28442,334412,33,011
+"Rockingham County, New Hampshire",4,173,0,14268,334412,33,015
+"Bernalillo County, New Mexico",3,21,0,2518,334412,35,001
+"Lorain County, Ohio",3,124,0,8527,334412,39,093
+"Washington County, Oregon",4,718,0,39631,334412,41,067
+"Bucks County, Pennsylvania",6,173,0,10820,334412,42,017
+"Collin County, Texas",3,213,0,11641,334412,48,085
+"Dallas County, Texas",6,386,0,22361,334412,48,113
+"Travis County, Texas",4,85,0,4160,334412,48,453
+"Salt Lake County, Utah",3,37,0,1561,334412,49,035

@@ -1,0 +1,33 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Jefferson County, Alabama",4,284,0,17603,335313,01,073
+"Maricopa County, Arizona",3,42,0,2401,335313,04,013
+"Pima County, Arizona",3,84,0,7155,335313,04,019
+"Alameda County, California",6,524,0,61765,335313,06,001
+"Los Angeles County, California",11,463,0,36785,335313,06,037
+"Orange County, California",8,1578,0,174455,335313,06,059
+"Denver County, Colorado",3,252,0,25179,335313,08,031
+"Cobb County, Georgia",3,25,0,2244,335313,13,067
+"Cook County, Illinois",7,2432,0,232910,335313,17,031
+"DuPage County, Illinois",4,207,0,8239,335313,17,043
+"McHenry County, Illinois",3,76,0,7610,335313,17,111
+"Wayne County, Michigan",3,59,0,4501,335313,26,163
+"Hennepin County, Minnesota",5,221,0,23763,335313,27,053
+"St. Louis County, Missouri",4,44,0,6337,335313,29,189
+"Washoe County, Nevada",3,16,0,917,335313,32,031
+"Union County, New Jersey",3,111,0,12520,335313,34,039
+"Monroe County, New York",4,123,0,7822,335313,36,055
+"Nassau County, New York",3,253,0,23519,335313,36,059
+"Butler County, Ohio",3,278,0,16032,335313,39,017
+"Cuyahoga County, Ohio",3,103,0,6960,335313,39,035
+"Lake County, Ohio",3,35,0,2142,335313,39,085
+"Mahoning County, Ohio",4,38,0,2618,335313,39,099
+"Richland County, Ohio",4,200,0,12528,335313,39,139
+"Oklahoma County, Oklahoma",3,24,0,1995,335313,40,109
+"Allegheny County, Pennsylvania",3,727,0,79409,335313,42,003
+"Delaware County, Pennsylvania",3,48,0,5008,335313,42,045
+"Dallas County, Texas",5,424,0,30555,335313,48,113
+"Fort Bend County, Texas",3,19,0,840,335313,48,157
+"Harris County, Texas",14,383,0,26006,335313,48,201
+"Tarrant County, Texas",3,1025,0,78905,335313,48,439
+"Milwaukee County, Wisconsin",4,812,0,48980,335313,55,079
+"Waukesha County, Wisconsin",7,172,0,11842,335313,55,133

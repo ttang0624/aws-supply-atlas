@@ -1,0 +1,17 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",4,213,0,21634,335911,04,013
+"Alameda County, California",4,7,0,60332,335911,06,001
+"Los Angeles County, California",11,1184,0,91834,335911,06,037
+"Orange County, California",3,18,0,1634,335911,06,059
+"San Bernardino County, California",4,106,0,6656,335911,06,071
+"Santa Clara County, California",8,85,0,9806,335911,06,085
+"New Castle County, Delaware",3,13,0,6243,335911,10,003
+"Cobb County, Georgia",3,105,0,22430,335911,13,067
+"Jackson County, Georgia",3,3127,0,219715,335911,13,157
+"Cook County, Illinois",3,63,0,5390,335911,17,031
+"DuPage County, Illinois",3,179,0,15243,335911,17,043
+"Middlesex County, Massachusetts",5,563,0,57185,335911,25,017
+"Oakland County, Michigan",5,1338,0,136295,335911,26,125
+"Clark County, Nevada",5,55,0,2253,335911,32,003
+"Erie County, New York",3,132,0,10993,335911,36,029
+"Harris County, Texas",4,57,0,5912,335911,48,201

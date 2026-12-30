@@ -1,0 +1,170 @@
+source_node,target_node,systems,source_name,target_name
+ai_server,sys_compute,sys_compute,AI accelerator server (GPU / Trainium node),Compute (IT equipment)
+gp_server,sys_compute,sys_compute,General-purpose CPU server,Compute (IT equipment)
+storage_sys,sys_compute,sys_compute,Storage servers & arrays,Compute (IT equipment)
+rack,sys_compute,sys_compute,Server racks & enclosures,Compute (IT equipment)
+server_psu,ai_server,sys_compute,Server power supply / power shelf,AI accelerator server (GPU / Trainium node)
+server_psu,gp_server,sys_compute,Server power supply / power shelf,General-purpose CPU server
+gpu,ai_server,sys_compute,GPU / AI accelerator (packaged),AI accelerator server (GPU / Trainium node)
+cpu,ai_server,sys_compute,Server CPU,AI accelerator server (GPU / Trainium node)
+cpu,gp_server,sys_compute,Server CPU,General-purpose CPU server
+hbm,gpu,sys_compute,High-bandwidth memory (HBM stacks),GPU / AI accelerator (packaged)
+dram,ai_server,sys_compute,Server DRAM modules,AI accelerator server (GPU / Trainium node)
+dram,gp_server,sys_compute,Server DRAM modules,General-purpose CPU server
+ssd,storage_sys,sys_compute,Solid-state drives / NAND flash,Storage servers & arrays
+ssd,ai_server,sys_compute,Solid-state drives / NAND flash,AI accelerator server (GPU / Trainium node)
+ssd,gp_server,sys_compute,Solid-state drives / NAND flash,General-purpose CPU server
+hdd,storage_sys,sys_compute,Hard disk drives,Storage servers & arrays
+pcba,ai_server,sys_compute,Server motherboard / accelerator baseboard (assembled),AI accelerator server (GPU / Trainium node)
+pcba,gp_server,sys_compute,Server motherboard / accelerator baseboard (assembled),General-purpose CPU server
+pcba,switch,sys_network,Server motherboard / accelerator baseboard (assembled),Datacenter switches & routers (Ethernet / InfiniBand)
+switch,sys_network,sys_network,Datacenter switches & routers (Ethernet / InfiniBand),Networking
+bare_pcb,pcba,sys_compute;sys_network,Bare printed circuit board (high layer count),Server motherboard / accelerator baseboard (assembled)
+ic_substrate,gpu,sys_compute,IC package substrate (ABF / BT),GPU / AI accelerator (packaged)
+ic_substrate,cpu,sys_compute,IC package substrate (ABF / BT),Server CPU
+ic_substrate,switch_asic,sys_network,IC package substrate (ABF / BT),Switch ASIC
+switch_asic,switch,sys_network,Switch ASIC,Datacenter switches & routers (Ethernet / InfiniBand)
+adv_pkg,gpu,sys_compute,Advanced packaging (2.5D / CoWoS-type),GPU / AI accelerator (packaged)
+adv_pkg,hbm,sys_compute,Advanced packaging (2.5D / CoWoS-type),High-bandwidth memory (HBM stacks)
+logic_wafer,gpu,sys_compute,Leading-edge logic wafer fabrication (<=5nm),GPU / AI accelerator (packaged)
+logic_wafer,cpu,sys_compute,Leading-edge logic wafer fabrication (<=5nm),Server CPU
+logic_wafer,switch_asic,sys_network,Leading-edge logic wafer fabrication (<=5nm),Switch ASIC
+mem_wafer,hbm,sys_compute,DRAM / NAND wafer fabrication,High-bandwidth memory (HBM stacks)
+mem_wafer,dram,sys_compute,DRAM / NAND wafer fabrication,Server DRAM modules
+mem_wafer,ssd,sys_compute,DRAM / NAND wafer fabrication,Solid-state drives / NAND flash
+passives,pcba,sys_compute;sys_network,Passive components (MLCC & tantalum capacitors & inductors),Server motherboard / accelerator baseboard (assembled)
+passives,server_psu,sys_compute,Passive components (MLCC & tantalum capacitors & inductors),Server power supply / power shelf
+connectors,pcba,sys_compute;sys_network,High-speed board connectors,Server motherboard / accelerator baseboard (assembled)
+si_wafer,logic_wafer,sys_compute;sys_network,Prime polished silicon wafers (300mm),Leading-edge logic wafer fabrication (<=5nm)
+si_wafer,mem_wafer,sys_compute,Prime polished silicon wafers (300mm),DRAM / NAND wafer fabrication
+photoresist,logic_wafer,sys_compute;sys_network,Photoresists & lithography materials,Leading-edge logic wafer fabrication (<=5nm)
+photoresist,mem_wafer,sys_compute,Photoresists & lithography materials,DRAM / NAND wafer fabrication
+wet_chem,logic_wafer,sys_compute;sys_network,High-purity process chemicals (HF / H2SO4 / H2O2),Leading-edge logic wafer fabrication (<=5nm)
+wet_chem,mem_wafer,sys_compute,High-purity process chemicals (HF / H2SO4 / H2O2),DRAM / NAND wafer fabrication
+spec_gas,logic_wafer,sys_compute;sys_network,Electronic specialty gases (NF3 / WF6 / etc.),Leading-edge logic wafer fabrication (<=5nm)
+spec_gas,mem_wafer,sys_compute,Electronic specialty gases (NF3 / WF6 / etc.),DRAM / NAND wafer fabrication
+fab_tools,logic_wafer,sys_compute;sys_network,Semiconductor fab equipment (lithography / deposition / etch),Leading-edge logic wafer fabrication (<=5nm)
+fab_tools,mem_wafer,sys_compute,Semiconductor fab equipment (lithography / deposition / etch),DRAM / NAND wafer fabrication
+abf_film,ic_substrate,sys_compute;sys_network,Build-up dielectric film,IC package substrate (ABF / BT)
+ccl,bare_pcb,sys_compute;sys_network,Copper-clad laminate,Bare printed circuit board (high layer count)
+ccl,ic_substrate,sys_compute;sys_network,Copper-clad laminate,IC package substrate (ABF / BT)
+cu_foil,ccl,sys_compute;sys_network,Electrodeposited copper foil,Copper-clad laminate
+glass_cloth,ccl,sys_compute;sys_network,E-glass / low-Dk glass fiber cloth,Copper-clad laminate
+transceiver,sys_network,sys_network,Optical transceivers (400G / 800G / 1.6T),Networking
+fiber_cable,sys_network,sys_network,Fiber-optic cable,Networking
+dac_cable,sys_network,sys_network,Copper interconnect cables (DAC / AEC),Networking
+laser,transceiver,sys_network,Laser diodes & photonic ICs (InP / silicon photonics),Optical transceivers (400G / 800G / 1.6T)
+optical_fiber,fiber_cable,sys_network,Optical fiber & preform,Fiber-optic cable
+inp_wafer,laser,sys_network,Indium phosphide / GaAs substrates,Laser diodes & photonic ICs (InP / silicon photonics)
+hv_xfmr,sys_power,sys_power,Substation power transformer (>10 MVA),Power & electrical distribution (on-site)
+hv_xfmr,sys_grid,sys_grid,Substation power transformer (>10 MVA),Grid connection & generation
+mv_xfmr,sys_power,sys_power,Medium-voltage distribution transformer,Power & electrical distribution (on-site)
+switchgear,sys_power,sys_power,MV / LV switchgear & switchboards,Power & electrical distribution (on-site)
+breakers,switchgear,sys_power,Circuit breakers,MV / LV switchgear & switchboards
+ups,sys_power,sys_power,Uninterruptible power supply systems,Power & electrical distribution (on-site)
+pdu_busway,sys_power,sys_power,PDUs / busway / remote power panels,Power & electrical distribution (on-site)
+genset,sys_power,sys_power,Diesel backup generator sets,Power & electrical distribution (on-site)
+mv_cable,sys_power,sys_power,Medium & high-voltage power cable,Power & electrical distribution (on-site)
+mv_cable,sys_grid,sys_grid,Medium & high-voltage power cable,Grid connection & generation
+lv_cable,sys_power,sys_power,Low-voltage building wire & cable,Power & electrical distribution (on-site)
+power_semi,ups,sys_power,Power semiconductors (IGBT / SiC MOSFET),Uninterruptible power supply systems
+power_semi,server_psu,sys_compute,Power semiconductors (IGBT / SiC MOSFET),Server power supply / power shelf
+power_semi,solar_pv,sys_grid,Power semiconductors (IGBT / SiC MOSFET),Solar PV modules
+power_semi,bess,sys_grid,Power semiconductors (IGBT / SiC MOSFET),Grid-scale battery storage
+solar_pv,sys_grid,sys_grid,Solar PV modules,Grid connection & generation
+bess,sys_grid,sys_grid,Grid-scale battery storage,Grid connection & generation
+battery_li,ups,sys_power,Lithium-ion battery packs (UPS / BBU / BESS),Uninterruptible power supply systems
+battery_li,ai_server,sys_compute,Lithium-ion battery packs (UPS / BBU / BESS),AI accelerator server (GPU / Trainium node)
+battery_li,bess,sys_grid,Lithium-ion battery packs (UPS / BBU / BESS),Grid-scale battery storage
+battery_pb,ups,sys_power,Lead-acid (VRLA) batteries,Uninterruptible power supply systems
+goes,hv_xfmr,sys_grid;sys_power,Grain-oriented electrical steel,Substation power transformer (>10 MVA)
+goes,mv_xfmr,sys_power,Grain-oriented electrical steel,Medium-voltage distribution transformer
+xfmr_oil,hv_xfmr,sys_grid;sys_power,Transformer insulating oil / ester fluid,Substation power transformer (>10 MVA)
+xfmr_oil,mv_xfmr,sys_power,Transformer insulating oil / ester fluid,Medium-voltage distribution transformer
+bushings,hv_xfmr,sys_grid;sys_power,Transformer bushings & tap changers,Substation power transformer (>10 MVA)
+cu_wire,hv_xfmr,sys_grid;sys_power,Copper wire & winding (magnet) wire,Substation power transformer (>10 MVA)
+cu_wire,mv_xfmr,sys_power,Copper wire & winding (magnet) wire,Medium-voltage distribution transformer
+cu_wire,mv_cable,sys_grid;sys_power,Copper wire & winding (magnet) wire,Medium & high-voltage power cable
+cu_wire,lv_cable,sys_power,Copper wire & winding (magnet) wire,Low-voltage building wire & cable
+cu_wire,genset,sys_power,Copper wire & winding (magnet) wire,Diesel backup generator sets
+cu_wire,chiller,sys_cooling,Copper wire & winding (magnet) wire,Chillers (air- / water-cooled)
+chiller,sys_cooling,sys_cooling,Chillers (air- / water-cooled),Cooling & thermal management
+engine,genset,sys_power,Large reciprocating diesel engines,Diesel backup generator sets
+alternator,genset,sys_power,Alternators (>750 kVA),Diesel backup generator sets
+steel,struct_steel,sys_construct,Carbon steel (flat & long products),Fabricated structural steel
+steel,rebar,sys_construct,Carbon steel (flat & long products),Reinforcing bar
+steel,rack,sys_compute,Carbon steel (flat & long products),Server racks & enclosures
+steel,switchgear,sys_power,Carbon steel (flat & long products),MV / LV switchgear & switchboards
+steel,hv_xfmr,sys_grid;sys_power,Carbon steel (flat & long products),Substation power transformer (>10 MVA)
+steel,transmission,sys_grid,Carbon steel (flat & long products),Transmission lines & utility substations
+struct_steel,sys_construct,sys_construct,Fabricated structural steel,Building shell & construction
+rebar,concrete,sys_construct,Reinforcing bar,Ready-mix & precast concrete
+transmission,sys_grid,sys_grid,Transmission lines & utility substations,Grid connection & generation
+crah,sys_cooling,sys_cooling,CRAH / CRAC units & fan walls,Cooling & thermal management
+cooling_tower,sys_cooling,sys_cooling,Cooling towers & dry coolers,Cooling & thermal management
+cdu,sys_cooling,sys_cooling,Liquid-cooling coolant distribution units,Cooling & thermal management
+cdu,ai_server,sys_compute,Liquid-cooling coolant distribution units,AI accelerator server (GPU / Trainium node)
+cold_plate,cdu,sys_compute;sys_cooling,Direct-to-chip cold plates & manifolds,Liquid-cooling coolant distribution units
+cold_plate,ai_server,sys_compute,Direct-to-chip cold plates & manifolds,AI accelerator server (GPU / Trainium node)
+compressor,chiller,sys_cooling,Refrigeration compressors,Chillers (air- / water-cooled)
+compressor,crah,sys_cooling,Refrigeration compressors,CRAH / CRAC units & fan walls
+pumps,chiller,sys_cooling,Centrifugal pumps,Chillers (air- / water-cooled)
+pumps,cdu,sys_compute;sys_cooling,Centrifugal pumps,Liquid-cooling coolant distribution units
+pumps,cooling_tower,sys_cooling,Centrifugal pumps,Cooling towers & dry coolers
+fans,crah,sys_cooling,Industrial fans & EC motors,CRAH / CRAC units & fan walls
+fans,cooling_tower,sys_cooling,Industrial fans & EC motors,Cooling towers & dry coolers
+fans,ai_server,sys_compute,Industrial fans & EC motors,AI accelerator server (GPU / Trainium node)
+heat_exch,chiller,sys_cooling,Heat exchangers & coils,Chillers (air- / water-cooled)
+heat_exch,crah,sys_cooling,Heat exchangers & coils,CRAH / CRAC units & fan walls
+heat_exch,cdu,sys_compute;sys_cooling,Heat exchangers & coils,Liquid-cooling coolant distribution units
+refrigerant,chiller,sys_cooling,Refrigerants (HFC / HFO),Chillers (air- / water-cooled)
+refrigerant,crah,sys_cooling,Refrigerants (HFC / HFO),CRAH / CRAC units & fan walls
+cu_tube,heat_exch,sys_compute;sys_cooling,Copper tube,Heat exchangers & coils
+cu_tube,cold_plate,sys_compute;sys_cooling,Copper tube,Direct-to-chip cold plates & manifolds
+concrete,sys_construct,sys_construct,Ready-mix & precast concrete,Building shell & construction
+cement,concrete,sys_construct,Portland cement,Ready-mix & precast concrete
+aggregates,concrete,sys_construct,Crushed stone & sand,Ready-mix & precast concrete
+fire_supp,sys_construct,sys_construct,Fire detection & suppression systems,Building shell & construction
+construction_svc,sys_construct,sys_construct,"General contracting, electrical & mechanical installation",Building shell & construction
+gas_turbine,sys_grid,sys_grid,Gas turbines (CCGT / peakers),Grid connection & generation
+wind,sys_grid,sys_grid,Wind turbine generator sets,Grid connection & generation
+nuclear,sys_grid,sys_grid,Nuclear (SMR) reactors & fuel,Grid connection & generation
+polysilicon,si_wafer,sys_compute;sys_network,Polysilicon,Prime polished silicon wafers (300mm)
+polysilicon,solar_pv,sys_grid,Polysilicon,Solar PV modules
+quartz,polysilicon,sys_compute;sys_grid;sys_network,High-purity quartz,Polysilicon
+quartz,optical_fiber,sys_network,High-purity quartz,Optical fiber & preform
+cu_refined,cu_wire,sys_cooling;sys_grid;sys_power,Refined copper (cathode),Copper wire & winding (magnet) wire
+cu_refined,cu_foil,sys_compute;sys_network,Refined copper (cathode),Electrodeposited copper foil
+cu_refined,cu_tube,sys_compute;sys_cooling,Refined copper (cathode),Copper tube
+cu_refined,pcba,sys_compute;sys_network,Refined copper (cathode),Server motherboard / accelerator baseboard (assembled)
+cu_ore,cu_refined,sys_compute;sys_cooling;sys_grid;sys_network;sys_power,Copper ores & concentrates,Refined copper (cathode)
+aluminium,transmission,sys_grid,Unwrought aluminium,Transmission lines & utility substations
+aluminium,mv_cable,sys_grid;sys_power,Unwrought aluminium,Medium & high-voltage power cable
+aluminium,heat_exch,sys_compute;sys_cooling,Unwrought aluminium,Heat exchangers & coils
+aluminium,rack,sys_compute,Unwrought aluminium,Server racks & enclosures
+bauxite,aluminium,sys_compute;sys_cooling;sys_grid;sys_power,Bauxite,Unwrought aluminium
+iron_ore,steel,sys_compute;sys_construct;sys_grid;sys_power,Iron ore,Carbon steel (flat & long products)
+iron_ore,goes,sys_grid;sys_power,Iron ore,Grain-oriented electrical steel
+gallium_germanium,logic_wafer,sys_compute;sys_network,"Gallium, germanium, indium (unwrought)",Leading-edge logic wafer fabrication (<=5nm)
+gallium_germanium,inp_wafer,sys_network,"Gallium, germanium, indium (unwrought)",Indium phosphide / GaAs substrates
+gallium_germanium,optical_fiber,sys_network,"Gallium, germanium, indium (unwrought)",Optical fiber & preform
+gallium_germanium,power_semi,sys_compute;sys_grid;sys_power,"Gallium, germanium, indium (unwrought)",Power semiconductors (IGBT / SiC MOSFET)
+tantalum,passives,sys_compute;sys_network,Tantalum,Passive components (MLCC & tantalum capacitors & inductors)
+rare_earths,fans,sys_compute;sys_cooling,Rare-earth metals (magnets),Industrial fans & EC motors
+rare_earths,wind,sys_grid,Rare-earth metals (magnets),Wind turbine generator sets
+rare_earths,pumps,sys_compute;sys_cooling,Rare-earth metals (magnets),Centrifugal pumps
+helium,logic_wafer,sys_compute;sys_network,Helium,Leading-edge logic wafer fabrication (<=5nm)
+helium,mem_wafer,sys_compute,Helium,DRAM / NAND wafer fabrication
+helium,optical_fiber,sys_network,Helium,Optical fiber & preform
+neon,fab_tools,sys_compute;sys_network,Neon (lithography laser gas),Semiconductor fab equipment (lithography / deposition / etch)
+fluorspar,wet_chem,sys_compute;sys_network,Acid-grade fluorspar,High-purity process chemicals (HF / H2SO4 / H2O2)
+fluorspar,spec_gas,sys_compute;sys_network,Acid-grade fluorspar,Electronic specialty gases (NF3 / WF6 / etc.)
+fluorspar,refrigerant,sys_cooling,Acid-grade fluorspar,Refrigerants (HFC / HFO)
+lithium,battery_li,sys_compute;sys_grid;sys_power,Lithium carbonate & hydroxide,Lithium-ion battery packs (UPS / BBU / BESS)
+graphite,battery_li,sys_compute;sys_grid;sys_power,Graphite (natural & synthetic),Lithium-ion battery packs (UPS / BBU / BESS)
+nickel_cobalt,battery_li,sys_compute;sys_grid;sys_power,Nickel & cobalt (unwrought),Lithium-ion battery packs (UPS / BBU / BESS)
+lead,battery_pb,sys_power,Refined lead,Lead-acid (VRLA) batteries
+tin,pcba,sys_compute;sys_network,Tin (solder),Server motherboard / accelerator baseboard (assembled)
+gold,pcba,sys_compute;sys_network,Gold (bonding & plating),Server motherboard / accelerator baseboard (assembled)
+gold,connectors,sys_compute;sys_network,Gold (bonding & plating),High-speed board connectors
+tungsten,spec_gas,sys_compute;sys_network,Tungsten ores,Electronic specialty gases (NF3 / WF6 / etc.)

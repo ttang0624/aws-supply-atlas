@@ -1,0 +1,1004 @@
+gap_type,item,description,detail
+edge_grade_C,dram -> ai_server,"Server DRAM modules (RDIMM / MRDIMM) -> AI accelerator server / rack-scale system (GPU / Trainium node, NVL72-type rack)",assumption / inference
+edge_grade_C,pcba -> battery_li,"Server motherboard / host processor module (assembled PCB) -> Lithium-ion battery packs / racks (UPS, BBU, BESS)",relies on Wikipedia
+edge_grade_C,pcba -> genset_controls,"Server motherboard / host processor module (assembled PCB) -> Genset controllers, paralleling & governor/ECM",assumption / inference
+edge_grade_C,pcba -> pdu_busway,Server motherboard / host processor module (assembled PCB) -> PDUs / busway / remote power panels,assumption / inference
+edge_grade_C,pcba -> protective_relay,Server motherboard / host processor module (assembled PCB) -> Protective relays (numerical / microprocessor),relies on Wikipedia
+edge_grade_C,battery_li -> ai_server,"Lithium-ion battery packs / racks (UPS, BBU, BESS) -> AI accelerator server / rack-scale system (GPU / Trainium node, NVL72-type rack)",assumption / inference
+edge_grade_C,battery_li -> ups,"Lithium-ion battery packs / racks (UPS, BBU, BESS) -> Uninterruptible power supply systems (static, double-conversion)",relies on Wikipedia
+edge_grade_C,genset_controls -> genset,"Genset controllers, paralleling & governor/ECM -> Diesel backup generator sets (>375 kVA; datacenter 1.5-3.5 MW)",relies on Wikipedia
+edge_grade_C,protective_relay -> switchgear,Protective relays (numerical / microprocessor) -> MV / LV switchgear & switchboards,relies on Wikipedia
+edge_grade_C,bare_pcb -> dc_scm,"Bare printed circuit board (high layer count, low-loss) -> Datacenter secure control module (OCP DC-SCM: BMC, RoT, TPM, flash)",assumption / inference
+edge_grade_C,bare_pcb -> dram,"Bare printed circuit board (high layer count, low-loss) -> Server DRAM modules (RDIMM / MRDIMM)",assumption / inference
+edge_grade_C,bare_pcb -> gpu_baseboard,"Bare printed circuit board (high layer count, low-loss) -> Accelerator baseboard (NVIDIA HGX / OCP OAI Universal Baseboard)",assumption / inference
+edge_grade_C,bare_pcb -> nic_dpu,"Bare printed circuit board (high layer count, low-loss) -> Network interface cards, DPUs & SuperNICs (ConnectX, BlueField, OCP NIC 3.0)",assumption / inference
+edge_grade_C,bare_pcb -> ssd,"Bare printed circuit board (high layer count, low-loss) -> Enterprise SSD / NAND flash",assumption / inference
+edge_grade_C,bare_pcb -> storage_backplane,"Bare printed circuit board (high layer count, low-loss) -> Drive backplane (EDSFF / U.2 / SAS)",assumption / inference
+edge_grade_C,bare_pcb -> transceiver,"Bare printed circuit board (high layer count, low-loss) -> Pluggable optical transceiver (400G/800G/1.6T; OSFP, QSFP-DD)",assumption / inference
+edge_grade_C,dac_cable -> sys_network,Passive direct-attach copper cable (DAC) & linear active copper (LACC/ACC) -> Networking,assumption / inference
+edge_grade_C,ic_substrate -> switch_asic,"IC package substrate (FC-BGA, ABF build-up on glass-reinforced core) -> Switch ASIC (merchant / NVLink switch silicon) as a packaged part",assumption / inference
+edge_grade_C,logic_wafer -> bmc_chip,Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm) -> Baseboard management controller SoC (e.g. AST2600),assumption / inference
+edge_grade_C,logic_wafer -> lsi_bridge,"Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm) -> Local silicon interconnect / Si bridge die (CoWoS-L LSI, EMIB-type)",assumption / inference
+edge_grade_C,logic_wafer -> nic_asic,Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm) -> NIC / DPU controller IC (Ethernet/InfiniBand adapter silicon),assumption / inference
+edge_grade_C,logic_wafer -> si_interposer,Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm) -> Silicon interposer with TSVs (CoWoS-S-type passive interposer),assumption / inference
+edge_grade_C,passives -> pcba,Passive components (MLCC & tantalum capacitors & inductors) -> Server motherboard / host processor module (assembled PCB),assumption / inference
+edge_grade_C,passives -> vrm,Passive components (MLCC & tantalum capacitors & inductors) -> Multiphase voltage regulator (CPU/GPU core VR on board),assumption / inference
+edge_grade_C,si_wafer -> igbt_module,Prime polished silicon wafers (300mm) -> IGBT power modules,relies on Wikipedia
+edge_grade_C,si_wafer -> sipho_pic,"Prime polished silicon wafers (300mm) -> Silicon photonics PIC (modulators, Ge photodiodes, couplers)",assumption / inference
+edge_grade_C,si_wafer -> thyristor,Prime polished silicon wafers (300mm) -> Thyristors (SCR) for static transfer switches / rectifiers,assumption / inference
+edge_grade_C,igbt_module -> power_semi,IGBT power modules -> Power semiconductors (IGBT / SiC MOSFET / thyristors),relies on Wikipedia
+edge_grade_C,thyristor -> ups,"Thyristors (SCR) for static transfer switches / rectifiers -> Uninterruptible power supply systems (static, double-conversion)",relies on Wikipedia
+edge_grade_C,cu_foil -> ic_substrate,"Copper foil (electrodeposited; ultra-thin carrier foil for substrates) -> IC package substrate (FC-BGA, ABF build-up on glass-reinforced core)",assumption / inference
+edge_grade_C,breakers -> pdu_busway,"Circuit breakers (MV vacuum/SF6, LV ACB/MCCB) -> PDUs / busway / remote power panels",assumption / inference
+edge_grade_C,breakers -> switchgear,"Circuit breakers (MV vacuum/SF6, LV ACB/MCCB) -> MV / LV switchgear & switchboards",relies on Wikipedia
+edge_grade_C,mv_cable -> sys_power,"Medium & high-voltage power cable (XLPE, 5-35 kV+) -> Power & electrical distribution (on-site)",assumption / inference
+edge_grade_C,lv_cable -> sys_power,Low-voltage building wire & cable (<=1 kV) -> Power & electrical distribution (on-site),assumption / inference
+edge_grade_C,power_semi -> bess,Power semiconductors (IGBT / SiC MOSFET / thyristors) -> Grid-scale battery storage,assumption / inference
+edge_grade_C,power_semi -> solar_pv,Power semiconductors (IGBT / SiC MOSFET / thyristors) -> Solar PV modules,assumption / inference
+edge_grade_C,power_semi -> ups,"Power semiconductors (IGBT / SiC MOSFET / thyristors) -> Uninterruptible power supply systems (static, double-conversion)",relies on Wikipedia
+edge_grade_C,power_semi -> bess_pcs,Power semiconductors (IGBT / SiC MOSFET / thyristors) -> Power conversion system (bidirectional inverter) & transformer,assumption / inference
+edge_grade_C,power_stage -> ibc_converter,Smart power stage / DrMOS (driver + HS/LS MOSFETs co-packaged) -> 48V-to-12V/low-voltage intermediate bus converter (board level),assumption / inference
+edge_grade_C,vfd -> cdu,"Variable frequency drives (compressor, pump, fan) -> Coolant distribution units (liquid-to-liquid, in-row)",assumption / inference
+edge_grade_C,vfd -> pumps,"Variable frequency drives (compressor, pump, fan) -> Centrifugal pumps (chilled/condenser water, CDU pumps)",assumption / inference
+edge_grade_C,battery_pb -> genset,Lead-acid (VRLA / AGM) stationary batteries -> Diesel backup generator sets (>375 kVA; datacenter 1.5-3.5 MW),relies on Wikipedia
+edge_grade_C,bushings -> mv_xfmr,Transformer bushings (OIP / RIP condenser; porcelain or composite) -> Medium-voltage distribution / unit-substation transformer (liquid & dry-type),relies on Wikipedia
+edge_grade_C,cu_wire -> chiller,Copper wire rod & bare drawn wire (8 mm rod) -> Chillers (water-cooled centrifugal / air-cooled screw),assumption / inference
+edge_grade_C,cu_wire -> ec_motor,Copper wire rod & bare drawn wire (8 mm rod) -> EC (electronically commutated) external-rotor motor with integrated drive,assumption / inference
+edge_grade_C,cu_wire -> magnet_wire,"Copper wire rod & bare drawn wire (8 mm rod) -> Magnet (winding) wire, enamelled round/rectangular, Cu or Al",relies on Wikipedia
+edge_grade_C,cu_wire -> pm_motor,Copper wire rod & bare drawn wire (8 mm rod) -> High-speed permanent-magnet synchronous motor (compressor/pump drive),assumption / inference
+edge_grade_C,cu_wire -> power_inductor,"Copper wire rod & bare drawn wire (8 mm rod) -> UPS magnetics (filter inductors, isolation transformers)",assumption / inference
+edge_grade_C,cu_wire -> psu_transformer,"Copper wire rod & bare drawn wire (8 mm rod) -> High-frequency power transformer (LLC, current sense)",assumption / inference
+edge_grade_C,cu_wire -> wind_generator,Copper wire rod & bare drawn wire (8 mm rod) -> Wind generator (DFIG or direct-drive PMSG),assumption / inference
+edge_grade_C,magnet_wire -> alternator,"Magnet (winding) wire, enamelled round/rectangular, Cu or Al -> AC generators / alternators (>750 kVA)",relies on Wikipedia
+edge_grade_C,magnet_wire -> power_inductor,"Magnet (winding) wire, enamelled round/rectangular, Cu or Al -> UPS magnetics (filter inductors, isolation transformers)",relies on Wikipedia
+edge_grade_C,power_inductor -> ups,"UPS magnetics (filter inductors, isolation transformers) -> Uninterruptible power supply systems (static, double-conversion)",assumption / inference
+edge_grade_C,power_inductor -> vrm,"UPS magnetics (filter inductors, isolation transformers) -> Multiphase voltage regulator (CPU/GPU core VR on board)",assumption / inference
+edge_grade_C,steel -> chw_piping,"Carbon steel (flat & long products) -> Chilled-water / condenser-water / TCS piping (steel, stainless, copper) & fittings",assumption / inference
+edge_grade_C,steel -> cooling_tower,Carbon steel (flat & long products) -> Cooling towers (open/closed-circuit) & dry/adiabatic coolers,assumption / inference
+edge_grade_C,steel -> galv_steel_sheet,"Carbon steel (flat & long products) -> Hot-dip zinc-coated steel sheet (SGCC, JIS G3302)",assumption / inference
+edge_grade_C,steel -> genset,Carbon steel (flat & long products) -> Diesel backup generator sets (>375 kVA; datacenter 1.5-3.5 MW),relies on Wikipedia
+edge_grade_C,steel -> gt_forgings,Carbon steel (flat & long products) -> Large rotor discs & seamless rolled rings (nickel superalloy / alloy-steel forgings),assumption / inference
+edge_grade_C,steel -> sprinkler,"Carbon steel (flat & long products) -> Pre-action / double-interlock sprinkler systems (heads, valves, pipe)",assumption / inference
+edge_grade_C,steel -> steel_forgings,"Carbon steel (flat & long products) -> Steel forgings (crankshafts, rods)",assumption / inference
+edge_grade_C,steel -> wind_bearings,"Carbon steel (flat & long products) -> Large-diameter main, yaw and pitch bearings",assumption / inference
+edge_grade_C,steel -> wind_gearbox,Carbon steel (flat & long products) -> Wind gearbox,assumption / inference
+edge_grade_C,fuel_tank -> genset,Genset sub-base / day fuel tanks (steel) -> Diesel backup generator sets (>375 kVA; datacenter 1.5-3.5 MW),relies on Wikipedia
+edge_grade_C,ndfeb_magnet -> spindle_motor,Sintered NdFeB permanent magnets -> HDD spindle motor (fluid dynamic bearing),assumption / inference
+edge_grade_C,sprinkler -> fire_supp,"Pre-action / double-interlock sprinkler systems (heads, valves, pipe) -> Fire detection & suppression systems",assumption / inference
+edge_grade_C,steel_deck_joist -> roofing,"Steel roof/floor deck & open-web joists -> Roofing system (TPO/EPDM membrane, polyiso insulation, steel deck)",assumption / inference
+edge_grade_C,zinc -> film_capacitor,"Refined zinc (SHG) -> Film capacitors (PP dielectric; DC-link, AC filter)",relies on Wikipedia
+edge_grade_C,compressor -> crah,Refrigeration compressors - screw / scroll (incl. PM-motor variable-speed screw) -> CRAH / CRAC units & fan walls,assumption / inference
+edge_grade_C,pumps -> chiller,"Centrifugal pumps (chilled/condenser water, CDU pumps) -> Chillers (water-cooled centrifugal / air-cooled screw)",assumption / inference
+edge_grade_C,pumps -> cooling_tower,"Centrifugal pumps (chilled/condenser water, CDU pumps) -> Cooling towers (open/closed-circuit) & dry/adiabatic coolers",assumption / inference
+edge_grade_C,fans -> dry_cooler,"Industrial fans (EC plug fans, axial tower fans) -> Dry coolers / adiabatic fluid coolers",assumption / inference
+edge_grade_C,heat_exch -> cdu,"Heat exchangers & coils (umbrella) -> Coolant distribution units (liquid-to-liquid, in-row)",assumption / inference
+edge_grade_C,heat_exch -> chiller,Heat exchangers & coils (umbrella) -> Chillers (water-cooled centrifugal / air-cooled screw),assumption / inference
+edge_grade_C,heat_exch -> crah,Heat exchangers & coils (umbrella) -> CRAH / CRAC units & fan walls,assumption / inference
+edge_grade_C,fin_coil -> chiller,"Finned-tube coil (copper tube, aluminium fins) -> Chillers (water-cooled centrifugal / air-cooled screw)",assumption / inference
+edge_grade_C,fin_coil -> dry_cooler,"Finned-tube coil (copper tube, aluminium fins) -> Dry coolers / adiabatic fluid coolers",assumption / inference
+edge_grade_C,fin_coil -> rdhx,"Finned-tube coil (copper tube, aluminium fins) -> Rear-door heat exchangers (rack-level liquid-to-air)",assumption / inference
+edge_grade_C,quartz -> fiber_preform,High-purity quartz (HPQ) -> Optical fiber preform (Ge-doped silica core rod + cladding),assumption / inference
+edge_grade_C,quartz -> fused_silica_filler,High-purity quartz (HPQ) -> Fused / spherical silica filler,assumption / inference
+edge_grade_C,quartz -> silicon_metal,High-purity quartz (HPQ) -> Silicon metal (metallurgical grade),assumption / inference
+edge_grade_C,fiber_preform -> optical_fiber,Optical fiber preform (Ge-doped silica core rod + cladding) -> Optical fiber (single-mode / multimode glass fiber),relies on Wikipedia
+edge_grade_C,silicon_metal -> sicl4,Silicon metal (metallurgical grade) -> Silicon tetrachloride (high purity),assumption / inference
+edge_grade_C,cu_refined -> braze_alloy,"Refined copper (cathode) -> Brazing filler alloys (Cu-P, Cu-Ag-P, Ni-based) for coils, cold plates, BPHE",assumption / inference
+edge_grade_C,cu_refined -> busbar,"Refined copper (cathode) -> Copper / aluminium busbars & conductor bars, rods, tubes",relies on Wikipedia
+edge_grade_C,cu_refined -> connectors,"Refined copper (cathode) -> High-speed board, backplane & busbar connectors",assumption / inference
+edge_grade_C,cu_refined -> cu_plate,Refined copper (cathode) -> Copper plate / strip / bar for cold plates (OFHC/C1100),assumption / inference
+edge_grade_C,cu_refined -> cucr_contact,Refined copper (cathode) -> Copper-chromium contact material (VI contacts),relies on Wikipedia
+edge_grade_C,cu_refined -> dbc_substrate,Refined copper (cathode) -> Direct-bonded-copper ceramic substrates (Al2O3/AlN/Si3N4),assumption / inference
+edge_grade_C,cu_refined -> micro_bumps,Refined copper (cathode) -> Micro-bumps (Cu pillar with SnAg solder cap),assumption / inference
+edge_grade_C,cu_refined -> pcb_plating_chem,"Refined copper (cathode) -> PCB copper metallization chemistry (electroless Cu, electroplating)",assumption / inference
+edge_grade_C,cu_refined -> pcba,Refined copper (cathode) -> Server motherboard / host processor module (assembled PCB),assumption / inference
+edge_grade_C,cu_refined -> pkg_lid,Refined copper (cathode) -> Package lid / heat spreader and stiffener ring (Ni-plated Cu lid; Cu or steel stiffener),assumption / inference
+edge_grade_C,cu_refined -> pv_ribbon,Refined copper (cathode) -> Tinned-copper interconnect ribbon,assumption / inference
+edge_grade_C,cu_refined -> rack_busbar,Refined copper (cathode) -> Rack DC busbar (ORv3 48-54 V; high-power busbar),assumption / inference
+edge_grade_C,cu_refined -> rdl_interposer,"Refined copper (cathode) -> Organic RDL interposer / redistribution layers (polymer dielectric + Cu; CoWoS-R, InFO)",assumption / inference
+edge_grade_C,cu_refined -> silver_plated_cu_wire,Refined copper (cathode) -> Silver-plated copper conductor,assumption / inference
+edge_grade_C,cu_refined -> tsv,Refined copper (cathode) -> Through-silicon via formation (Cu-filled TSV; process step),assumption / inference
+edge_grade_C,braze_alloy -> bphe,"Brazing filler alloys (Cu-P, Cu-Ag-P, Ni-based) for coils, cold plates, BPHE -> Brazed plate heat exchanger (stainless plates, Cu or Ni braze)",assumption / inference
+edge_grade_C,braze_alloy -> fin_coil,"Brazing filler alloys (Cu-P, Cu-Ag-P, Ni-based) for coils, cold plates, BPHE -> Finned-tube coil (copper tube, aluminium fins)",assumption / inference
+edge_grade_C,busbar -> pdu_busway,"Copper / aluminium busbars & conductor bars, rods, tubes -> PDUs / busway / remote power panels",relies on Wikipedia
+edge_grade_C,busbar -> switchgear,"Copper / aluminium busbars & conductor bars, rods, tubes -> MV / LV switchgear & switchboards",relies on Wikipedia
+edge_grade_C,cu_tape -> mv_cable,"Copper tape / strip (cable screens) -> Medium & high-voltage power cable (XLPE, 5-35 kV+)",relies on Wikipedia
+edge_grade_C,cucr_contact -> vacuum_interrupter,Copper-chromium contact material (VI contacts) -> Vacuum interrupters (vacuum bottles),relies on Wikipedia
+edge_grade_C,dbc_substrate -> igbt_module,Direct-bonded-copper ceramic substrates (Al2O3/AlN/Si3N4) -> IGBT power modules,assumption / inference
+edge_grade_C,pkg_lid -> cpu,Package lid / heat spreader and stiffener ring (Ni-plated Cu lid; Cu or steel stiffener) -> Server CPU (packaged; monolithic or chiplet),assumption / inference
+edge_grade_C,pkg_lid -> gpu,Package lid / heat spreader and stiffener ring (Ni-plated Cu lid; Cu or steel stiffener) -> GPU / AI accelerator (packaged module: logic die(s) + HBM on interposer + substrate + lid),assumption / inference
+edge_grade_C,sulfuric_acid -> cu_refined,Sulfuric acid (for fluorspar -> HF) -> Refined copper (cathode),assumption / inference
+edge_grade_C,sulfuric_acid -> iron_sulfate,Sulfuric acid (for fluorspar -> HF) -> Iron (ferrous) sulfate,assumption / inference
+edge_grade_C,sulfuric_acid -> pcb_plating_chem,"Sulfuric acid (for fluorspar -> HF) -> PCB copper metallization chemistry (electroless Cu, electroplating)",assumption / inference
+edge_grade_C,sulfuric_acid -> phosphoric_acid,Sulfuric acid (for fluorspar -> HF) -> Phosphoric acid (purified / wet-process),assumption / inference
+edge_grade_C,aluminium -> al_capacitor_foil,Unwrought aluminium -> Etched aluminium capacitor foil (anode/cathode),relies on Wikipedia
+edge_grade_C,aluminium -> al_fin_stock,Unwrought aluminium -> Aluminium fin stock (thin strip/foil),assumption / inference
+edge_grade_C,aluminium -> busbar,"Unwrought aluminium -> Copper / aluminium busbars & conductor bars, rods, tubes",relies on Wikipedia
+edge_grade_C,aluminium -> cable_tray,Unwrought aluminium -> Cable trays & overhead support systems (steel/aluminium),assumption / inference
+edge_grade_C,aluminium -> film_capacitor,"Unwrought aluminium -> Film capacitors (PP dielectric; DC-link, AC filter)",relies on Wikipedia
+edge_grade_C,aluminium -> rack,Unwrought aluminium -> Server rack frame & enclosure (ORv3 / EIA 19in),assumption / inference
+edge_grade_C,al_capacitor_foil -> electrolytic_capacitor,"Etched aluminium capacitor foil (anode/cathode) -> Aluminium electrolytic capacitors (large can, DC link)",relies on Wikipedia
+edge_grade_C,al_rod -> lv_cable,Aluminium wire rod (EC grade) for conductors/windings -> Low-voltage building wire & cable (<=1 kV),relies on Wikipedia
+edge_grade_C,al_rod -> magnet_wire,"Aluminium wire rod (EC grade) for conductors/windings -> Magnet (winding) wire, enamelled round/rectangular, Cu or Al",relies on Wikipedia
+edge_grade_C,film_capacitor -> ups,"Film capacitors (PP dielectric; DC-link, AC filter) -> Uninterruptible power supply systems (static, double-conversion)",relies on Wikipedia
+edge_grade_C,bauxite -> ath,Bauxite -> Aluminium trihydroxide (flame retardant),assumption / inference
+edge_grade_C,alumina -> dbc_substrate,"Alumina (aluminium oxide, Bayer process) -> Direct-bonded-copper ceramic substrates (Al2O3/AlN/Si3N4)",assumption / inference
+edge_grade_C,alumina -> porcelain_insulator,"Alumina (aluminium oxide, Bayer process) -> Electrical porcelain insulator housings",assumption / inference
+edge_grade_C,alumina -> separator,"Alumina (aluminium oxide, Bayer process) -> Li-ion separator film (PE/PP microporous, ceramic-coated)",assumption / inference
+edge_grade_C,alumina -> technical_ceramic,"Alumina (aluminium oxide, Bayer process) -> Technical alumina ceramic envelopes / insulator bodies",assumption / inference
+edge_grade_C,ath -> lszh_compound,Aluminium trihydroxide (flame retardant) -> Low-smoke zero-halogen jacket compound,assumption / inference
+edge_grade_C,iron_ore -> goes,"Iron ore -> Grain-oriented electrical steel (CGO / HI-B, domain-refined)",assumption / inference
+edge_grade_C,pig_iron -> engine_castings,"Pig iron (blast furnace hot metal) -> Engine iron castings (blocks, heads, liners)",assumption / inference
+edge_grade_C,pig_iron -> wind_castings,"Pig iron (blast furnace hot metal) -> Large ductile-iron castings (rotor hub, bedplate)",assumption / inference
+edge_grade_C,ahf -> fluorocarbon_etch,"Anhydrous hydrogen fluoride -> Fluorocarbon etch gases (C4F6, C4F8, CF4, CHF3)",assumption / inference
+edge_grade_C,ahf -> nf3,Anhydrous hydrogen fluoride -> Nitrogen trifluoride (CVD chamber clean),assumption / inference
+edge_grade_C,ahf -> wf6,Anhydrous hydrogen fluoride -> Tungsten hexafluoride (W CVD precursor),assumption / inference
+edge_grade_C,hf -> sf6,Hydrogen fluoride (anhydrous / aqueous) -> Sulfur hexafluoride (SF6),assumption / inference
+edge_grade_C,hf_anhydrous -> fk5112,Anhydrous hydrogen fluoride (AHF) -> FK-5-1-12 (perfluoro(2-methyl-3-pentanone)),assumption / inference
+edge_grade_C,hf_anhydrous -> hfc227ea,"Anhydrous hydrogen fluoride (AHF) -> HFC-227ea (heptafluoropropane, FM-200)",assumption / inference
+edge_grade_C,hf_anhydrous -> lipf6,Anhydrous hydrogen fluoride (AHF) -> Lithium hexafluorophosphate (LiPF6),relies on Wikipedia
+edge_grade_C,hf_anhydrous -> r1233zd,"Anhydrous hydrogen fluoride (AHF) -> HCFO-1233zd(E) (trans-1-chloro-3,3,3-trifluoropropene)",assumption / inference
+edge_grade_C,ni_plating -> cold_plate,Nickel plating (electroless/electrolytic) on copper cold plates -> Direct-to-chip cold plates (skived/microchannel copper),assumption / inference
+edge_grade_C,ss_316 -> bphe,"Austenitic stainless steel (304/316L) flat & tube -> Brazed plate heat exchanger (stainless plates, Cu or Ni braze)",assumption / inference
+edge_grade_C,lead -> lead_oxide,Refined lead -> Lead oxide (leady oxide / litharge),assumption / inference
+edge_grade_C,tin -> pv_ribbon,Tin (refined) -> Tinned-copper interconnect ribbon,assumption / inference
+edge_grade_C,solder_bump -> adv_pkg,"C4 bumps and BGA solder balls (SnAg / SAC alloys) -> Advanced 2.5D/3D packaging (CoWoS-S/R/L, SoIC, EMIB-type)",assumption / inference
+edge_grade_C,solder_bump -> cpu,C4 bumps and BGA solder balls (SnAg / SAC alloys) -> Server CPU (packaged; monolithic or chiplet),assumption / inference
+edge_grade_C,solder_bump -> gpu,C4 bumps and BGA solder balls (SnAg / SAC alloys) -> GPU / AI accelerator (packaged module: logic die(s) + HBM on interposer + substrate + lid),assumption / inference
+edge_grade_C,solder_bump -> ic_substrate,"C4 bumps and BGA solder balls (SnAg / SAC alloys) -> IC package substrate (FC-BGA, ABF build-up on glass-reinforced core)",assumption / inference
+edge_grade_C,gold -> ic_substrate,"Gold (bonding & plating) -> IC package substrate (FC-BGA, ABF build-up on glass-reinforced core)",assumption / inference
+edge_grade_C,tungsten -> pcb_drill_bit,Tungsten (ores; metal for targets; WF6 feed) -> PCB micro-drill bits (tungsten carbide),assumption / inference
+edge_grade_C,tungsten -> sputter_target,"Tungsten (ores; metal for targets; WF6 feed) -> Sputtering targets (high-purity Cu, Ta, Ti, Co, W, Ru)",assumption / inference
+edge_grade_C,ag_contact -> breakers,"Silver-based contact materials (AgW, AgSnO2, AgNi) -> Circuit breakers (MV vacuum/SF6, LV ACB/MCCB)",assumption / inference
+edge_grade_C,ag_contact -> vacuum_interrupter,"Silver-based contact materials (AgW, AgSnO2, AgNi) -> Vacuum interrupters (vacuum bottles)",relies on Wikipedia
+edge_grade_C,apt -> spec_gas,Ammonium paratungstate (APT) / tungsten oxide -> Electronic specialty gases (aggregate),assumption / inference
+edge_grade_C,bphe -> cdu,"Brazed plate heat exchanger (stainless plates, Cu or Ni braze) -> Coolant distribution units (liquid-to-liquid, in-row)",assumption / inference
+edge_grade_C,bphe -> chiller,"Brazed plate heat exchanger (stainless plates, Cu or Ni braze) -> Chillers (water-cooled centrifugal / air-cooled screw)",assumption / inference
+edge_grade_C,control_valve -> cdu,"Modulating control valves, isolation valves (CW / TCS loop) -> Coolant distribution units (liquid-to-liquid, in-row)",assumption / inference
+edge_grade_C,control_valve -> chw_piping,"Modulating control valves, isolation valves (CW / TCS loop) -> Chilled-water / condenser-water / TCS piping (steel, stainless, copper) & fittings",assumption / inference
+edge_grade_C,azole_inhibitor -> water_treat,"Azole corrosion inhibitors (benzotriazole / tolyltriazole) & biocides (glutaraldehyde, isothiazolinone) -> Cooling tower water treatment chemicals (scale/corrosion inhibitors, biocides, acid)",assumption / inference
+edge_grade_C,r134a -> r513a,"HFC-134a (1,1,1,2-tetrafluoroethane) -> R-513A blend (HFO-1234yf / HFC-134a)",assumption / inference
+edge_grade_C,r513a -> chiller,R-513A blend (HFO-1234yf / HFC-134a) -> Chillers (water-cooled centrifugal / air-cooled screw),assumption / inference
+edge_grade_C,r1234yf -> r513a,"HFO-1234yf (2,3,3,3-tetrafluoropropene) -> R-513A blend (HFO-1234yf / HFC-134a)",assumption / inference
+edge_grade_C,hcc240fa -> r1233zd,"HCC-240fa (1,1,1,3,3-pentachloropropane) -> HCFO-1233zd(E) (trans-1-chloro-3,3,3-trifluoropropene)",assumption / inference
+edge_grade_C,nickel -> connectors,"Nickel, class 1 (>99% Ni: cathode, briquette, powder) -> High-speed board, backplane & busbar connectors",assumption / inference
+edge_grade_C,nickel -> braze_alloy,"Nickel, class 1 (>99% Ni: cathode, briquette, powder) -> Brazing filler alloys (Cu-P, Cu-Ag-P, Ni-based) for coils, cold plates, BPHE",assumption / inference
+edge_grade_C,nickel -> ni_plating,"Nickel, class 1 (>99% Ni: cathode, briquette, powder) -> Nickel plating (electroless/electrolytic) on copper cold plates",assumption / inference
+edge_grade_C,nickel -> sputter_target,"Nickel, class 1 (>99% Ni: cathode, briquette, powder) -> Sputtering targets (high-purity Cu, Ta, Ti, Co, W, Ru)",assumption / inference
+edge_grade_C,nickel -> ss_316,"Nickel, class 1 (>99% Ni: cathode, briquette, powder) -> Austenitic stainless steel (304/316L) flat & tube",assumption / inference
+edge_grade_C,phosphoric_acid -> iron_phosphate,Phosphoric acid (purified / wet-process) -> Iron(III) phosphate (battery grade FePO4),relies on Wikipedia
+edge_grade_C,chlorine -> fiber_preform,Chlorine -> Optical fiber preform (Ge-doped silica core rod + cladding),assumption / inference
+edge_grade_C,chlorine -> gecl4,Chlorine -> Germanium tetrachloride (fibre grade),assumption / inference
+edge_grade_C,chlorine -> hcc240fa,"Chlorine -> HCC-240fa (1,1,1,3,3-pentachloropropane)",assumption / inference
+edge_grade_C,chlorine -> sicl4,Chlorine -> Silicon tetrachloride (high purity),assumption / inference
+edge_grade_C,gecl4 -> fiber_preform,Germanium tetrachloride (fibre grade) -> Optical fiber preform (Ge-doped silica core rod + cladding),relies on Wikipedia
+edge_grade_C,sicl4 -> fiber_preform,Silicon tetrachloride (high purity) -> Optical fiber preform (Ge-doped silica core rod + cladding),relies on Wikipedia
+edge_grade_C,ethylene -> pvc_compound,Ethylene -> PVC compound (plasticised),assumption / inference
+edge_grade_C,pe_resin -> lszh_compound,"Polyethylene resins (LDPE, HDPE, UHMWPE) -> Low-smoke zero-halogen jacket compound",assumption / inference
+edge_grade_C,pe_resin -> mv_cable,"Polyethylene resins (LDPE, HDPE, UHMWPE) -> Medium & high-voltage power cable (XLPE, 5-35 kV+)",relies on Wikipedia
+edge_grade_C,pe_resin -> semicon_compound,"Polyethylene resins (LDPE, HDPE, UHMWPE) -> Semiconductive shield compound (carbon-black-filled polymer)",assumption / inference
+edge_grade_C,pe_resin -> xlpe_compound,"Polyethylene resins (LDPE, HDPE, UHMWPE) -> Crosslinkable PE insulation compound (LDPE + peroxide)",relies on Wikipedia
+edge_grade_C,pvc_compound -> lv_cable,PVC compound (plasticised) -> Low-voltage building wire & cable (<=1 kV),relies on Wikipedia
+edge_grade_C,roofing -> sys_construct,"Roofing system (TPO/EPDM membrane, polyiso insulation, steel deck) -> Building shell & construction",assumption / inference
+edge_grade_C,steel_scrap -> engine_castings,"Ferrous scrap (HMS, shredded) -> Engine iron castings (blocks, heads, liners)",assumption / inference
+edge_grade_C,steel_scrap -> noes,"Ferrous scrap (HMS, shredded) -> Non-oriented electrical steel (NOES / CRNGO)",assumption / inference
+edge_grade_C,steel_scrap -> wind_castings,"Ferrous scrap (HMS, shredded) -> Large ductile-iron castings (rotor hub, bedplate)",assumption / inference
+edge_grade_C,noes -> power_inductor,"Non-oriented electrical steel (NOES / CRNGO) -> UPS magnetics (filter inductors, isolation transformers)",assumption / inference
+edge_grade_C,graphite_electrode -> eaf_steel,"Graphite electrodes (UHP, needle-coke based) -> EAF crude steel (scrap-based)",assumption / inference
+edge_grade_C,limestone -> glass_yarn,Limestone & calcareous stone (kiln feed) -> Glass fibre yarn (fine continuous filament; E/T/low-Dk glass),assumption / inference
+edge_grade_C,gypsum -> cement,Gypsum (set retarder; wallboard) -> Portland & blended cement (incl. Type IL portland-limestone),assumption / inference
+edge_grade_C,gypsum -> gypsum_board,Gypsum (set retarder; wallboard) -> Gypsum wallboard (fire-rated partitions),assumption / inference
+edge_grade_C,gypsum_board -> sys_construct,Gypsum wallboard (fire-rated partitions) -> Building shell & construction,assumption / inference
+edge_grade_C,admixtures -> concrete,"Concrete chemical admixtures (superplasticizers, retarders) -> Ready-mix & precast concrete",assumption / inference
+edge_grade_C,insulation -> chw_piping,"Building & pipe insulation (mineral wool, polyiso, elastomeric) -> Chilled-water / condenser-water / TCS piping (steel, stainless, copper) & fittings",assumption / inference
+edge_grade_C,insulation -> roofing,"Building & pipe insulation (mineral wool, polyiso, elastomeric) -> Roofing system (TPO/EPDM membrane, polyiso insulation, steel deck)",assumption / inference
+edge_grade_C,insulation -> sys_construct,"Building & pipe insulation (mineral wool, polyiso, elastomeric) -> Building shell & construction",assumption / inference
+edge_grade_C,vesda -> fire_supp,Aspirating smoke detection (VESDA-type) & fire alarm panels -> Fire detection & suppression systems,assumption / inference
+edge_grade_C,sulfur -> h2so4_eg,Sulfur -> Electronic-grade sulfuric acid (SPM clean),assumption / inference
+edge_grade_C,sulfur -> sf6,Sulfur -> Sulfur hexafluoride (SF6),assumption / inference
+edge_grade_C,h2so4_eg -> wet_chem,Electronic-grade sulfuric acid (SPM clean) -> High-purity wet process chemicals (aggregate),assumption / inference
+edge_grade_C,pan_precursor -> carbon_fiber,Polyacrylonitrile (PAN) precursor tow -> Carbon fibre (PAN-based),assumption / inference
+edge_grade_C,acrylonitrile -> pan_precursor,Acrylonitrile -> Polyacrylonitrile (PAN) precursor tow,assumption / inference
+edge_grade_C,epoxy_resin -> bushings,"Epoxy resins (core binding, RIP bushings, cast insulation) -> Transformer bushings (OIP / RIP condenser; porcelain or composite)",relies on Wikipedia
+edge_grade_C,epoxy_resin -> composite_core_rod,"Epoxy resins (core binding, RIP bushings, cast insulation) -> Carbon/glass-fibre polymer composite core rod (ACCC/ACFR core)",assumption / inference
+edge_grade_C,epoxy_resin -> instrument_xfmr,"Epoxy resins (core binding, RIP bushings, cast insulation) -> Instrument transformers (CT / VT)",assumption / inference
+edge_grade_C,epoxy_resin -> solder_mask,"Epoxy resins (core binding, RIP bushings, cast insulation) -> Liquid photoimageable solder resist",assumption / inference
+edge_grade_C,instrument_xfmr -> protective_relay,Instrument transformers (CT / VT) -> Protective relays (numerical / microprocessor),relies on Wikipedia
+edge_grade_C,instrument_xfmr -> switchgear,Instrument transformers (CT / VT) -> MV / LV switchgear & switchboards,relies on Wikipedia
+edge_grade_C,silicone_rubber -> bushings,Silicone rubber (composite insulator housings) -> Transformer bushings (OIP / RIP condenser; porcelain or composite),assumption / inference
+edge_grade_C,kaolin -> glass_yarn,Kaolin -> Glass fibre yarn (fine continuous filament; E/T/low-Dk glass),assumption / inference
+edge_grade_C,kaolin -> porcelain_insulator,Kaolin -> Electrical porcelain insulator housings,assumption / inference
+edge_grade_C,feldspar -> porcelain_insulator,Feldspar -> Electrical porcelain insulator housings,assumption / inference
+edge_grade_C,chromium -> cucr_contact,"Chromium (ferrochromium, metal) -> Copper-chromium contact material (VI contacts)",relies on Wikipedia
+edge_grade_C,stainless_steel -> stainless_tube,Stainless steel flat products (thin strip) -> Stainless steel tube (SS304/316),assumption / inference
+edge_grade_C,stainless_steel -> uqd_coupling,Stainless steel flat products (thin strip) -> Universal quick-disconnect couplings (UQD/UQDB),assumption / inference
+edge_grade_C,stainless_steel -> vacuum_interrupter,Stainless steel flat products (thin strip) -> Vacuum interrupters (vacuum bottles),relies on Wikipedia
+edge_grade_C,mg_silicon -> trichlorosilane,"Metallurgical-grade silicon metal -> Trichlorosilane (SiHCl3), distilled",assumption / inference
+edge_grade_C,hcl -> wet_chem,Hydrogen chloride / hydrochloric acid -> High-purity wet process chemicals (aggregate),assumption / inference
+edge_grade_C,silica_sand -> solar_glass,"Industrial (glass) silica sand, low-iron -> Low-iron patterned (rolled) tempered AR-coated cover glass, 3.2 mm",assumption / inference
+edge_grade_C,bess_pcs -> bess,Power conversion system (bidirectional inverter) & transformer -> Grid-scale battery storage,assumption / inference
+edge_grade_C,gallium -> power_semi,Gallium (low-grade primary and high-purity refined) -> Power semiconductors (IGBT / SiC MOSFET / thyristors),assumption / inference
+edge_grade_C,technical_ceramic -> vacuum_interrupter,Technical alumina ceramic envelopes / insulator bodies -> Vacuum interrupters (vacuum bottles),relies on Wikipedia
+edge_grade_C,pet_coke -> aluminium,Calcined petroleum coke & coal-tar pitch (carbon anodes) -> Unwrought aluminium,assumption / inference
+edge_grade_C,germanium -> sipho_pic,"Germanium (metal, GeO2, GeCl4) -> Silicon photonics PIC (modulators, Ge photodiodes, couplers)",assumption / inference
+edge_grade_C,germanium -> logic_wafer,"Germanium (metal, GeO2, GeCl4) -> Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm)",assumption / inference
+edge_grade_C,indium -> tmin,Indium (refined metal) -> Trimethylindium (MOCVD precursor),assumption / inference
+edge_grade_C,pcam_nmc -> cathode_nmc,"NMC precursor (mixed Ni-Mn-Co hydroxide, pCAM) -> NMC cathode active material (Li Ni-Mn-Co oxide)",relies on Wikipedia
+edge_grade_C,wire_enamel -> alternator,"Wire enamels & insulating varnishes (polyvinyl formal, polyesterimide, polyamide-imide) -> AC generators / alternators (>750 kVA)",assumption / inference
+edge_grade_C,wire_enamel -> magnet_wire,"Wire enamels & insulating varnishes (polyvinyl formal, polyesterimide, polyamide-imide) -> Magnet (winding) wire, enamelled round/rectangular, Cu or Al",relies on Wikipedia
+edge_grade_C,cellulose_insulation -> mv_xfmr,"Kraft insulating paper, crepe paper & pressboard (transformerboard) -> Medium-voltage distribution / unit-substation transformer (liquid & dry-type)",relies on Wikipedia
+edge_grade_C,pulpwood -> densified_wood,"Softwood pulpwood / logs -> Laminated densified wood (clamping, supports)",assumption / inference
+edge_grade_C,aramid_paper -> mv_xfmr,"Aramid (meta-aramid, Nomex-type) insulation paper -> Medium-voltage distribution / unit-substation transformer (liquid & dry-type)",relies on Wikipedia
+edge_grade_C,natural_ester -> hv_xfmr,Natural ester dielectric fluid (soy / rapeseed based) -> Substation power transformer (>10 MVA; liquid-filled),relies on Wikipedia
+edge_grade_C,natural_ester -> mv_xfmr,Natural ester dielectric fluid (soy / rapeseed based) -> Medium-voltage distribution / unit-substation transformer (liquid & dry-type),relies on Wikipedia
+edge_grade_C,soybean_oil -> natural_ester,Soybean oil (refined) -> Natural ester dielectric fluid (soy / rapeseed based),relies on Wikipedia
+edge_grade_C,rapeseed_oil -> natural_ester,Rapeseed / canola oil -> Natural ester dielectric fluid (soy / rapeseed based),relies on Wikipedia
+edge_grade_C,crude_oil -> conductive_carbon,Crude petroleum (incl. naphthenic grades) -> Conductive carbon black (battery / cable semicon grades),relies on Wikipedia
+edge_grade_C,crude_oil -> xfmr_oil_mineral,Crude petroleum (incl. naphthenic grades) -> Mineral (naphthenic) transformer insulating oil,relies on Wikipedia
+edge_grade_C,conductive_carbon -> semicon_compound,Conductive carbon black (battery / cable semicon grades) -> Semiconductive shield compound (carbon-black-filled polymer),assumption / inference
+edge_grade_C,xfmr_accessories -> mv_xfmr,"Transformer monitoring & protection accessories (Buchholz gas relay, thermometers, pressure relief, breathers, DGA monitors) -> Medium-voltage distribution / unit-substation transformer (liquid & dry-type)",assumption / inference
+edge_grade_C,ferrosilicon -> noes,Ferrosilicon -> Non-oriented electrical steel (NOES / CRNGO),relies on Wikipedia
+edge_grade_C,silica_quartzite -> sic_powder,Silica sand / quartzite (industrial) -> Silicon carbide (Acheson / high-purity powder),relies on Wikipedia
+edge_grade_C,sic_powder -> sic_substrate,Silicon carbide (Acheson / high-purity powder) -> SiC single-crystal substrates (wafers),relies on Wikipedia
+edge_grade_C,phosphorus -> inp_wafer,Elemental phosphorus -> Indium phosphide substrates (semi-insulating / semi-conducting),assumption / inference
+edge_grade_C,phosphorus -> pcl5,Elemental phosphorus -> Phosphorus pentachloride,assumption / inference
+edge_grade_C,pcl5 -> lipf6,Phosphorus pentachloride -> Lithium hexafluorophosphate (LiPF6),relies on Wikipedia
+edge_grade_C,vacuum_interrupter -> breakers,"Vacuum interrupters (vacuum bottles) -> Circuit breakers (MV vacuum/SF6, LV ACB/MCCB)",relies on Wikipedia
+edge_grade_C,vacuum_interrupter -> oltc,"Vacuum interrupters (vacuum bottles) -> On-load / de-energized tap changers (LTC, DETC)",relies on Wikipedia
+edge_grade_C,mpo_connector -> transceiver,"MPO/MTP multi-fibre connector -> Pluggable optical transceiver (400G/800G/1.6T; OSFP, QSFP-DD)",assumption / inference
+edge_grade_C,sf6_alternative -> switchgear,"SF6-free insulating media (CO2, synthetic air, fluoronitrile/fluoroketone mixtures) -> MV / LV switchgear & switchboards",relies on Wikipedia
+edge_grade_C,sic_mosfet -> power_semi,SiC MOSFET dies & modules -> Power semiconductors (IGBT / SiC MOSFET / thyristors),relies on Wikipedia
+edge_grade_C,sic_substrate -> sic_mosfet,SiC single-crystal substrates (wafers) -> SiC MOSFET dies & modules,relies on Wikipedia
+edge_grade_C,petcoke -> sic_powder,Petroleum coke (green / calcined) -> Silicon carbide (Acheson / high-purity powder),relies on Wikipedia
+edge_grade_C,electrolytic_capacitor -> ups,"Aluminium electrolytic capacitors (large can, DC link) -> Uninterruptible power supply systems (static, double-conversion)",relies on Wikipedia
+edge_grade_C,bopp_film -> film_capacitor,"Capacitor-grade biaxially oriented polypropylene film -> Film capacitors (PP dielectric; DC-link, AC filter)",relies on Wikipedia
+edge_grade_C,xlpe_compound -> lv_cable,Crosslinkable PE insulation compound (LDPE + peroxide) -> Low-voltage building wire & cable (<=1 kV),relies on Wikipedia
+edge_grade_C,xlpe_compound -> mv_cable,"Crosslinkable PE insulation compound (LDPE + peroxide) -> Medium & high-voltage power cable (XLPE, 5-35 kV+)",relies on Wikipedia
+edge_grade_C,semicon_compound -> mv_cable,"Semiconductive shield compound (carbon-black-filled polymer) -> Medium & high-voltage power cable (XLPE, 5-35 kV+)",relies on Wikipedia
+edge_grade_C,lszh_compound -> lv_cable,Low-smoke zero-halogen jacket compound -> Low-voltage building wire & cable (<=1 kV),relies on Wikipedia
+edge_grade_C,lszh_compound -> mv_cable,"Low-smoke zero-halogen jacket compound -> Medium & high-voltage power cable (XLPE, 5-35 kV+)",relies on Wikipedia
+edge_grade_C,organic_peroxide -> xlpe_compound,Organic peroxides (dicumyl peroxide) -> Crosslinkable PE insulation compound (LDPE + peroxide),relies on Wikipedia
+edge_grade_C,iron_phosphate -> cathode_lfp,Iron(III) phosphate (battery grade FePO4) -> LFP cathode active material (LiFePO4/C),relies on Wikipedia
+edge_grade_C,phosphate_rock -> phosphorus,Phosphate rock -> Elemental phosphorus,assumption / inference
+edge_grade_C,ammonia -> pcam_nmc,"Ammonia / ammonium hydroxide -> NMC precursor (mixed Ni-Mn-Co hydroxide, pCAM)",relies on Wikipedia
+edge_grade_C,coal -> coal_tar_pitch,Coking coal -> Coal tar pitch,assumption / inference
+edge_grade_C,agm_separator -> battery_pb,Absorbent glass mat (AGM) separator -> Lead-acid (VRLA / AGM) stationary batteries,relies on Wikipedia
+edge_grade_C,calcium_metal -> battery_pb,Calcium metal (Pb-Ca grid alloy) -> Lead-acid (VRLA / AGM) stationary batteries,relies on Wikipedia
+edge_grade_C,hydrogen -> logic_wafer,Hydrogen (high purity) -> Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm),assumption / inference
+edge_grade_C,hydrogen -> mem_wafer,Hydrogen (high purity) -> DRAM / NAND wafer fabrication,assumption / inference
+edge_grade_C,resist_pag -> resist_arf,Photo-acid generators (onium / sulfonium salts) -> ArF / ArF-immersion (193 nm) photoresist,assumption / inference
+edge_grade_C,resist_pag -> resist_euv,Photo-acid generators (onium / sulfonium salts) -> EUV photoresist (chemically amplified and metal-oxide resists),assumption / inference
+edge_grade_C,resist_pag -> resist_krf,Photo-acid generators (onium / sulfonium salts) -> KrF (248 nm) and i-line photoresists,assumption / inference
+edge_grade_C,resist_solvent -> resist_arf,Resist casting solvent (PGMEA) -> ArF / ArF-immersion (193 nm) photoresist,assumption / inference
+edge_grade_C,resist_solvent -> resist_euv,Resist casting solvent (PGMEA) -> EUV photoresist (chemically amplified and metal-oxide resists),assumption / inference
+edge_grade_C,resist_solvent -> resist_krf,Resist casting solvent (PGMEA) -> KrF (248 nm) and i-line photoresists,assumption / inference
+edge_grade_C,ruthenium -> sputter_target,"Ruthenium (EUV mask capping layer; targets) -> Sputtering targets (high-purity Cu, Ta, Ti, Co, W, Ru)",assumption / inference
+edge_grade_C,nf3 -> spec_gas,Nitrogen trifluoride (CVD chamber clean) -> Electronic specialty gases (aggregate),assumption / inference
+edge_grade_C,fluorocarbon_etch -> spec_gas,"Fluorocarbon etch gases (C4F6, C4F8, CF4, CHF3) -> Electronic specialty gases (aggregate)",assumption / inference
+edge_grade_C,argon -> cz_ingot,"Argon (PVD sputter gas; CZ growth ambient) -> Monocrystalline silicon ingot (Czochralski-grown, 300mm)",assumption / inference
+edge_grade_C,nitrogen_gas -> logic_wafer,Nitrogen (bulk purge / ambient) -> Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm),assumption / inference
+edge_grade_C,nitrogen_gas -> mem_wafer,Nitrogen (bulk purge / ambient) -> DRAM / NAND wafer fabrication,assumption / inference
+edge_grade_C,nh4oh_eg -> wet_chem,Electronic-grade ammonium hydroxide (SC-1 clean) -> High-purity wet process chemicals (aggregate),assumption / inference
+edge_grade_C,ipa_eg -> wet_chem,Electronic-grade isopropyl alcohol (wafer drying) -> High-purity wet process chemicals (aggregate),assumption / inference
+edge_grade_C,upw -> logic_wafer,Ultrapure water (on-site) -> Leading-edge logic wafer fabrication (<=5nm / 3nm / 2nm),assumption / inference
+edge_grade_C,cmp_slurry -> hybrid_bond,"CMP slurries (abrasive + oxidizer chemistries for W, Cu, Ta, dielectric) -> Hybrid bonding (Cu-Cu + SiO2-SiO2 direct bond; SoIC, future HBM5 20-high)",assumption / inference
+edge_grade_C,colloidal_silica -> cmp_slurry,"Colloidal silica abrasive -> CMP slurries (abrasive + oxidizer chemistries for W, Cu, Ta, dielectric)",assumption / inference
+edge_grade_C,polyurethane -> cmp_pad,Polyurethane (pad resin) -> CMP polishing pads (polyurethane),assumption / inference
+edge_grade_C,server_chassis -> storage_sys,"Server chassis / tray sheet-metal enclosure -> Storage servers, JBOD/JBOF enclosures & arrays",assumption / inference
+edge_grade_C,soft_magnetic_core -> power_inductor,"Soft-magnetic core material (Mn-Zn ferrite, Fe-Si metal powder) -> UPS magnetics (filter inductors, isolation transformers)",assumption / inference
+edge_grade_C,soft_magnetic_core -> psu_transformer,"Soft-magnetic core material (Mn-Zn ferrite, Fe-Si metal powder) -> High-frequency power transformer (LLC, current sense)",assumption / inference
+edge_grade_C,xylenol -> ppe_resin,"2,6-Dimethylphenol (2,6-xylenol) - PPE monomer -> Polyphenylene ether (PPE/PPO) resin & vinyl-PPE oligomers",assumption / inference
+edge_grade_C,bisphenol_a -> epoxy_resin,"Bisphenol A -> Epoxy resins (core binding, RIP bushings, cast insulation)",assumption / inference
+edge_grade_C,epichlorohydrin -> epoxy_resin,"Epichlorohydrin -> Epoxy resins (core binding, RIP bushings, cast insulation)",assumption / inference
+edge_grade_C,borates -> boron_oxide,"Borate minerals (colemanite, ulexite) / boric oxide -> Boric oxide (B2O3 encapsulant)",assumption / inference
+edge_grade_C,fiber_coating -> optical_fiber,UV-cured acrylate fibre coating (primary/secondary) -> Optical fiber (single-mode / multimode glass fiber),relies on Wikipedia
+edge_grade_C,polyethylene -> twinax_cable,Polyethylene (jacket / foamed dielectric) -> High-speed twinax cable (bulk),assumption / inference
+edge_grade_C,redriver_ic -> dac_cable,Linear redriver / amplifier IC (LACC/ACC) -> Passive direct-attach copper cable (DAC) & linear active copper (LACC/ACC),assumption / inference
+no_producers,mem_wafer,DRAM / NAND wafer fabrication,code_fit=poor
+no_producers,fab_tools,Semiconductor fab equipment (aggregate),code_fit=approximate
+no_producers,breakers,"Circuit breakers (MV vacuum/SF6, LV ACB/MCCB)",code_fit=exact
+no_producers,lv_cable,Low-voltage building wire & cable (<=1 kV),code_fit=approximate
+no_producers,battery_li,"Lithium-ion battery packs / racks (UPS, BBU, BESS)",code_fit=approximate
+no_producers,cu_wire,Copper wire rod & bare drawn wire (8 mm rod),code_fit=exact
+no_producers,steel,Carbon steel (flat & long products),code_fit=approximate
+no_producers,heat_exch,Heat exchangers & coils (umbrella),code_fit=approximate
+no_producers,concrete,Ready-mix & precast concrete,code_fit=poor
+no_producers,construction_svc,"General contracting, structural, concrete, electrical & mechanical installation",code_fit=none
+no_producers,transmission,Transmission lines & utility substations,code_fit=poor
+no_producers,bess,Grid-scale battery storage,code_fit=approximate
+no_producers,nuclear,Nuclear (SMR) reactors & fuel,code_fit=approximate
+no_producers,aluminium,Unwrought aluminium,code_fit=exact
+no_producers,mag_bearing,"Active magnetic bearing system (radial/axial bearings, position sensors, bearing controller)",code_fit=poor
+no_producers,pm_motor,High-speed permanent-magnet synchronous motor (compressor/pump drive),code_fit=poor
+no_producers,ferrite_magnet,Hard ferrite (ceramic) permanent magnets,code_fit=approximate
+no_producers,ec_motor,EC (electronically commutated) external-rotor motor with integrated drive,code_fit=poor
+no_producers,vfd,"Variable frequency drives (compressor, pump, fan)",code_fit=poor
+no_producers,shell_tube_hx,"Shell-and-tube evaporator / condenser (flooded, enhanced Cu tubes, steel shell)",code_fit=poor
+no_producers,bphe,"Brazed plate heat exchanger (stainless plates, Cu or Ni braze)",code_fit=approximate
+no_producers,fin_coil,"Finned-tube coil (copper tube, aluminium fins)",code_fit=poor
+no_producers,al_fin_stock,Aluminium fin stock (thin strip/foil),code_fit=approximate
+no_producers,rdhx,Rear-door heat exchangers (rack-level liquid-to-air),code_fit=poor
+no_producers,dry_cooler,Dry coolers / adiabatic fluid coolers,code_fit=poor
+no_producers,control_valve,"Modulating control valves, isolation valves (CW / TCS loop)",code_fit=approximate
+no_producers,air_filter,Air filters (MERV 8/11 pleated),code_fit=poor
+no_producers,chw_piping,"Chilled-water / condenser-water / TCS piping (steel, stainless, copper) & fittings",code_fit=approximate
+no_producers,tcs_manifold,"Rack manifolds & hoses for TCS loop (stainless manifolds, EPDM hoses)",code_fit=poor
+no_producers,epdm_rubber,"EPDM synthetic rubber (seals, hoses)",code_fit=exact
+no_producers,ss_316,Austenitic stainless steel (304/316L) flat & tube,code_fit=approximate
+no_producers,cu_plate,Copper plate / strip / bar for cold plates (OFHC/C1100),code_fit=approximate
+no_producers,ni_plating,Nickel plating (electroless/electrolytic) on copper cold plates,code_fit=poor
+no_producers,braze_alloy,"Brazing filler alloys (Cu-P, Cu-Ag-P, Ni-based) for coils, cold plates, BPHE",code_fit=approximate
+no_producers,coolant_pg25,PG25 coolant (25% propylene glycol + inhibitors) / treated water,code_fit=approximate
+no_producers,propylene_oxide,Propylene oxide,code_fit=exact
+no_producers,azole_inhibitor,"Azole corrosion inhibitors (benzotriazole / tolyltriazole) & biocides (glutaraldehyde, isothiazolinone)",code_fit=poor
+no_producers,water_treat,"Cooling tower water treatment chemicals (scale/corrosion inhibitors, biocides, acid)",code_fit=poor
+no_producers,r1233zd,"HCFO-1233zd(E) (trans-1-chloro-3,3,3-trifluoropropene)",code_fit=poor
+no_producers,r513a,R-513A blend (HFO-1234yf / HFC-134a),code_fit=approximate
+no_producers,hfc245fa,"HFC-245fa (1,1,1,3,3-pentafluoropropane)",code_fit=exact
+no_producers,hcc240fa,"HCC-240fa (1,1,1,3,3-pentachloropropane)",code_fit=poor
+no_producers,tce,Trichloroethylene (TCE),code_fit=exact
+no_producers,sulfuric_acid,Sulfuric acid (for fluorspar -> HF),code_fit=exact
+no_producers,chlorine,Chlorine,code_fit=exact
+no_producers,ethylene,Ethylene,code_fit=exact
+no_producers,steel_deck_joist,Steel roof/floor deck & open-web joists,code_fit=poor
+no_producers,pig_iron_dri,Pig iron / DRI / HBI (scrap substitutes),code_fit=approximate
+no_producers,graphite_electrode,"Graphite electrodes (UHP, needle-coke based)",code_fit=exact
+no_producers,clinker,Cement clinker,code_fit=exact
+no_producers,scm,"Supplementary cementitious materials (fly ash, GGBF slag)",code_fit=approximate
+no_producers,admixtures,"Concrete chemical admixtures (superplasticizers, retarders)",code_fit=approximate
+no_producers,roofing,"Roofing system (TPO/EPDM membrane, polyiso insulation, steel deck)",code_fit=poor
+no_producers,insulation,"Building & pipe insulation (mineral wool, polyiso, elastomeric)",code_fit=approximate
+no_producers,gypsum_board,Gypsum wallboard (fire-rated partitions),code_fit=approximate
+no_producers,cable_tray,Cable trays & overhead support systems (steel/aluminium),code_fit=poor
+no_producers,clean_agent,"Clean-agent suppression gases (FK-5-1-12, HFC-227ea, inert IG-541/IG-55)",code_fit=approximate
+no_producers,hfc227ea,"HFC-227ea (heptafluoropropane, FM-200)",code_fit=approximate
+no_producers,sprinkler,"Pre-action / double-interlock sprinkler systems (heads, valves, pipe)",code_fit=poor
+no_producers,vesda,Aspirating smoke detection (VESDA-type) & fire alarm panels,code_fit=approximate
+no_producers,lattice_tower,Galvanized steel lattice towers & tubular steel poles,code_fit=approximate
+no_producers,oh_conductor_acsr,"Bare overhead conductor, steel-reinforced (ACSR / ACSS / TACSR / Invar)",code_fit=exact
+no_producers,al_conductor_wire,Electrical-grade aluminium wire rod & strand (incl. annealed and Al-Zr heat-resistant alloy),code_fit=approximate
+no_producers,galv_steel_core_wire,Galvanized high-strength steel core wire (ACSR core),code_fit=poor
+no_producers,composite_core_rod,Carbon/glass-fibre polymer composite core rod (ACCC/ACFR core),code_fit=poor
+no_producers,carbon_fiber,Carbon fibre (PAN-based),code_fit=approximate
+no_producers,pan_precursor,Polyacrylonitrile (PAN) precursor tow,code_fit=poor
+no_producers,glass_fiber,E-glass fibre (rovings / fabrics),code_fit=approximate
+no_producers,epoxy_resin,"Epoxy resins (core binding, RIP bushings, cast insulation)",code_fit=approximate
+no_producers,pet_foam,PET / PVC structural foam core,code_fit=poor
+no_producers,insulator_porcelain,Porcelain line & post insulators,code_fit=approximate
+no_producers,insulator_glass,Toughened glass disc insulators,code_fit=exact
+no_producers,insulator_composite,Composite (polymer) insulators: fibreglass rod + silicone rubber/EPDM housing + metal end fittings,code_fit=approximate
+no_producers,silicone_rubber,Silicone rubber (composite insulator housings),code_fit=poor
+no_producers,hv_breaker_gis,HV circuit breakers & gas-insulated switchgear (SF6),code_fit=approximate
+no_producers,sf6,Sulfur hexafluoride (SF6),code_fit=exact
+no_producers,surge_arrester,Surge (lightning) arresters,code_fit=approximate
+no_producers,ceramic_core,Ceramic cores for investment casting of cooled airfoils,code_fit=poor
+no_producers,ni_superalloy,"Nickel-base superalloy (cast & wrought, incl. Re-bearing single-crystal alloys)",code_fit=poor
+no_producers,tbc_ysz,Thermal barrier coating: 7-8 wt% yttria-stabilized zirconia top coat,code_fit=poor
+no_producers,bond_coat_mcraly,"MCrAlY / diffusion aluminide bond coat (M = Ni, Co, NiCo)",code_fit=poor
+no_producers,mo_concentrate,Molybdenum concentrate (incl. by-product of porphyry copper),code_fit=exact
+no_producers,pv_ingot,Czochralski monocrystalline (or DS multicrystalline) silicon ingot,code_fit=poor
+no_producers,quartz_crucible,Fused quartz crucible (HPQ inner layer) for CZ pulling,code_fit=poor
+no_producers,trichlorosilane,"Trichlorosilane (SiHCl3), distilled",code_fit=poor
+no_producers,hcl,Hydrogen chloride / hydrochloric acid,code_fit=exact
+no_producers,silver_paste,Silver metallization paste (front/rear contacts),code_fit=poor
+no_producers,solar_glass,"Low-iron patterned (rolled) tempered AR-coated cover glass, 3.2 mm",code_fit=poor
+no_producers,eva_resin,Ethylene-vinyl acetate (EVA) and polyolefin elastomer (POE) resin,code_fit=approximate
+no_producers,hf,Hydrogen fluoride (anhydrous / aqueous),code_fit=exact
+no_producers,pv_frame,Anodized aluminium extruded module frame,code_fit=poor
+no_producers,junction_box,"PV junction box (bypass diodes, connectors)",code_fit=poor
+no_producers,pv_ribbon,Tinned-copper interconnect ribbon,code_fit=poor
+no_producers,wind_bearings,"Large-diameter main, yaw and pitch bearings",code_fit=poor
+no_producers,wind_castings,"Large ductile-iron castings (rotor hub, bedplate)",code_fit=poor
+no_producers,steel_plate,"Heavy steel plate (towers, monopiles)",code_fit=approximate
+no_producers,ferroboron,Ferroboron (17-20% B),code_fit=poor
+no_producers,bess_rack,Battery racks/modules (cells -> modules -> packs -> racks),code_fit=approximate
+no_producers,bess_pcs,Power conversion system (bidirectional inverter) & transformer,code_fit=poor
+no_producers,bess_bos,"BESS enclosure, thermal management, fire suppression, BMS/EMS",code_fit=poor
+no_producers,enrichment_centrifuge,Gas centrifuge enrichment cascades (capital equipment),code_fit=approximate
+no_producers,nuclear_graphite,Nuclear-grade graphite (moderator & structural blocks),code_fit=poor
+no_producers,zr_cladding,Zirconium-alloy fuel cladding (LWR-type SMRs),code_fit=approximate
+no_producers,li7,Enriched lithium-7 (PWR coolant chemistry; molten salts),code_fit=poor
+no_producers,alumina,"Alumina (aluminium oxide, Bayer process)",code_fit=exact
+no_producers,pet_coke,Calcined petroleum coke & coal-tar pitch (carbon anodes),code_fit=approximate
+no_producers,pig_iron,Pig iron (blast furnace hot metal),code_fit=approximate
+no_producers,dri,Direct-reduced iron / HBI,code_fit=exact
+no_producers,nickel_intermediate,"Nickel matte / mixed hydroxide precipitate (MHP, from HPAL)",code_fit=approximate
+no_producers,nickel_sulfate,Nickel sulfate,code_fit=exact
+no_producers,cobalt_hydroxide,Cobalt hydroxide / intermediates (DRC SX-EW output),code_fit=approximate
+no_producers,apt,Ammonium paratungstate (APT) / tungsten oxide,code_fit=approximate
+no_producers,xfmr_core,"Transformer laminations, stacked & wound cores",code_fit=exact
+no_producers,noes,Non-oriented electrical steel (NOES / CRNGO),code_fit=exact
+no_producers,al_rod,Aluminium wire rod (EC grade) for conductors/windings,code_fit=approximate
+no_producers,wire_enamel,"Wire enamels & insulating varnishes (polyvinyl formal, polyesterimide, polyamide-imide)",code_fit=poor
+no_producers,kraft_pulp,"Unbleached kraft (sulfate) pulp, electrical grade",code_fit=approximate
+no_producers,densified_wood,"Laminated densified wood (clamping, supports)",code_fit=approximate
+no_producers,natural_ester,Natural ester dielectric fluid (soy / rapeseed based),code_fit=poor
+no_producers,soybean_oil,Soybean oil (refined),code_fit=approximate
+no_producers,rapeseed_oil,Rapeseed / canola oil,code_fit=approximate
+no_producers,xfmr_tank,"Transformer tank, conservator & radiators (fabricated steel)",code_fit=poor
+no_producers,xfmr_accessories,"Transformer monitoring & protection accessories (Buchholz gas relay, thermometers, pressure relief, breathers, DGA monitors)",code_fit=poor
+no_producers,silica_gel,Silica gel desiccant (breathers),code_fit=approximate
+no_producers,porcelain_insulator,Electrical porcelain insulator housings,code_fit=approximate
+no_producers,silicon_metal,Silicon metal (metallurgical grade),code_fit=exact
+no_producers,ferrosilicon,Ferrosilicon,code_fit=exact
+no_producers,mn_alloy,"Manganese ferroalloys & electrolytic manganese metal (FeMn, SiMn, EMM)",code_fit=approximate
+no_producers,phosphorus,Elemental phosphorus,code_fit=exact
+no_producers,busbar,"Copper / aluminium busbars & conductor bars, rods, tubes",code_fit=approximate
+no_producers,cucr_contact,Copper-chromium contact material (VI contacts),code_fit=poor
+no_producers,ag_contact,"Silver-based contact materials (AgW, AgSnO2, AgNi)",code_fit=poor
+no_producers,technical_ceramic,Technical alumina ceramic envelopes / insulator bodies,code_fit=poor
+no_producers,stainless_steel,Stainless steel flat products (thin strip),code_fit=approximate
+no_producers,sf6_alternative,"SF6-free insulating media (CO2, synthetic air, fluoronitrile/fluoroketone mixtures)",code_fit=poor
+no_producers,protective_relay,Protective relays (numerical / microprocessor),code_fit=poor
+no_producers,instrument_xfmr,Instrument transformers (CT / VT),code_fit=poor
+no_producers,thyristor,Thyristors (SCR) for static transfer switches / rectifiers,code_fit=exact
+no_producers,dbc_substrate,Direct-bonded-copper ceramic substrates (Al2O3/AlN/Si3N4),code_fit=poor
+no_producers,sic_powder,Silicon carbide (Acheson / high-purity powder),code_fit=approximate
+no_producers,petcoke,Petroleum coke (green / calcined),code_fit=exact
+no_producers,electrolytic_capacitor,"Aluminium electrolytic capacitors (large can, DC link)",code_fit=exact
+no_producers,bopp_film,Capacitor-grade biaxially oriented polypropylene film,code_fit=poor
+no_producers,al_capacitor_foil,Etched aluminium capacitor foil (anode/cathode),code_fit=exact
+no_producers,power_inductor,"UPS magnetics (filter inductors, isolation transformers)",code_fit=poor
+no_producers,genset_controls,"Genset controllers, paralleling & governor/ECM",code_fit=poor
+no_producers,fuel_tank,Genset sub-base / day fuel tanks (steel),code_fit=poor
+no_producers,engine_castings,"Engine iron castings (blocks, heads, liners)",code_fit=poor
+no_producers,steel_forgings,"Steel forgings (crankshafts, rods)",code_fit=poor
+no_producers,turbocharger,Turbochargers,code_fit=poor
+no_producers,fuel_injection,"Fuel injection systems (common-rail pumps, injectors)",code_fit=poor
+no_producers,xlpe_compound,Crosslinkable PE insulation compound (LDPE + peroxide),code_fit=poor
+no_producers,semicon_compound,Semiconductive shield compound (carbon-black-filled polymer),code_fit=poor
+no_producers,cu_tape,Copper tape / strip (cable screens),code_fit=approximate
+no_producers,lszh_compound,Low-smoke zero-halogen jacket compound,code_fit=poor
+no_producers,pvc_compound,PVC compound (plasticised),code_fit=approximate
+no_producers,ath,Aluminium trihydroxide (flame retardant),code_fit=approximate
+no_producers,organic_peroxide,Organic peroxides (dicumyl peroxide),code_fit=approximate
+no_producers,pe_resin,"Polyethylene resins (LDPE, HDPE, UHMWPE)",code_fit=approximate
+no_producers,pp_resin,Polypropylene resin,code_fit=exact
+no_producers,propylene,Propylene,code_fit=exact
+no_producers,pcam_nmc,"NMC precursor (mixed Ni-Mn-Co hydroxide, pCAM)",code_fit=poor
+no_producers,iron_phosphate,Iron(III) phosphate (battery grade FePO4),code_fit=poor
+no_producers,phosphoric_acid,Phosphoric acid (purified / wet-process),code_fit=approximate
+no_producers,iron_sulfate,Iron (ferrous) sulfate,code_fit=exact
+no_producers,ammonia,Ammonia / ammonium hydroxide,code_fit=approximate
+no_producers,synthetic_graphite,Synthetic graphite anode powder,code_fit=approximate
+no_producers,coal_tar_pitch,Coal tar pitch,code_fit=approximate
+no_producers,pcl5,Phosphorus pentachloride,code_fit=exact
+no_producers,cmc_sbr_binder,Water-based anode binders (CMC + SBR),code_fit=poor
+no_producers,nmp_solvent,N-methyl-2-pyrrolidone (NMP) solvent,code_fit=exact
+no_producers,conductive_carbon,Conductive carbon black (battery / cable semicon grades),code_fit=poor
+no_producers,al_battery_foil,Aluminium battery foil (cathode current collector),code_fit=poor
+no_producers,lead_oxide,Lead oxide (leady oxide / litharge),code_fit=approximate
+no_producers,calcium_metal,Calcium metal (Pb-Ca grid alloy),code_fit=approximate
+no_producers,hbm_core_die,"HBM DRAM core dies (thinned ~30-50 um, TSV'd; 1b/1c-nm DRAM)",code_fit=poor
+no_producers,hbm_base_die,HBM base (logic / buffer) die,code_fit=poor
+no_producers,tsv,Through-silicon via formation (Cu-filled TSV; process step),code_fit=poor
+no_producers,micro_bumps,Micro-bumps (Cu pillar with SnAg solder cap),code_fit=poor
+no_producers,muf_ncf,HBM gap-fill: mass-reflow molded underfill (MR-MUF) or non-conductive film (TC-NCF),code_fit=poor
+no_producers,hybrid_bond,"Hybrid bonding (Cu-Cu + SiO2-SiO2 direct bond; SoIC, future HBM5 20-high)",code_fit=poor
+no_producers,si_interposer,Silicon interposer with TSVs (CoWoS-S-type passive interposer),code_fit=poor
+no_producers,lsi_bridge,"Local silicon interconnect / Si bridge die (CoWoS-L LSI, EMIB-type)",code_fit=poor
+no_producers,rdl_interposer,"Organic RDL interposer / redistribution layers (polymer dielectric + Cu; CoWoS-R, InFO)",code_fit=poor
+no_producers,emc,Epoxy molding compound / encapsulation resin,code_fit=poor
+no_producers,tim,"Thermal interface material TIM1 (indium/solder, Ga-alloy liquid metal, polymer gels)",code_fit=poor
+no_producers,pkg_lid,Package lid / heat spreader and stiffener ring (Ni-plated Cu lid; Cu or steel stiffener),code_fit=poor
+no_producers,solder_bump,C4 bumps and BGA solder balls (SnAg / SAC alloys),code_fit=poor
+no_producers,abf_hardener,"Curing agents / hardeners for build-up film (phenolic, active-ester, imidazole promoters)",code_fit=poor
+no_producers,silica_filler,"Spherical fused (molten) silica filler, micron/sub-micron",code_fit=poor
+no_producers,cyanate_ester,Cyanate ester resin (triazine-forming),code_fit=poor
+no_producers,bismaleimide,Bismaleimide (BMI) resin,code_fit=poor
+no_producers,bt_resin,BT (bismaleimide-triazine) resin system,code_fit=poor
+no_producers,cz_ingot,"Monocrystalline silicon ingot (Czochralski-grown, 300mm)",code_fit=poor
+no_producers,hydrogen,Hydrogen (high purity),code_fit=exact
+no_producers,fab_quartzware,"Fused quartz reactor tubes, boats and holders for diffusion/oxidation furnaces",code_fit=approximate
+no_producers,resist_euv,EUV photoresist (chemically amplified and metal-oxide resists),code_fit=poor
+no_producers,resist_arf,ArF / ArF-immersion (193 nm) photoresist,code_fit=poor
+no_producers,resist_krf,KrF (248 nm) and i-line photoresists,code_fit=poor
+no_producers,resist_pag,Photo-acid generators (onium / sulfonium salts),code_fit=poor
+no_producers,resist_solvent,Resist casting solvent (PGMEA),code_fit=poor
+no_producers,mask_blank,Mask blanks (EUV: LTEM glass + Mo/Si multilayer + Ru cap + TaN/TaBN absorber; DUV: quartz + Cr/MoSi),code_fit=poor
+no_producers,ltem_glass,Low-thermal-expansion glass substrate (SiO2-TiO2 glass / synthetic quartz),code_fit=poor
+no_producers,mask_writer,E-beam mask writers and mask inspection/repair tools,code_fit=exact
+no_producers,cmp_tools,CMP polishers,code_fit=poor
+no_producers,crystal_puller,Crystal growing furnaces (CZ pullers) and wafer machining tools,code_fit=approximate
+no_producers,nf3,Nitrogen trifluoride (CVD chamber clean),code_fit=poor
+no_producers,fluorocarbon_etch,"Fluorocarbon etch gases (C4F6, C4F8, CF4, CHF3)",code_fit=poor
+no_producers,implant_gases,"Ion-implant dopant gases (AsH3, PH3, BF3, GeF4)",code_fit=poor
+no_producers,argon,Argon (PVD sputter gas; CZ growth ambient),code_fit=exact
+no_producers,nitrogen_gas,Nitrogen (bulk purge / ambient),code_fit=exact
+no_producers,cvd_precursor,CVD/ALD precursors (metal and organosilane; aggregate),code_fit=poor
+no_producers,wf6,Tungsten hexafluoride (W CVD precursor),code_fit=poor
+no_producers,teos_organosilane,"TEOS and organosilane precursors (SiO2, SiN films)",code_fit=poor
+no_producers,hf_precursor,"Hafnium high-k precursors (HfCl4, Hf amides)",code_fit=poor
+no_producers,hf_eg,Electronic-grade hydrofluoric acid,code_fit=approximate
+no_producers,ahf,Anhydrous hydrogen fluoride,code_fit=approximate
+no_producers,h2so4_eg,Electronic-grade sulfuric acid (SPM clean),code_fit=approximate
+no_producers,h2o2_eg,Electronic-grade hydrogen peroxide,code_fit=approximate
+no_producers,nh4oh_eg,Electronic-grade ammonium hydroxide (SC-1 clean),code_fit=approximate
+no_producers,ipa_eg,Electronic-grade isopropyl alcohol (wafer drying),code_fit=approximate
+no_producers,acids_other_eg,Electronic-grade phosphoric and nitric acids,code_fit=approximate
+no_producers,formulated_clean,Formulated etch/clean and post-CMP clean chemistries,code_fit=poor
+no_producers,upw,Ultrapure water (on-site),code_fit=poor
+no_producers,colloidal_silica,Colloidal silica abrasive,code_fit=poor
+no_producers,ceria_abrasive,Cerium oxide abrasive,code_fit=approximate
+no_producers,polyurethane,Polyurethane (pad resin),code_fit=approximate
+no_producers,titanium,Titanium sponge / high-purity titanium,code_fit=approximate
+no_producers,cable_cartridge,Rack copper interconnect spine / NVLink cable cartridge,code_fit=poor
+no_producers,stainless_tube,Stainless steel tube (SS304/316),code_fit=approximate
+no_producers,galv_steel_sheet,"Hot-dip zinc-coated steel sheet (SGCC, JIS G3302)",code_fit=approximate
+no_producers,dc_scm,"Datacenter secure control module (OCP DC-SCM: BMC, RoT, TPM, flash)",code_fit=poor
+no_producers,rot_tpm,Platform root-of-trust & TPM ICs,code_fit=poor
+no_producers,spi_flash,SPI NOR flash (BMC / BIOS firmware),code_fit=poor
+no_producers,vrm,Multiphase voltage regulator (CPU/GPU core VR on board),code_fit=poor
+no_producers,soft_magnetic_core,"Soft-magnetic core material (Mn-Zn ferrite, Fe-Si metal powder)",code_fit=poor
+no_producers,psu_transformer,"High-frequency power transformer (LLC, current sense)",code_fit=approximate
+no_producers,ibc_converter,48V-to-12V/low-voltage intermediate bus converter (board level),code_fit=poor
+no_producers,storage_backplane,Drive backplane (EDSFF / U.2 / SAS),code_fit=poor
+no_producers,fdb_bearing,Fluid dynamic bearing,code_fit=poor
+no_producers,hdd_pcba,"HDD controller PCBA (SoC, preamp, DRAM cache, motor driver)",code_fit=poor
+no_producers,hdd_soc_preamp,HDD controller SoC & preamplifier ICs,code_fit=poor
+no_producers,altic_wafer,AlTiC (Al2O3-TiC) slider substrate wafer,code_fit=poor
+no_producers,pfpe_lubricant,Perfluoropolyether (PFPE) disk lubricant,code_fit=poor
+no_producers,prepreg,Prepreg (resin-impregnated glass cloth bonding sheet),code_fit=poor
+no_producers,bmi_resin,Bismaleimide / maleimide resin,code_fit=poor
+no_producers,fused_silica_filler,Fused / spherical silica filler,code_fit=poor
+no_producers,silane_coupling,Silane coupling agent (glass cloth finish),code_fit=poor
+no_producers,xylenol,"2,6-Dimethylphenol (2,6-xylenol) - PPE monomer",code_fit=approximate
+no_producers,bisphenol_a,Bisphenol A,code_fit=exact
+no_producers,epichlorohydrin,Epichlorohydrin,code_fit=exact
+no_producers,formaldehyde,Formaldehyde,code_fit=approximate
+no_producers,pcb_etchant,PCB etchant (cupric chloride / ammoniacal),code_fit=poor
+no_producers,pcb_drill_bit,PCB micro-drill bits (tungsten carbide),code_fit=poor
+no_producers,port_cage,Front-panel module cages & connectors (OSFP / QSFP-DD),code_fit=poor
+no_producers,elsfp,External laser source pluggable (ELSFP) for CPO,code_fit=poor
+no_producers,tec,Thermoelectric cooler (TEC) for lasers,code_fit=poor
+no_producers,optical_isolator,Optical isolator / lenses & micro-optics,code_fit=poor
+no_producers,module_housing,Transceiver housing & structural parts,code_fit=poor
+no_producers,mocvd_tool,"MOCVD / MBE epitaxy reactors (capital equipment, chokepoint)",code_fit=poor
+no_producers,boron_oxide,Boric oxide (B2O3 encapsulant),code_fit=approximate
+no_producers,fiber_preform,Optical fiber preform (Ge-doped silica core rod + cladding),code_fit=poor
+no_producers,sicl4,Silicon tetrachloride (high purity),code_fit=poor
+no_producers,fiber_coating,UV-cured acrylate fibre coating (primary/secondary),code_fit=poor
+no_producers,aramid_yarn,Aramid yarn strength member,code_fit=approximate
+no_producers,polyethylene,Polyethylene (jacket / foamed dielectric),code_fit=approximate
+no_producers,water_block_tape,Water-blocking tape (superabsorbent nonwoven),code_fit=poor
+no_producers,frp_rod,Glass-fibre reinforced plastic strength member,code_fit=poor
+no_producers,pps_resin,Polyphenylene sulfide (PPS) resin,code_fit=poor
+no_producers,silver_plated_cu_wire,Silver-plated copper conductor,code_fit=poor
+no_producers,fep_resin,FEP fluoropolymer (foamed dielectric),code_fit=approximate
+no_producers,redriver_ic,Linear redriver / amplifier IC (LACC/ACC),code_fit=poor
+no_plant_country,chiller,Carrier Global,blank
+no_plant_country,chiller,Johnson Controls (YORK),blank
+no_plant_country,chiller,Vertiv,blank
+no_plant_country,comp_centrifugal,Trane Technologies (captive CenTraVac),blank
+no_plant_country,comp_centrifugal,Johnson Controls (captive YORK YZ),blank
+no_plant_country,compressor,"Trane Technologies (captive screw, Ascend)",blank
+no_plant_country,r1234ze,Solstice Advanced Materials (ex-Honeywell Advanced Materials),blank
+no_plant_country,immersion_fluid,Chemours (Opteon 2P50),blank
+no_plant_country,immersion_fluid,3M (exited),blank
+no_plant_country,fk5112,"3M (Novec 1230, exited)",blank
+no_plant_country,fk5112,"Multiple brands (Chemori, Luke, Waysmos, MH, Noah, Dukare, Orient, Pemall, Climalife)",blank
+no_plant_country,cdu,Vertiv,blank
+no_plant_country,cdu,Trane Technologies,blank
+no_plant_country,cdu,Carrier Global,blank
+no_plant_country,cdu,CoolIT Systems,blank
+no_plant_country,cold_plate,CoolIT Systems,blank
+no_plant_country,cold_plate,Boyd Thermal (now under Eaton?),blank
+no_plant_country,uqd,Gates,blank
+no_plant_country,uqd,CPC / CEJN,blank
+no_plant_country,uqd,Dover (Pumps & Process Solutions),blank
+no_plant_country,cooling_tower,Baltimore Aircoil Company,blank
+no_plant_country,fans,ebm-papst,blank
+no_plant_country,pumps,"Xylem (Bell & Gossett, Lowara, Goulds)",blank
+no_plant_country,propylene_glycol,Dow,blank
+no_plant_country,propylene_glycol,LyondellBasell,blank
+no_plant_country,crah,Vertiv (Liebert CW),blank
+no_plant_country,crah,Johnson Controls,blank
+no_plant_country,hvac_controls,Trane Technologies,blank
+no_plant_country,hvac_controls,Johnson Controls,blank
+no_plant_country,fire_supp,Johnson Controls (Tyco),blank
+no_plant_country,pv_cell,Hanwha Q Cells,blank
+no_plant_country,solar_pv,LONGi,blank
+no_plant_country,solar_pv,Jinko Solar,blank
+no_plant_country,solar_pv,JA Solar,blank
+no_plant_country,solar_pv,Trina Solar,blank
+no_plant_country,solar_pv,Canadian Solar,blank
+no_plant_country,solar_pv,Hanwha Q CELLS,blank
+no_plant_country,solar_pv,Risen Energy,blank
+no_plant_country,solar_pv,Chint,blank
+no_plant_country,solar_pv,Wuxi Suntech,blank
+no_plant_country,fluoropolymer_pvf_pvdf,Arkema,blank
+no_plant_country,fluoropolymer_pvf_pvdf,ZTT,blank
+no_plant_country,fluoropolymer_pvf_pvdf,Fumotech,blank
+no_plant_country,gt_hot_section_blades,Howmet Aerospace,blank
+no_plant_country,gt_forgings,Howmet Aerospace,blank
+no_plant_country,wind,Vestas,blank
+no_plant_country,wind,GE Vernova (GE Renewable Energy),blank
+no_plant_country,wind,Siemens Gamesa,blank
+no_plant_country,hvdc_converter,Hitachi Energy,Europe; Asia
+no_plant_country,hvdc_converter,Siemens Energy,Europe; Asia
+no_plant_country,hvdc_converter,GE Vernova (GE Grid Solutions),Europe; Asia
+no_plant_country,oh_conductor_composite,CTC Global (ACCC),blank
+no_plant_country,cobalt,CMOC Group,blank
+no_plant_country,cobalt,Glencore,blank
+no_plant_country,cobalt,Eurasian Resources Group,blank
+no_plant_country,cobalt,Gecamines,blank
+no_plant_country,cobalt,CATL,blank
+no_plant_country,lithium,SQM,blank
+no_plant_country,lithium,Albemarle,blank
+no_plant_country,lithium,Ganfeng Lithium,blank
+no_plant_country,lithium,Rio Tinto,blank
+no_plant_country,lithium,Tianqi Lithium,blank
+no_plant_country,hv_xfmr,Hitachi Energy,blank
+no_plant_country,hv_xfmr,Siemens Energy,blank
+no_plant_country,hv_xfmr,Mitsubishi Electric,blank
+no_plant_country,mv_xfmr,Schneider Electric,blank
+no_plant_country,mv_xfmr,Eaton,blank
+no_plant_country,ctc_conductor,Essex Furukawa,blank
+no_plant_country,mv_cable,Prysmian,blank
+no_plant_country,mv_cable,Nexans,blank
+no_plant_country,mv_cable,Furukawa Electric,blank
+no_plant_country,mv_cable,Hengtong,blank
+no_plant_country,mv_cable,Sumitomo Electric,blank
+no_plant_country,mv_cable,LS Cable & System,blank
+no_plant_country,switchgear,GE Vernova (Grid Solutions),blank
+no_plant_country,vacuum_interrupter,Siemens,blank
+no_plant_country,ups,Vertiv,blank
+no_plant_country,ups,Schneider Electric,blank
+no_plant_country,ups,Eaton,blank
+no_plant_country,ups,Huawei,blank
+no_plant_country,ups,Delta Electronics,blank
+no_plant_country,genset,Rehlko (ex-Kohler Energy),blank
+no_plant_country,alternator,Leroy-Somer,blank
+no_plant_country,li_cell,CATL,blank
+no_plant_country,li_cell,BYD,blank
+no_plant_country,li_cell,LG Energy Solution,blank
+no_plant_country,li_cell,CALB,blank
+no_plant_country,li_cell,Gotion High-Tech,blank
+no_plant_country,li_cell,SK On,blank
+no_plant_country,li_cell,Panasonic,blank
+no_plant_country,li_cell,EVE Energy,blank
+no_plant_country,li_cell,Samsung SDI,blank
+no_plant_country,li_cell,CATL (energy storage cells),blank
+no_plant_country,li_cell,Hithium (energy storage cells),blank
+no_plant_country,li_cell,EVE Energy (energy storage cells),blank
+no_plant_country,li_cell,BYD (energy storage cells),blank
+no_plant_country,li_cell,CALB (energy storage cells),blank
+no_plant_country,li_cell,REPT BATTERO (energy storage cells),blank
+no_plant_country,cathode_lfp,Hunan Yuneng,blank
+no_plant_country,cathode_lfp,Hubei Wanrun,blank
+no_plant_country,cathode_lfp,Dynanonic (Shenzhen Dynanonic / Defang Nano),blank
+no_plant_country,cathode_lfp,Lopal,blank
+no_plant_country,cathode_nmc,Reshine,blank
+no_plant_country,cathode_nmc,Ronbay,blank
+no_plant_country,cathode_nmc,L&F,blank
+no_plant_country,cathode_nmc,EcoPro (BM),blank
+no_plant_country,cathode_nmc,POSCO Future M,blank
+no_plant_country,anode_graphite,Shanshan,blank
+no_plant_country,anode_graphite,BTR,blank
+no_plant_country,anode_graphite,Hunan Zhongke Shinzoom; Shangtai Technology; Kaijin New Energy,blank
+no_plant_country,separator,Shenzhen Senior Technology,blank
+no_plant_country,separator,Gellec,blank
+no_plant_country,separator,SK IE Technology,blank
+no_plant_country,separator,ENTEK,blank
+no_plant_country,electrolyte,Tinci,blank
+no_plant_country,electrolyte,Capchem,blank
+no_plant_country,electrolyte,BYD,blank
+no_plant_country,electrolyte,Guotai Huarong (GTHR),blank
+no_plant_country,electrolyte,Enchem,blank
+no_plant_country,electrolyte,Soulbrain,blank
+no_plant_country,electrolyte,Mitsubishi Chemical,blank
+no_plant_country,lipf6,Kanto Denka Kogyo,blank
+no_plant_country,battery_pb,Leoch,blank
+no_plant_country,battery_pb,GS Yuasa,blank
+no_plant_country,battery_pb,EnerSys,blank
+no_plant_country,agm_separator,ENTEK,blank
+no_plant_country,power_semi,Infineon Technologies,blank
+no_plant_country,power_semi,Infineon; BYD,blank
+no_plant_country,igbt_module,Mitsubishi Electric,blank
+no_plant_country,sic_mosfet,STMicroelectronics,blank
+no_plant_country,sic_substrate,TanKeBlue,blank
+no_plant_country,sic_substrate,SICC,blank
+no_plant_country,sic_substrate,Coherent,blank
+no_plant_country,cathode_nmc,Sumitomo (Metal Mining),blank
+no_plant_country,battery_pb,Johnson Controls (now Clarios),blank
+no_plant_country,battery_pb,EnerSys,blank
+no_plant_country,ups,Vertiv competitors: Schneider Electric; Eaton; Legrand; Huawei (large-scale); Delta Electronics; Socomec (niche),blank
+no_plant_country,switchgear,Vertiv,blank
+no_plant_country,pdu_busway,Vertiv,blank
+no_plant_country,switchgear,Eaton,blank
+no_plant_country,ups,Eaton,blank
+no_plant_country,gpu,NVIDIA,blank
+no_plant_country,gpu,NVIDIA (wafers and CoWoS by TSMC),blank
+no_plant_country,gpu,Google (TPU),blank
+no_plant_country,gpu,Broadcom (ASIC design partner),blank
+no_plant_country,gpu,Marvell (ASIC design partner),blank
+no_plant_country,cpu,AMD,blank
+no_plant_country,cpu,AMD,blank
+no_plant_country,cpu,Arm-based server CPUs (various designers),blank
+no_plant_country,hbm,SK hynix,blank
+no_plant_country,hbm,Micron,blank
+no_plant_country,dram,Samsung Electronics,blank
+no_plant_country,dram,Micron,blank
+no_plant_country,dram,Nanya Technology,blank
+no_plant_country,ssd,Samsung Electronics,blank
+no_plant_country,ssd,SK Group (SK hynix + Solidigm),blank
+no_plant_country,ic_substrate,Unimicron,blank
+no_plant_country,ic_substrate,Ibiden,blank
+no_plant_country,ic_substrate,AT&S,blank
+no_plant_country,ic_substrate,Nan Ya PCB,blank
+no_plant_country,ic_substrate,Shinko Electric Industries,blank
+no_plant_country,passives,Murata Manufacturing,blank
+no_plant_country,passives,Samsung Electro-Mechanics,blank
+no_plant_country,passives,TDK,blank
+no_plant_country,passives,Taiyo Yuden,blank
+no_plant_country,passives,Kyocera AVX,blank
+no_plant_country,abf_film,Ajinomoto Co.,blank
+no_plant_country,glass_cloth_lowcte,Nitto Boseki (Nittobo),blank
+no_plant_country,si_wafer,SK Siltron,blank
+no_plant_country,photoresist,"Japan-HQ resist makers (JSR, TOK, Shin-Etsu Chemical, Fujifilm, Sumitomo Chemical)",blank
+no_plant_country,photoresist,DuPont Electronic Solutions,blank
+no_plant_country,photomask,"Captive mask shops (Intel, Samsung, TSMC, GlobalFoundries, SMIC)",blank
+no_plant_country,photomask,Dai Nippon Printing; Toppan Photomasks; Hoya,blank
+no_plant_country,photomask,Photronics,Asia; North America; Europe
+no_plant_country,photomask,Taiwan Mask Corporation,blank
+no_plant_country,spec_gas,Merck (incl. Versum); Air Products; Air Liquide,blank
+no_plant_country,spec_gas,Linde (incl. Praxair); Taiyo Nippon Sanso; SK Materials; Showa Denko; Wonik,blank
+no_plant_country,wet_chem,KMG Chemicals; BASF; Avantor; Honeywell; Kanto Chemical (combined),blank
+no_plant_country,cmp_slurry,DuPont + Cabot Microelectronics (now Entegris),blank
+no_plant_country,cmp_pad,DuPont,blank
+no_plant_country,cmp_pad,Fujibo,blank
+no_plant_country,cmp_pad,Cabot Microelectronics (now Entegris),blank
+no_plant_country,sputter_target,JX Nippon Mining & Metals (JX Advanced Metals),blank
+no_plant_country,sputter_target,Honeywell Electronic Materials; Tosoh SMD; Praxair/Linde,blank
+no_plant_country,euv_scanner,ASML,blank
+no_plant_country,arfi_scanner,ASML; Nikon,blank
+no_plant_country,dep_tools,Applied Materials,blank
+no_plant_country,etch_tools,Lam Research,blank
+no_plant_country,process_control,KLA,blank
+no_plant_country,ai_server,Taiwan ODMs (aggregate),multiple
+no_plant_country,ai_server,Foxconn (Hon Hai),blank
+no_plant_country,ai_server,Foxconn (Hon Hai),blank
+no_plant_country,gp_server,Foxconn; Inventec; Quanta; Supermicro (ODMs) / Dell; HPE; Lenovo (OEMs),blank
+no_plant_country,rack_busbar,Foxconn (Hon Hai),blank
+no_plant_country,power_shelf,Foxconn (Hon Hai),blank
+no_plant_country,power_shelf,Delta Electronics,blank
+no_plant_country,bbu,Delta Electronics,blank
+no_plant_country,server_psu,Lite-On Technology,blank
+no_plant_country,retimer,Montage Technology,(fabless)
+no_plant_country,connectors,Amphenol,global (~350 sites)
+no_plant_country,connectors,TE Connectivity,25+ countries
+no_plant_country,cold_plate,Asia Vital Components (AVC); Cooler Master; Auras; Boyd,blank
+no_plant_country,uqd_coupling,CPC; Parker; Danfoss; Staubli,blank
+no_plant_country,ccl,Panasonic Industry (MEGTRON),blank
+no_plant_country,ccl,Nan Ya Plastics; Doosan Electro-Materials,blank
+no_plant_country,hvlp_foil,Mitsui Mining & Smelting,blank
+no_plant_country,solder_paste,MacDermid Alpha (Element Solutions),global
+no_plant_country,enig_chem,MacDermid Alpha (Element Solutions),global
+no_plant_country,ssd,Samsung Electronics,blank
+no_plant_country,ssd,SK hynix Group (incl. Solidigm),blank
+no_plant_country,ssd,Micron Technology,blank
+no_plant_country,ssd,Kioxia,blank
+no_plant_country,ssd,Sandisk,blank
+no_plant_country,dram,Kingston Technology,blank
+no_plant_country,rcd,Montage Technology,(fabless)
+no_plant_country,rcd,Rambus,(fabless)
+no_plant_country,pmic_dimm,Rambus,(fabless)
+no_plant_country,spd_hub,Rambus,(fabless)
+no_plant_country,ssd_controller,In-house (Samsung; SK hynix/Solidigm; Micron; Sandisk),blank
+no_plant_country,switch,Cisco Systems,(not disclosed)
+no_plant_country,switch,NVIDIA (Spectrum-X / InfiniBand switches),Asia (not itemized)
+no_plant_country,switch,Jabil (CM for Arista),Asia; Americas; Europe
+no_plant_country,switch_asic,Cisco (Silicon One),(not disclosed)
+no_plant_country,inp_wafer,Sumitomo Electric,blank
+no_plant_country,optical_fiber,Hengtong Group,China (+ overseas)
+no_plant_country,fiber_cable,Prysmian,global
+no_plant_country,dac_cable,Amphenol,global
+no_plant_country,dac_cable,TE Connectivity,global
+no_plant_country,aec_cable,Credo Technology,(outsourced to BizLink)
+no_plant_country,compute_tray,Foxconn (Hon Hai); Quanta; Inventec,see ai_server rows
+no_plant_country,nvlink_switch_tray,Foxconn (Hon Hai),blank
+no_plant_country,gpu_baseboard,Taiwan ODMs (aggregate),multiple
+no_plant_country,bmc_chip,ASPEED Technology,(fabless)
+no_plant_country,sipho_pic,GlobalFoundries (Fotonix),blank
+no_plant_country,twinax_cable,TE Connectivity,global
+no_plant_country,tmin,Nouryon,blank
+no_plant_country,vrm_controller,Renesas Electronics,blank
+no_plant_country,power_stage,Infineon Technologies,blank
+no_plant_country,gan_power_transistor,Infineon Technologies,blank
+no_plant_country,ppe_resin,SABIC,blank
+no_plant_country,hydrocarbon_resin,Rogers Corporation,blank
+no_plant_country,ptfe_resin,Rogers Corporation,blank
+no_plant_country,underfill,Henkel (LOCTITE),blank
+no_plant_country,low_dk_glass_cloth,Asahi Kasei,blank
+poor_fit_no_plants,gpu,GPU / AI accelerator (packaged module: logic die(s) + HBM on interposer + substrate + lid),HS 854231;847330
+poor_fit_no_plants,mem_wafer,DRAM / NAND wafer fabrication,HS 854232
+poor_fit_no_plants,spec_gas,Electronic specialty gases (aggregate),HS 281290;282619;280429
+poor_fit_no_plants,ups,"Uninterruptible power supply systems (static, double-conversion)",HS 850440
+poor_fit_no_plants,pdu_busway,PDUs / busway / remote power panels,HS 853710;853690;854460
+poor_fit_no_plants,concrete,Ready-mix & precast concrete,HS 382450;681091
+poor_fit_no_plants,transmission,Transmission lines & utility substations,HS 730820;761410;761490;854620;854610;854690;853529
+poor_fit_no_plants,mag_bearing,"Active magnetic bearing system (radial/axial bearings, position sensors, bearing controller)",HS 850590
+poor_fit_no_plants,pm_motor,High-speed permanent-magnet synchronous motor (compressor/pump drive),HS 850152;850153
+poor_fit_no_plants,ec_motor,EC (electronically commutated) external-rotor motor with integrated drive,HS 850131;850132;850152
+poor_fit_no_plants,vfd,"Variable frequency drives (compressor, pump, fan)",HS 850440
+poor_fit_no_plants,shell_tube_hx,"Shell-and-tube evaporator / condenser (flooded, enhanced Cu tubes, steel shell)",HS 841950;841899
+poor_fit_no_plants,fin_coil,"Finned-tube coil (copper tube, aluminium fins)",HS 841590;841950
+poor_fit_no_plants,rdhx,Rear-door heat exchangers (rack-level liquid-to-air),HS 841950;841583
+poor_fit_no_plants,dry_cooler,Dry coolers / adiabatic fluid coolers,HS 841950
+poor_fit_no_plants,air_filter,Air filters (MERV 8/11 pleated),HS 842139
+poor_fit_no_plants,uqd,Universal quick disconnects (OCP UQD/UQDB) & non-spill couplings,HS 848180;730799
+poor_fit_no_plants,tcs_manifold,"Rack manifolds & hoses for TCS loop (stainless manifolds, EPDM hoses)",HS 730690;400921;730799
+poor_fit_no_plants,ni_plating,Nickel plating (electroless/electrolytic) on copper cold plates,HS 750210;283324
+poor_fit_no_plants,azole_inhibitor,"Azole corrosion inhibitors (benzotriazole / tolyltriazole) & biocides (glutaraldehyde, isothiazolinone)",HS 293399;291219;293410
+poor_fit_no_plants,water_treat,"Cooling tower water treatment chemicals (scale/corrosion inhibitors, biocides, acid)",HS 382499;280700
+poor_fit_no_plants,immersion_fluid,Immersion & two-phase dielectric fluids (synthetic hydrocarbons; fluorinated fluids),HS 271019;340319;382499;290359
+poor_fit_no_plants,r1233zd,"HCFO-1233zd(E) (trans-1-chloro-3,3,3-trifluoropropene)",HS 290379
+poor_fit_no_plants,hcc240fa,"HCC-240fa (1,1,1,3,3-pentachloropropane)",HS 290319
+poor_fit_no_plants,steel_deck_joist,Steel roof/floor deck & open-web joists,HS 730890;721070
+poor_fit_no_plants,roofing,"Roofing system (TPO/EPDM membrane, polyiso insulation, steel deck)",HS 392099;400299;392113
+poor_fit_no_plants,cable_tray,Cable trays & overhead support systems (steel/aluminium),HS 730890;761090;732690
+poor_fit_no_plants,fk5112,FK-5-1-12 (perfluoro(2-methyl-3-pentanone)),HS 291419
+poor_fit_no_plants,sprinkler,"Pre-action / double-interlock sprinkler systems (heads, valves, pipe)",HS 842489;848180;730630
+poor_fit_no_plants,oh_conductor_composite,Composite-core HTLS conductor (ACCC / ACFR / ACCR),HS 761490
+poor_fit_no_plants,galv_steel_core_wire,Galvanized high-strength steel core wire (ACSR core),HS 721720;731210
+poor_fit_no_plants,composite_core_rod,Carbon/glass-fibre polymer composite core rod (ACCC/ACFR core),HS 392690;681511
+poor_fit_no_plants,pan_precursor,Polyacrylonitrile (PAN) precursor tow,HS 550130
+poor_fit_no_plants,pet_foam,PET / PVC structural foam core,HS 392119;392113
+poor_fit_no_plants,silicone_rubber,Silicone rubber (composite insulator housings),HS 391000
+poor_fit_no_plants,hvdc_converter,"HVDC converter station (VSC/MMC or LCC valves, DC breakers, DC filters)",HS 850440;853529
+poor_fit_no_plants,ceramic_core,Ceramic cores for investment casting of cooled airfoils,HS 690919;690390
+poor_fit_no_plants,gt_forgings,Large rotor discs & seamless rolled rings (nickel superalloy / alloy-steel forgings),HS 732619;841199
+poor_fit_no_plants,ni_superalloy,"Nickel-base superalloy (cast & wrought, incl. Re-bearing single-crystal alloys)",HS 750220;722490
+poor_fit_no_plants,tbc_ysz,Thermal barrier coating: 7-8 wt% yttria-stabilized zirconia top coat,HS 282560
+poor_fit_no_plants,bond_coat_mcraly,"MCrAlY / diffusion aluminide bond coat (M = Ni, Co, NiCo)",HS 750400;810520
+poor_fit_no_plants,yttrium,Yttrium oxide,HS 284690;280530
+poor_fit_no_plants,pv_ingot,Czochralski monocrystalline (or DS multicrystalline) silicon ingot,HS 381800;280461
+poor_fit_no_plants,quartz_crucible,Fused quartz crucible (HPQ inner layer) for CZ pulling,HS 702000
+poor_fit_no_plants,low_ash_coal,Low-ash coal & woodchips (silicon smelting reductants),HS 270112;440121
+poor_fit_no_plants,trichlorosilane,"Trichlorosilane (SiHCl3), distilled",HS 281219;285390
+poor_fit_no_plants,silver_paste,Silver metallization paste (front/rear contacts),HS 710610;382499
+poor_fit_no_plants,solar_glass,"Low-iron patterned (rolled) tempered AR-coated cover glass, 3.2 mm",HS 700719;700490
+poor_fit_no_plants,pv_frame,Anodized aluminium extruded module frame,HS 760429;761090
+poor_fit_no_plants,junction_box,"PV junction box (bypass diodes, connectors)",HS 853690
+poor_fit_no_plants,pv_ribbon,Tinned-copper interconnect ribbon,HS 740819;740829
+poor_fit_no_plants,wind_bearings,"Large-diameter main, yaw and pitch bearings",HS 848280;848299
+poor_fit_no_plants,wind_castings,"Large ductile-iron castings (rotor hub, bedplate)",HS 732510;850300
+poor_fit_no_plants,ferroboron,Ferroboron (17-20% B),HS 720299
+poor_fit_no_plants,bess_pcs,Power conversion system (bidirectional inverter) & transformer,HS 850440
+poor_fit_no_plants,bess_bos,"BESS enclosure, thermal management, fire suppression, BMS/EMS",HS 860900;853710
+poor_fit_no_plants,nuclear_graphite,Nuclear-grade graphite (moderator & structural blocks),HS 380190;380110
+poor_fit_no_plants,li7,Enriched lithium-7 (PWR coolant chemistry; molten salts),HS 284590
+poor_fit_no_plants,li_brine,"Lithium brine (continental salar, geothermal, oilfield)",HS none
+poor_fit_no_plants,wire_enamel,"Wire enamels & insulating varnishes (polyvinyl formal, polyesterimide, polyamide-imide)",HS 320890
+poor_fit_no_plants,natural_ester,Natural ester dielectric fluid (soy / rapeseed based),HS 151800;150790;151419
+poor_fit_no_plants,xfmr_tank,"Transformer tank, conservator & radiators (fabricated steel)",HS 850490
+poor_fit_no_plants,xfmr_accessories,"Transformer monitoring & protection accessories (Buchholz gas relay, thermometers, pressure relief, breathers, DGA monitors)",HS 853649;902519;903289
+poor_fit_no_plants,vacuum_interrupter,Vacuum interrupters (vacuum bottles),HS 853590;853890
+poor_fit_no_plants,cucr_contact,Copper-chromium contact material (VI contacts),HS 740329;811229
+poor_fit_no_plants,ag_contact,"Silver-based contact materials (AgW, AgSnO2, AgNi)",HS 710692;853890
+poor_fit_no_plants,technical_ceramic,Technical alumina ceramic envelopes / insulator bodies,HS 690919;854710
+poor_fit_no_plants,sf6_alternative,"SF6-free insulating media (CO2, synthetic air, fluoronitrile/fluoroketone mixtures)",HS 281121;280430;292690
+poor_fit_no_plants,protective_relay,Protective relays (numerical / microprocessor),HS 853649;853641
+poor_fit_no_plants,instrument_xfmr,Instrument transformers (CT / VT),HS 850431;850490
+poor_fit_no_plants,dbc_substrate,Direct-bonded-copper ceramic substrates (Al2O3/AlN/Si3N4),HS 690919;854790
+poor_fit_no_plants,bopp_film,Capacitor-grade biaxially oriented polypropylene film,HS 392020
+poor_fit_no_plants,power_inductor,"UPS magnetics (filter inductors, isolation transformers)",HS 850434;850450
+poor_fit_no_plants,genset_controls,"Genset controllers, paralleling & governor/ECM",HS 853710;903289
+poor_fit_no_plants,fuel_tank,Genset sub-base / day fuel tanks (steel),HS 730900
+poor_fit_no_plants,engine_castings,"Engine iron castings (blocks, heads, liners)",HS 732510;840999
+poor_fit_no_plants,steel_forgings,"Steel forgings (crankshafts, rods)",HS 732619;848310
+poor_fit_no_plants,turbocharger,Turbochargers,HS 841480;840999
+poor_fit_no_plants,fuel_injection,"Fuel injection systems (common-rail pumps, injectors)",HS 841330;840999
+poor_fit_no_plants,xlpe_compound,Crosslinkable PE insulation compound (LDPE + peroxide),HS 390110
+poor_fit_no_plants,semicon_compound,Semiconductive shield compound (carbon-black-filled polymer),HS 390190;390110
+poor_fit_no_plants,lszh_compound,Low-smoke zero-halogen jacket compound,HS 382499;390190;390230
+poor_fit_no_plants,pcam_nmc,"NMC precursor (mixed Ni-Mn-Co hydroxide, pCAM)",HS 382499;282540
+poor_fit_no_plants,iron_phosphate,Iron(III) phosphate (battery grade FePO4),HS 283529
+poor_fit_no_plants,lithium_ore,Lithium ore (spodumene concentrate) & brine,HS 253090
+poor_fit_no_plants,cmc_sbr_binder,Water-based anode binders (CMC + SBR),HS 391231;400219
+poor_fit_no_plants,conductive_carbon,Conductive carbon black (battery / cable semicon grades),HS 280300
+poor_fit_no_plants,al_battery_foil,Aluminium battery foil (cathode current collector),HS 760711
+poor_fit_no_plants,hbm_core_die,"HBM DRAM core dies (thinned ~30-50 um, TSV'd; 1b/1c-nm DRAM)",HS 854232
+poor_fit_no_plants,hbm_base_die,HBM base (logic / buffer) die,HS 854231;854232
+poor_fit_no_plants,tsv,Through-silicon via formation (Cu-filled TSV; process step),HS none
+poor_fit_no_plants,micro_bumps,Micro-bumps (Cu pillar with SnAg solder cap),HS 800300;710691
+poor_fit_no_plants,muf_ncf,HBM gap-fill: mass-reflow molded underfill (MR-MUF) or non-conductive film (TC-NCF),HS 390730;382499
+poor_fit_no_plants,hybrid_bond,"Hybrid bonding (Cu-Cu + SiO2-SiO2 direct bond; SoIC, future HBM5 20-high)",HS none
+poor_fit_no_plants,si_interposer,Silicon interposer with TSVs (CoWoS-S-type passive interposer),HS 854239;854290
+poor_fit_no_plants,lsi_bridge,"Local silicon interconnect / Si bridge die (CoWoS-L LSI, EMIB-type)",HS 854239
+poor_fit_no_plants,rdl_interposer,"Organic RDL interposer / redistribution layers (polymer dielectric + Cu; CoWoS-R, InFO)",HS none
+poor_fit_no_plants,underfill,Capillary underfill (epoxy + spherical silica),HS 350691;382499;390730
+poor_fit_no_plants,emc,Epoxy molding compound / encapsulation resin,HS 390730;382499
+poor_fit_no_plants,tim,"Thermal interface material TIM1 (indium/solder, Ga-alloy liquid metal, polymer gels)",HS 811292;382499
+poor_fit_no_plants,pkg_lid,Package lid / heat spreader and stiffener ring (Ni-plated Cu lid; Cu or steel stiffener),HS 741980;854290
+poor_fit_no_plants,solder_bump,C4 bumps and BGA solder balls (SnAg / SAC alloys),HS 800300
+poor_fit_no_plants,abf_hardener,"Curing agents / hardeners for build-up film (phenolic, active-ester, imidazole promoters)",HS 390940;293329
+poor_fit_no_plants,silica_filler,"Spherical fused (molten) silica filler, micron/sub-micron",HS 281122
+poor_fit_no_plants,cyanate_ester,Cyanate ester resin (triazine-forming),HS 391190
+poor_fit_no_plants,bismaleimide,Bismaleimide (BMI) resin,HS 292519;391190
+poor_fit_no_plants,bt_resin,BT (bismaleimide-triazine) resin system,HS 391190
+poor_fit_no_plants,cz_ingot,"Monocrystalline silicon ingot (Czochralski-grown, 300mm)",HS 381800;280461
+poor_fit_no_plants,carbon_reductant,"Carbon reductants for silicon smelting (low-ash coal, petroleum coke, charcoal / wood chips)",HS 270112;271311;440122
+poor_fit_no_plants,resist_euv,EUV photoresist (chemically amplified and metal-oxide resists),HS 370790;382499
+poor_fit_no_plants,resist_arf,ArF / ArF-immersion (193 nm) photoresist,HS 370790;382499
+poor_fit_no_plants,resist_krf,KrF (248 nm) and i-line photoresists,HS 370790;382499
+poor_fit_no_plants,resist_pag,Photo-acid generators (onium / sulfonium salts),HS 293090;382499
+poor_fit_no_plants,resist_solvent,Resist casting solvent (PGMEA),HS 291539
+poor_fit_no_plants,photomask,Photomasks / reticles (EUV reflective and DUV transmissive),HS 370500
+poor_fit_no_plants,mask_blank,Mask blanks (EUV: LTEM glass + Mo/Si multilayer + Ru cap + TaN/TaBN absorber; DUV: quartz + Cr/MoSi),HS 370199;700600
+poor_fit_no_plants,ltem_glass,Low-thermal-expansion glass substrate (SiO2-TiO2 glass / synthetic quartz),HS 700600;701990
+poor_fit_no_plants,arfi_scanner,"ArF immersion (193 nm) DUV scanner, incl. excimer laser source",HS 848620
+poor_fit_no_plants,dep_tools,"Deposition tools (CVD, ALD, PVD/sputter, epitaxy)",HS 848620
+poor_fit_no_plants,etch_tools,"Etch and clean tools (dry etch, atomic layer etch)",HS 848620
+poor_fit_no_plants,cmp_tools,CMP polishers,HS 848620
+poor_fit_no_plants,nf3,Nitrogen trifluoride (CVD chamber clean),HS 281290
+poor_fit_no_plants,fluorocarbon_etch,"Fluorocarbon etch gases (C4F6, C4F8, CF4, CHF3)",HS 290359;290349;290341
+poor_fit_no_plants,implant_gases,"Ion-implant dopant gases (AsH3, PH3, BF3, GeF4)",HS 285000;281290;282619
+poor_fit_no_plants,krypton_xenon,Krypton and xenon (KrF excimer lasers; HAR etch; flash),HS 280429
+poor_fit_no_plants,crude_rare_gas,Crude neon / Kr-Xe mixture from large air separation units,HS 280429
+poor_fit_no_plants,cvd_precursor,CVD/ALD precursors (metal and organosilane; aggregate),HS 293190;282619;282739;292090
+poor_fit_no_plants,wf6,Tungsten hexafluoride (W CVD precursor),HS 282619
+poor_fit_no_plants,teos_organosilane,"TEOS and organosilane precursors (SiO2, SiN films)",HS 292090;293190
+poor_fit_no_plants,hf_precursor,"Hafnium high-k precursors (HfCl4, Hf amides)",HS 282739;293190
+poor_fit_no_plants,formulated_clean,Formulated etch/clean and post-CMP clean chemistries,HS 382499
+poor_fit_no_plants,upw,Ultrapure water (on-site),HS 285390
+poor_fit_no_plants,cmp_pad,CMP polishing pads (polyurethane),HS 392690;590900
+poor_fit_no_plants,colloidal_silica,Colloidal silica abrasive,HS 281122
+poor_fit_no_plants,compute_tray,"Rack-scale compute tray (e.g. 2 CPU + 4 GPU, liquid-cooled 1RU)",HS 847330;847150
+poor_fit_no_plants,nvlink_switch_tray,Scale-up switch tray (NVLink switch tray),HS 847330;851762
+poor_fit_no_plants,cable_cartridge,Rack copper interconnect spine / NVLink cable cartridge,HS 854442
+poor_fit_no_plants,rack_busbar,Rack DC busbar (ORv3 48-54 V; high-power busbar),HS 740710;853890
+poor_fit_no_plants,power_shelf,"ORv3 48V power shelf (6 x 3 kW PSU, N+1) / HPR shelf",HS 850440
+poor_fit_no_plants,bbu,Rack battery backup unit (ORv3 BBU module & shelf),HS 850760
+poor_fit_no_plants,uqd_coupling,Universal quick-disconnect couplings (UQD/UQDB),HS 848180;730729
+poor_fit_no_plants,dc_scm,"Datacenter secure control module (OCP DC-SCM: BMC, RoT, TPM, flash)",HS 847330
+poor_fit_no_plants,bmc_chip,Baseboard management controller SoC (e.g. AST2600),HS 854231
+poor_fit_no_plants,rot_tpm,Platform root-of-trust & TPM ICs,HS 854231;854239
+poor_fit_no_plants,spi_flash,SPI NOR flash (BMC / BIOS firmware),HS 854232
+poor_fit_no_plants,vrm,Multiphase voltage regulator (CPU/GPU core VR on board),HS 850440;854239
+poor_fit_no_plants,soft_magnetic_core,"Soft-magnetic core material (Mn-Zn ferrite, Fe-Si metal powder)",HS 850590;720529
+poor_fit_no_plants,gan_power_transistor,GaN power transistor (650 V / 100 V HEMT),HS 854129
+poor_fit_no_plants,ibc_converter,48V-to-12V/low-voltage intermediate bus converter (board level),HS 850440
+poor_fit_no_plants,storage_backplane,Drive backplane (EDSFF / U.2 / SAS),HS 847330
+poor_fit_no_plants,rcd,DDR5 registering clock driver (RCD) / MRCD / MDB,HS 854239
+poor_fit_no_plants,pmic_dimm,DDR5 on-module PMIC,HS 854239
+poor_fit_no_plants,spd_hub,SPD hub with temperature sensor (JESD300-5) & module temperature sensors,HS 854239;854232
+poor_fit_no_plants,fdb_bearing,Fluid dynamic bearing,HS 848299;848330
+poor_fit_no_plants,hdd_pcba,"HDD controller PCBA (SoC, preamp, DRAM cache, motor driver)",HS 847330
+poor_fit_no_plants,hdd_soc_preamp,HDD controller SoC & preamplifier ICs,HS 854231;854233
+poor_fit_no_plants,altic_wafer,AlTiC (Al2O3-TiC) slider substrate wafer,HS 690390;690919
+poor_fit_no_plants,pfpe_lubricant,Perfluoropolyether (PFPE) disk lubricant,HS 340399;390469
+poor_fit_no_plants,prepreg,Prepreg (resin-impregnated glass cloth bonding sheet),HS 701990;392099
+poor_fit_no_plants,ppe_resin,Polyphenylene ether (PPE/PPO) resin & vinyl-PPE oligomers,HS 390729
+poor_fit_no_plants,bmi_resin,Bismaleimide / maleimide resin,HS 391190
+poor_fit_no_plants,hydrocarbon_resin,"Hydrocarbon thermoset resin (ceramic-filled, e.g. RO4000)",HS 391110;390290
+poor_fit_no_plants,fused_silica_filler,Fused / spherical silica filler,HS 281122
+poor_fit_no_plants,silane_coupling,Silane coupling agent (glass cloth finish),HS 293190
+poor_fit_no_plants,pcb_etchant,PCB etchant (cupric chloride / ammoniacal),HS 282739;382499
+poor_fit_no_plants,pcb_drill_bit,PCB micro-drill bits (tungsten carbide),HS 820750
+poor_fit_no_plants,port_cage,Front-panel module cages & connectors (OSFP / QSFP-DD),HS 853669;851779
+poor_fit_no_plants,elsfp,External laser source pluggable (ELSFP) for CPO,HS 851779;854141
+poor_fit_no_plants,tec,Thermoelectric cooler (TEC) for lasers,HS 854370;841869
+poor_fit_no_plants,optical_isolator,Optical isolator / lenses & micro-optics,HS 900190;900290
+poor_fit_no_plants,module_housing,Transceiver housing & structural parts,HS 851779
+poor_fit_no_plants,mocvd_tool,"MOCVD / MBE epitaxy reactors (capital equipment, chokepoint)",HS 848620
+poor_fit_no_plants,tmin,Trimethylindium (MOCVD precursor),HS 293190
+poor_fit_no_plants,fiber_preform,Optical fiber preform (Ge-doped silica core rod + cladding),HS 700220;900190
+poor_fit_no_plants,sicl4,Silicon tetrachloride (high purity),HS 281219
+poor_fit_no_plants,fiber_coating,UV-cured acrylate fibre coating (primary/secondary),HS 320890;390950
+poor_fit_no_plants,water_block_tape,Water-blocking tape (superabsorbent nonwoven),HS 560392;390690
+poor_fit_no_plants,frp_rod,Glass-fibre reinforced plastic strength member,HS 701990;391690
+poor_fit_no_plants,pps_resin,Polyphenylene sulfide (PPS) resin,HS 391190
+poor_fit_no_plants,twinax_cable,High-speed twinax cable (bulk),HS 854449
+poor_fit_no_plants,silver_plated_cu_wire,Silver-plated copper conductor,HS 740811;740819
+poor_fit_no_plants,redriver_ic,Linear redriver / amplifier IC (LACC/ACC),HS 854233
+no_country_data,construction_svc,"General contracting, structural, concrete, electrical & mechanical installation",HS none
+no_country_data,li_brine,"Lithium brine (continental salar, geothermal, oilfield)",HS none
+no_country_data,tsv,Through-silicon via formation (Cu-filled TSV; process step),HS none
+no_country_data,hybrid_bond,"Hybrid bonding (Cu-Cu + SiO2-SiO2 direct bond; SoIC, future HBM5 20-high)",HS none
+no_country_data,rdl_interposer,"Organic RDL interposer / redistribution layers (polymer dielectric + Cu; CoWoS-R, InFO)",HS none
+us_data_missing,238110,QCEW 2025 slice not published,
+us_data_missing,238120,QCEW 2025 slice not published,
+us_data_missing,238160,QCEW 2025 slice not published,
+us_data_missing,238210,QCEW 2025 slice not published,
+us_data_missing,238220,QCEW 2025 slice not published,
+us_data_missing,238910,QCEW 2025 slice not published,

@@ -1,0 +1,29 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",4,18,0,507,327212,04,013
+"Alameda County, California",5,60,0,3375,327212,06,001
+"Fresno County, California",3,5,0,80,327212,06,019
+"Los Angeles County, California",18,178,0,8423,327212,06,037
+"Orange County, California",7,48,0,3404,327212,06,059
+"San Diego County, California",5,9,0,297,327212,06,073
+"San Luis Obispo County, California",3,7,0,330,327212,06,079
+"San Mateo County, California",3,2,0,160,327212,06,081
+"Miami-Dade County, Florida",5,222,0,11293,327212,12,086
+"Pinellas County, Florida",3,21,0,784,327212,12,103
+"Worcester County, Massachusetts",4,23,0,2385,327212,25,027
+"Hillsborough County, New Hampshire",3,116,0,10865,327212,33,011
+"Cumberland County, New Jersey",8,768,0,49014,327212,34,011
+"Dutchess County, New York",3,5,0,71,327212,36,027
+"Steuben County, New York",3,383,0,26981,327212,36,101
+"Cuyahoga County, Ohio",3,17,0,692,327212,39,035
+"Lake County, Ohio",5,63,0,4589,327212,39,085
+"Lucas County, Ohio",4,1388,0,102459,327212,39,095
+"Josephine County, Oregon",3,10,0,279,327212,41,033
+"Multnomah County, Oregon",6,45,0,1880,327212,41,051
+"Chester County, Pennsylvania",4,10,0,521,327212,42,029
+"Providence County, Rhode Island",4,16,0,564,327212,44,007
+"Aiken County, South Carolina",3,14,0,675,327212,45,003
+"Harris County, Texas",3,131,0,10322,327212,48,201
+"Montgomery County, Texas",3,22,0,945,327212,48,339
+"Windsor County, Vermont",3,80,0,4791,327212,50,027
+"King County, Washington",10,208,0,10941,327212,53,033
+"Whatcom County, Washington",3,26,0,1234,327212,53,073

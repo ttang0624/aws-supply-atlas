@@ -1,0 +1,28 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Los Angeles County, California",7,200,0,15589,333994,06,037
+"Orange County, California",3,33,0,2279,333994,06,059
+"Riverside County, California",4,103,0,7248,333994,06,065
+"San Bernardino County, California",8,77,0,4867,333994,06,071
+"San Diego County, California",3,153,0,9227,333994,06,073
+"McHenry County, Illinois",4,357,0,20760,333994,17,111
+"Middlesex County, Massachusetts",3,213,0,17717,333994,25,017
+"Macomb County, Michigan",6,71,0,5800,333994,26,099
+"Oakland County, Michigan",8,292,0,33039,333994,26,125
+"Merrimack County, New Hampshire",4,82,0,7504,333994,33,013
+"Burlington County, New Jersey",4,317,0,32978,333994,34,005
+"Essex County, New Jersey",3,86,0,8484,333994,34,013
+"Passaic County, New Jersey",4,47,0,3258,333994,34,031
+"Erie County, New York",4,266,0,27483,333994,36,029
+"Cuyahoga County, Ohio",5,294,0,24541,333994,39,035
+"Franklin County, Ohio",4,123,0,11093,333994,39,049
+"Lucas County, Ohio",3,33,0,2392,333994,39,095
+"Wood County, Ohio",3,90,0,16320,333994,39,173
+"Tulsa County, Oklahoma",6,178,0,16300,333994,40,143
+"Clackamas County, Oregon",4,162,0,10288,333994,41,005
+"Bucks County, Pennsylvania",5,105,0,10989,333994,42,017
+"Butler County, Pennsylvania",3,106,0,8226,333994,42,019
+"Crawford County, Pennsylvania",4,52,0,4648,333994,42,039
+"Lycoming County, Pennsylvania",4,54,0,3669,333994,42,081
+"Hamilton County, Tennessee",3,279,0,20589,333994,47,065
+"Harris County, Texas",3,18,0,1406,333994,48,201
+"Milwaukee County, Wisconsin",3,155,0,11889,333994,55,079

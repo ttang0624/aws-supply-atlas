@@ -1,0 +1,31 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Jefferson County, Alabama",3,91,0,3309,212111,01,073
+"Tuscaloosa County, Alabama",3,125,0,9849,212111,01,125
+"Walker County, Alabama",4,158,0,8793,212111,01,127
+"Bell County, Kentucky",5,128,0,9045,212111,21,013
+"Fayette County, Kentucky",3,12,0,890,212111,21,067
+"Floyd County, Kentucky",4,111,0,6327,212111,21,071
+"Harlan County, Kentucky",4,181,0,12873,212111,21,095
+"Knox County, Kentucky",3,16,0,532,212111,21,121
+"Letcher County, Kentucky",6,138,0,11222,212111,21,133
+"Pike County, Kentucky",7,361,0,30835,212111,21,195
+"Whitley County, Kentucky",3,88,0,6545,212111,21,235
+"Garrett County, Maryland",4,90,0,8587,212111,24,023
+"Big Horn County, Montana",3,142,0,12956,212111,30,003
+"Mercer County, North Dakota",3,654,0,86104,212111,38,057
+"Belmont County, Ohio",4,60,0,6665,212111,39,013
+"Harrison County, Ohio",3,53,0,3381,212111,39,067
+"Tuscarawas County, Ohio",6,37,0,2245,212111,39,157
+"Armstrong County, Pennsylvania",3,25,0,2947,212111,42,005
+"Clearfield County, Pennsylvania",14,211,0,17295,212111,42,033
+"Fayette County, Pennsylvania",5,14,0,553,212111,42,051
+"Indiana County, Pennsylvania",10,78,0,4384,212111,42,063
+"Somerset County, Pennsylvania",7,67,0,5558,212111,42,111
+"Rusk County, Texas",3,36,0,4354,212111,48,401
+"Buchanan County, Virginia",4,369,0,40003,212111,51,027
+"Boone County, West Virginia",4,175,0,16645,212111,54,005
+"Logan County, West Virginia",6,952,0,114410,212111,54,045
+"McDowell County, West Virginia",3,30,0,1945,212111,54,047
+"Marshall County, West Virginia",3,456,0,58928,212111,54,051
+"Mercer County, West Virginia",6,735,0,71946,212111,54,055
+"Campbell County, Wyoming",9,3429,0,371768,212111,56,005

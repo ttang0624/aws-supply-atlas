@@ -1,0 +1,107 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Orange County, California",24,496,0,34338,336390,06,059
+"Sacramento County, California",4,212,0,8763,336390,06,067
+"Salt Lake County, Utah",6,63,0,3336,336390,49,035
+"Washington County, Utah",4,74,0,4603,336390,49,053
+"El Paso County, Colorado",4,27,0,1182,336390,08,041
+"Huron County, Ohio",3,879,0,46869,336390,39,077
+"Yamhill County, Oregon",3,11,0,380,336390,41,071
+"Dallas County, Texas",9,159,0,10303,336390,48,113
+"Warren County, Ohio",3,337,0,15531,336390,39,165
+"King County, Washington",5,89,0,5802,336390,53,033
+"Weber County, Utah",4,1343,0,100309,336390,49,057
+"Ottawa County, Michigan",3,74,0,3002,336390,26,139
+"Overton County, Tennessee",3,727,0,33987,336390,47,133
+"Wayne County, Michigan",33,5024,0,278081,336390,26,163
+"Shiawassee County, Michigan",3,185,0,9401,336390,26,155
+"Jefferson County, Kentucky",5,1087,0,76400,336390,21,111
+"Summit County, Ohio",5,433,0,23371,336390,39,153
+"Vigo County, Indiana",3,59,0,2852,336390,18,167
+"Bucks County, Pennsylvania",3,104,0,5428,336390,42,017
+"Gibson County, Indiana",5,1001,0,49811,336390,18,051
+"Iredell County, North Carolina",4,685,0,41840,336390,37,097
+"Lancaster County, Pennsylvania",3,141,0,9178,336390,42,071
+"Erie County, New York",3,493,0,29589,336390,36,029
+"Lake County, Indiana",3,141,0,6898,336390,18,089
+"Union County, Mississippi",4,256,0,10548,336390,28,145
+"Allen County, Indiana",4,368,0,19758,336390,18,003
+"Washtenaw County, Michigan",5,1118,0,56019,336390,26,161
+"Oakland County, Michigan",45,3788,0,285839,336390,26,125
+"Harrison County, Texas",3,376,0,30841,336390,48,203
+"Bartholomew County, Indiana",6,2133,0,127942,336390,18,005
+"St. Clair County, Michigan",7,1335,0,82547,336390,26,147
+"Maricopa County, Arizona",17,1111,0,71526,336390,04,013
+"Montgomery County, Ohio",7,1923,0,106405,336390,39,113
+"Knox County, Tennessee",3,248,0,9412,336390,47,093
+"San Bernardino County, California",11,144,0,8836,336390,06,071
+"Genesee County, Michigan",3,58,0,4347,336390,26,049
+"Denton County, Texas",3,93,0,3728,336390,48,121
+"Hamilton County, Tennessee",4,106,0,5873,336390,47,065
+"Polk County, Iowa",7,1012,0,48719,336390,19,153
+"Gaston County, North Carolina",3,794,0,43298,336390,37,071
+"Chippewa County, Wisconsin",4,335,0,15775,336390,55,017
+"Lapeer County, Michigan",4,128,0,6260,336390,26,087
+"Nueces County, Texas",3,30,0,984,336390,48,355
+"Kent County, Michigan",8,1090,0,68465,336390,26,081
+"Macomb County, Michigan",20,1787,0,91951,336390,26,099
+"Livingston County, Michigan",6,852,0,38330,336390,26,093
+"Limestone County, Alabama",4,588,0,35662,336390,01,083
+"Los Angeles County, California",38,1132,0,101900,336390,06,037
+"Harris County, Texas",8,77,0,3945,336390,48,201
+"Clackamas County, Oregon",5,23,0,935,336390,41,005
+"Lee County, Alabama",8,680,0,42783,336390,01,081
+"Washoe County, Nevada",5,84,0,4585,336390,32,031
+"Clark County, Nevada",4,15,0,578,336390,32,003
+"Monroe County, New York",3,13,0,539,336390,36,055
+"Troup County, Georgia",5,1130,0,64370,336390,13,285
+"Portage County, Ohio",4,183,0,21632,336390,39,133
+"Hillsborough County, Florida",3,67,0,2451,336390,12,057
+"Champaign County, Illinois",3,500,0,25465,336390,17,019
+"Box Elder County, Utah",3,1478,0,85220,336390,49,003
+"Fresno County, California",6,185,0,9800,336390,06,019
+"Greenville County, South Carolina",4,228,0,8248,336390,45,045
+"San Joaquin County, California",3,72,0,5762,336390,06,077
+"San Diego County, California",11,143,0,8394,336390,06,073
+"Milwaukee County, Wisconsin",3,141,0,9801,336390,55,079
+"Tuscaloosa County, Alabama",5,2554,0,133933,336390,01,125
+"Tallapoosa County, Alabama",3,436,0,22249,336390,01,123
+"Santa Clara County, California",3,12,0,1955,336390,06,085
+"Jackson County, Missouri",6,271,0,18290,336390,29,095
+"Cook County, Illinois",20,1464,0,81365,336390,17,031
+"Alameda County, California",5,998,0,59320,336390,06,001
+"Deschutes County, Oregon",3,26,0,1159,336390,41,017
+"Montgomery County, Pennsylvania",4,73,0,6740,336390,42,091
+"Lamar County, Texas",3,46,0,2872,336390,48,277
+"Hancock County, Ohio",3,655,0,31911,336390,39,063
+"Palm Beach County, Florida",7,69,0,3485,336390,12,099
+"Lucas County, Ohio",10,2060,0,106623,336390,39,095
+"Broward County, Florida",7,173,0,6887,336390,12,011
+"Pinellas County, Florida",3,38,0,1615,336390,12,103
+"Tarrant County, Texas",10,591,0,27662,336390,48,439
+"Cuyahoga County, Ohio",4,255,0,14278,336390,39,035
+"Riverside County, California",22,1023,0,52391,336390,06,065
+"Montgomery County, Alabama",6,605,0,31587,336390,01,101
+"Gwinnett County, Georgia",8,430,0,30635,336390,13,135
+"Plymouth County, Massachusetts",3,8,0,208,336390,25,023
+"Lancaster County, Nebraska",3,229,0,12664,336390,31,109
+"Bexar County, Texas",9,1742,0,75362,336390,48,029
+"Kalamazoo County, Michigan",3,1146,0,51035,336390,26,077
+"Sumner County, Tennessee",5,539,0,25014,336390,47,165
+"Jackson County, Michigan",3,1572,0,109082,336390,26,075
+"Spartanburg County, South Carolina",5,805,0,42540,336390,45,083
+"Christian County, Kentucky",5,2709,0,159395,336390,21,047
+"Calhoun County, Michigan",4,3350,0,212770,336390,26,025
+"Mecklenburg County, North Carolina",3,295,0,14730,336390,37,119
+"Elkhart County, Indiana",19,2600,0,147790,336390,18,039
+"Pierce County, Washington",4,365,0,25515,336390,53,053
+"Miami-Dade County, Florida",7,25,0,1053,336390,12,086
+"Jackson County, Oregon",6,102,0,5525,336390,41,029
+"Comal County, Texas",3,212,0,9828,336390,48,091
+"Aiken County, South Carolina",3,410,0,21977,336390,45,003
+"Waukesha County, Wisconsin",5,115,0,3643,336390,55,133
+"Lake County, Illinois",6,339,0,31568,336390,17,097
+"DuPage County, Illinois",4,31,0,2299,336390,17,043
+"Warren County, Kentucky",3,1785,0,127587,336390,21,227
+"Collin County, Texas",5,1356,0,80462,336390,48,085
+"Franklin County, Ohio",3,384,0,21172,336390,39,049
+"Noble County, Indiana",3,699,0,31521,336390,18,113

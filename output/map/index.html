@@ -1,0 +1,666 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AWS Buildout Supply Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: atlas tool. Sticky header with view tabs; Products view = system index (left) + product dossier (right);
+   World / US = map + ranked side list; AWS links = filterable ledger; Sources = methods. */
+:root {
+  --bg: #f4f6f7; --panel: #ffffff; --panel2: #eef1f3; --ink: #15212b; --muted: #5a6772; --line: #d8dee3;
+  --accent: #1d5ea8; --accent-ink: #ffffff; --aws: #a8571a; --aws-soft: #f6e7da;
+  --exact: #3c8a57; --approx: #c0922a; --poor: #c2463c; --none: #7a62b5; --na: #9aa5ae;
+  --land: #e3e8ec; --land-line: #c6ced5; --map-lo: #dfe9f3; --map-hi: #0f3f73; --water: #f4f6f7;
+  --op: #2f7d4f; --uc: #c0922a; --ap: #1d5ea8; --an: #6e5bb0; --pr: #7a8792; --ca: #b9464a;
+  --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 6px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e141a; --panel: #151d25; --panel2: #1b252e; --ink: #e2e8ee; --muted: #94a2ae; --line: #27333d;
+  --accent: #6aa6e8; --accent-ink: #0c1a28; --aws: #e39a5a; --aws-soft: #3a2a1d;
+  --exact: #62b882; --approx: #d9b24f; --poor: #e2706a; --none: #a690e0; --na: #6f7c87;
+  --land: #233039; --land-line: #33424e; --map-lo: #1f3446; --map-hi: #8cc4ff; --water: #0e141a;
+  --op: #62b882; --uc: #d9b24f; --ap: #6aa6e8; --an: #a690e0; --pr: #8c99a4; --ca: #e2706a;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e141a; --panel: #151d25; --panel2: #1b252e; --ink: #e2e8ee; --muted: #94a2ae; --line: #27333d;
+  --accent: #6aa6e8; --accent-ink: #0c1a28; --aws: #e39a5a; --aws-soft: #3a2a1d;
+  --exact: #62b882; --approx: #d9b24f; --poor: #e2706a; --none: #a690e0; --na: #6f7c87;
+  --land: #233039; --land-line: #33424e; --map-lo: #1f3446; --map-hi: #8cc4ff; --water: #0e141a;
+  --op: #62b882; --uc: #d9b24f; --ap: #6aa6e8; --an: #a690e0; --pr: #8c99a4; --ca: #e2706a;
+  color-scheme: dark }
+
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html, body { background: var(--bg); color: var(--ink) }
+body { font: 15px/1.45 var(--f-body); margin: 0 }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--panel) }
+a { color: var(--accent) }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+.mono { font-family: var(--f-mono); font-size: 12.5px }
+.muted { color: var(--muted) }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0 }
+
+/* header */
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--panel); border-bottom: 1px solid var(--line) }
+.hrow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding-block: 10px }
+.brand { display: flex; flex-direction: column; min-width: 0 }
+.brand h1 { font-size: 19px; font-weight: 700; letter-spacing: .01em }
+.brand .sub { font-size: 12.5px; color: var(--muted) }
+nav.tabs { display: flex; flex-wrap: wrap; gap: 4px }
+nav.tabs a { text-decoration: none; color: var(--muted); font: 600 13.5px var(--f-display); padding: 6px 11px; border-radius: 999px; border: 1px solid transparent }
+nav.tabs a:hover { color: var(--ink); border-color: var(--line) }
+nav.tabs a[aria-current="page"] { background: var(--ink); color: var(--panel) }
+.search { position: relative; margin-left: auto; flex: 1 1 260px; max-width: 420px; min-width: 0 }
+.search input { width: 100%; font: 14px var(--f-body); padding: 7px 10px; border-radius: var(--r); border: 1px solid var(--line); background: var(--panel2); color: var(--ink) }
+.results { position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); max-height: 360px; overflow: auto; z-index: 40; box-shadow: 0 8px 24px rgba(0,0,0,.12) }
+.results button { display: flex; gap: 8px; align-items: baseline; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); padding: 7px 10px; font: 14px var(--f-body); cursor: pointer }
+.results button:hover, .results button.on { background: var(--panel2) }
+.results .lv { color: var(--muted); font-size: 12px; margin-left: auto; white-space: nowrap }
+
+main { padding-block: 16px 40px }
+section.view[hidden] { display: none }
+
+/* chips and dots */
+.chip { display: inline-flex; align-items: center; gap: 5px; font: 500 12px var(--f-body); padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); white-space: nowrap }
+.chip.code { font-family: var(--f-mono); font-size: 11.5px }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none }
+.fit-exact { background: var(--exact) } .fit-approximate { background: var(--approx) } .fit-poor { background: var(--poor) } .fit-none { background: var(--none) } .fit-na { background: var(--na) }
+.grade { font: 700 11px var(--f-mono); width: 20px; height: 20px; display: inline-grid; place-items: center; border-radius: 4px; border: 1px solid var(--line); flex: none }
+.grade.A { background: var(--ink); color: var(--panel); border-color: var(--ink) }
+.grade.B { background: var(--panel2); color: var(--ink) }
+.grade.C { background: transparent; color: var(--muted); border-style: dashed }
+.grade.T { color: var(--muted); font-size: 9px }
+.aws-tag { color: var(--aws); background: var(--aws-soft); border-color: transparent; font-weight: 600 }
+.ai-tag { color: var(--ink); background: var(--panel2) }
+
+/* products view */
+.prod { display: grid; grid-template-columns: minmax(250px, 300px) minmax(0, 1fr); gap: 18px; align-items: start }
+@media (max-width: 860px) { .prod { grid-template-columns: minmax(0, 1fr) } .index { max-height: 46vh } }
+.index { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); position: sticky; top: calc(env(safe-area-inset-top, 0px) + 78px); max-height: calc(100vh - 110px); display: flex; flex-direction: column; min-width: 0 }
+.index .ctl { padding: 10px 12px; border-bottom: 1px solid var(--line); display: grid; gap: 8px }
+.index select { font: 14px var(--f-body); padding: 6px 8px; border-radius: var(--r); border: 1px solid var(--line); background: var(--panel2); color: var(--ink); width: 100% }
+.filters { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--muted) }
+.filters label { display: inline-flex; gap: 5px; align-items: center; cursor: pointer }
+.index ol { list-style: none; margin: 0; padding: 4px 0; overflow: auto; flex: 1 }
+.index li button { display: flex; gap: 8px; align-items: center; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); font: 13.5px var(--f-body); padding: 5px 12px; cursor: pointer }
+.index li button:hover { background: var(--panel2) }
+.index li button[aria-current="true"] { background: var(--panel2); font-weight: 600 }
+.index li .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.index li.grp { font: 600 11px var(--f-display); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); padding: 10px 12px 4px }
+.index .count { font-size: 12px; color: var(--muted); padding: 6px 12px; border-top: 1px solid var(--line) }
+
+.dossier { display: grid; gap: 16px; min-width: 0 }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; min-width: 0 }
+.card h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap }
+.card h3 .muted { font: 400 13px var(--f-body) }
+.dhead .eyebrow { font: 600 11.5px var(--f-display); text-transform: uppercase; letter-spacing: .09em; color: var(--muted) }
+.dhead h2 { font-size: clamp(22px, 3.2vw, 30px); font-weight: 700; line-height: 1.15; margin: 4px 0 10px }
+.codes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.codes .lbl { font: 600 11px var(--f-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-right: 2px }
+.fitline { margin-top: 12px; display: flex; gap: 10px; align-items: flex-start; font-size: 14px }
+.notes { font-size: 13.5px; color: var(--muted); margin-top: 10px; max-width: 80ch }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px }
+@media (max-width: 1100px) { .two { grid-template-columns: minmax(0, 1fr) } }
+
+.ego-wrap { overflow-x: auto }
+svg.ego { display: block; min-width: 640px; width: 100% }
+svg.ego .box rect { fill: var(--panel2); stroke: var(--line) }
+svg.ego .box.center rect { fill: var(--ink); stroke: var(--ink) }
+svg.ego .box text { fill: var(--ink); font: 12px var(--f-body) }
+svg.ego .box.center text { fill: var(--panel); font: 600 13px var(--f-display) }
+svg.ego .box.click { cursor: pointer }
+svg.ego .box.click:hover rect { stroke: var(--accent); stroke-width: 1.5 }
+svg.ego .lnk { fill: none; stroke: var(--muted); stroke-width: 1.2 }
+svg.ego .lnk.B { stroke-dasharray: 5 3 } svg.ego .lnk.C { stroke-dasharray: 1.5 3 } svg.ego .lnk.taxonomy { stroke: var(--line) }
+svg.ego .colh { fill: var(--muted); font: 600 11px var(--f-display); letter-spacing: .08em; text-transform: uppercase }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); align-items: center }
+.legend span { display: inline-flex; gap: 6px; align-items: center }
+.legend svg { overflow: visible }
+
+/* where it's made */
+.mtabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px }
+.mtabs button { font: 500 12.5px var(--f-body); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; text-align: left }
+.mtabs button[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink) }
+.mapbox svg { width: 100%; height: auto; display: block }
+.country { stroke: var(--land-line); stroke-width: .4 }
+.rank { display: grid; gap: 4px; margin-top: 10px; font-variant-numeric: tabular-nums }
+.rank .row { display: grid; grid-template-columns: 22px minmax(0, 150px) minmax(0, 1fr) 62px; gap: 8px; align-items: center; font-size: 13px }
+.rank .bar { height: 10px; background: var(--map-hi); border-radius: 2px; opacity: .85 }
+.rank .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.rank .v { text-align: right; font-family: var(--f-mono); font-size: 12px }
+.stat { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); margin-top: 8px }
+.stat b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums }
+.caveat { font-size: 12.5px; color: var(--muted); margin-top: 8px; max-width: 75ch }
+
+/* tables */
+.tbl { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums }
+th { text-align: left; font: 600 11px var(--f-display); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap }
+td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top }
+td .sub { display: block; font-size: 12px; color: var(--muted) }
+td a.node { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; cursor: pointer }
+td a.node:hover { text-decoration-color: var(--accent) }
+.empty { color: var(--muted); font-size: 14px; padding: 6px 0 }
+.more { margin-top: 8px; font: 500 13px var(--f-body); background: none; border: 1px solid var(--line); border-radius: var(--r); padding: 5px 10px; color: var(--ink); cursor: pointer }
+
+/* world + us views */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: 16px; align-items: start }
+@media (max-width: 960px) { .split { grid-template-columns: minmax(0, 1fr) } }
+.vhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 12px }
+.vhead h2 { font-size: 22px; font-weight: 700 }
+.vhead .pick { font: 600 15px var(--f-body); color: var(--accent); background: none; border: 0; cursor: pointer; padding: 0; text-decoration: underline; text-underline-offset: 3px }
+.ramp { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin-top: 8px }
+.ramp i { display: block; width: 140px; height: 9px; border-radius: 2px; background: linear-gradient(90deg, var(--map-lo), var(--map-hi)) }
+.county { stroke: none } .states { fill: none; stroke: var(--land-line); stroke-width: .7 } .nation { fill: none; stroke: var(--muted); stroke-width: .8 }
+.site { stroke: var(--panel); stroke-width: 1.2; cursor: pointer; fill-opacity: .9 }
+.site:hover, .site.on { stroke: var(--ink); stroke-width: 2 }
+.sitelist { max-height: 70vh; overflow: auto; display: grid; gap: 2px }
+.sitelist button { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 8px; align-items: center; text-align: left; width: 100%; background: none; border: 0; padding: 6px 4px; border-radius: 4px; color: var(--ink); font: 13.5px var(--f-body); cursor: pointer }
+.sitelist button:hover, .sitelist button.on { background: var(--panel2) }
+.sitelist .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.sitelist .inv { font-family: var(--f-mono); font-size: 12px; color: var(--muted) }
+.kv { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 4px 12px; font-size: 13.5px }
+.kv dt { color: var(--muted) } .kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere }
+.st-operating { background: var(--op) } .st-under-construction { background: var(--uc) } .st-approved { background: var(--ap) }
+.st-announced { background: var(--an) } .st-proposed { background: var(--pr) } .st-cancelled { background: var(--ca) } .st-other { background: var(--pr) }
+
+/* aws ledger */
+.ledger-ctl { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 12px }
+.ledger-ctl select, .ledger-ctl input { max-width: 100%; min-width: 0; font: 14px var(--f-body); padding: 6px 8px; border-radius: var(--r); border: 1px solid var(--line); background: var(--panel); color: var(--ink) }
+.tally { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px }
+.tally button { font: 13px var(--f-body); border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 4px 10px; cursor: pointer }
+.tally button b { font-variant-numeric: tabular-nums }
+.tally button[aria-pressed="true"] { border-color: var(--aws); color: var(--aws) }
+
+/* sources */
+.prose { max-width: 72ch; display: grid; gap: 12px; font-size: 15px }
+.prose h3 { font-size: 16px; margin-top: 8px }
+.prose p { margin: 0 }
+
+#tip { position: fixed; z-index: 60; pointer-events: none; background: var(--ink); color: var(--panel); font: 12.5px/1.35 var(--f-body); padding: 6px 9px; border-radius: 5px; max-width: 280px; opacity: 0; transition: opacity .08s }
+#loading { padding: 40px 0; color: var(--muted) }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+
+<header>
+  <div class="wrap hrow">
+    <div class="brand">
+      <h1>AWS Buildout Supply Atlas</h1>
+      <span class="sub" id="sub">Loading the input network…</span>
+    </div>
+    <nav class="tabs" aria-label="Views">
+      <a href="#products" data-view="products">Products</a>
+      <a href="#world" data-view="world">World</a>
+      <a href="#us" data-view="us">US sites</a>
+      <a href="#aws" data-view="aws">AWS links</a>
+      <a href="#sources" data-view="sources">Sources</a>
+    </nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search a product, material or HS code" autocomplete="off" aria-label="Search products">
+      <div class="results" id="results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="loading">Loading data…</div>
+
+  <section class="view" id="v-products" hidden>
+    <div class="prod">
+      <aside class="index" aria-label="Product index">
+        <div class="ctl">
+          <select id="sysSel" aria-label="System"></select>
+          <div class="filters">
+            <label><input type="checkbox" id="fAws"> AWS-linked</label>
+            <label><input type="checkbox" id="fAi"> AI-specific</label>
+            <label><input type="checkbox" id="fPoor"> Poor code fit</label>
+          </div>
+        </div>
+        <ol id="idx"></ol>
+        <div class="count" id="idxCount"></div>
+      </aside>
+      <div class="dossier" id="dossier"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-world" hidden>
+    <div class="vhead"><h2>Where it is made</h2><button class="pick" id="wPick" type="button"></button><span class="muted" id="wHint">Search above to change product.</span></div>
+    <div class="split">
+      <div class="card"><div class="mtabs" id="wTabs"></div><div class="mapbox" id="wMap"></div><div class="ramp" id="wRamp"></div><div class="caveat" id="wCav"></div></div>
+      <div class="card"><h3 id="wListH">Top countries</h3><div class="stat" id="wStat"></div><div class="rank" id="wRank"></div></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-us" hidden>
+    <div class="vhead"><h2>AWS sites and US production</h2><span class="muted">Shading: establishments in the selected product's industry (BLS QCEW 2025). Dots: AWS datacenter sites.</span></div>
+    <div class="split">
+      <div class="card">
+        <div class="ledger-ctl">
+          <label class="muted" for="usNaics">Shade by</label>
+          <select id="usNaics"></select>
+        </div>
+        <div class="mapbox" id="usMap"></div>
+        <div class="legend" id="usLegend"></div>
+        <div class="ramp" id="usRamp"></div>
+      </div>
+      <div class="card">
+        <h3>AWS sites <span class="muted" id="siteCount"></span></h3>
+        <div class="mtabs" id="siteTabs"></div>
+        <div id="siteDetail"></div>
+        <div class="sitelist" id="siteList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-aws" hidden>
+    <div class="vhead"><h2>Firms with a documented AWS / Amazon tie</h2><span class="muted" id="awsSub"></span></div>
+    <div class="tally" id="tally"></div>
+    <div class="ledger-ctl">
+      <input id="awsQ" type="search" placeholder="Filter firms" aria-label="Filter firms">
+      <select id="awsGrade" aria-label="Evidence grade"><option value="">All grades</option><option>A</option><option>B</option><option>C</option></select>
+      <select id="awsSys" aria-label="System"><option value="">All systems</option></select>
+    </div>
+    <div class="card tbl"><table id="awsT"></table></div>
+  </section>
+
+  <section class="view" id="v-sources" hidden>
+    <div class="prose" id="srcProse"></div>
+  </section>
+</main>
+<div id="tip" role="tooltip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+const link = (u, t) => safeUrl(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t || "source")}</a>` : "";
+const pct = v => v == null || v === "" || isNaN(v) ? "" : (v * 100 >= 10 ? (v * 100).toFixed(0) : (v * 100).toFixed(1)) + "%";
+const money = v => { v = +v; if (!v) return ""; return v >= 1e9 ? "$" + (v / 1e9).toFixed(v >= 1e10 ? 0 : 1) + "bn" : v >= 1e6 ? "$" + (v / 1e6).toFixed(0) + "m" : "$" + v.toLocaleString() };
+const fitKey = f => f === "not applicable" ? "na" : (f || "na");
+const FIT_TXT = { exact: "Exact: the code is essentially this product.", approximate: "Approximate: the product is a substantial, identifiable share of the code.",
+  poor: "Poor: the product is a small or unknown share of its code, or has no product code. Trade-based country shares describe the whole code.",
+  none: "No HS code: a service.", na: "Not a traded product (facility or system)." };
+const LEVEL = { facility: "Facility", system: "System", component: "Component", intermediate: "Intermediate", "raw material": "Raw material" };
+const LVORD = { facility: 0, system: 1, component: 2, intermediate: 3, "raw material": 4 };
+const stc = s => "st-" + String(s || "other").replace(/\s+/g, "-");
+const STATUS = ["operating", "under construction", "approved", "announced", "proposed", "cancelled"];
+const STATE_FIPS = { AL: "01", AK: "02", AZ: "04", AR: "05", CA: "06", CO: "08", CT: "09", DE: "10", DC: "11", FL: "12", GA: "13", HI: "15", ID: "16", IL: "17", IN: "18", IA: "19", KS: "20", KY: "21", LA: "22", ME: "23", MD: "24", MA: "25", MI: "26", MN: "27", MS: "28", MO: "29", MT: "30", NE: "31", NV: "32", NH: "33", NJ: "34", NM: "35", NY: "36", NC: "37", ND: "38", OH: "39", OK: "40", OR: "41", PA: "42", RI: "44", SC: "45", SD: "46", TN: "47", TX: "48", UT: "49", VT: "50", VA: "51", WA: "53", WV: "54", WI: "55", WY: "56" };
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const tip = $("#tip");
+function showTip(ev, html) { tip.innerHTML = html; tip.style.opacity = 1; const x = Math.min(ev.clientX + 12, innerWidth - 290); tip.style.left = x + "px"; tip.style.top = (ev.clientY + 14) + "px" }
+function hideTip() { tip.style.opacity = 0 }
+const store = { get(k) { try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v) { try { localStorage.setItem(k, v) } catch (e) {} } };
+
+let D, W, US, byId, inputs, users, prodBy, firmsBy, current = "ai_server";
+
+Promise.all([fetch("data.json").then(r => r.json()), fetch("countries-110m.json").then(r => r.json()), fetch("counties-albers-10m.json").then(r => r.json())])
+  .then(([d, w, us]) => { D = d; W = w; US = us; init() })
+  .catch(err => { $("#loading").textContent = "The data files could not be loaded (" + err.message + "). Reload the page to try again." });
+
+function init() {
+  byId = new Map(D.nodes.map(n => [n.id, n]));
+  inputs = new Map(); users = new Map();
+  for (const e of D.edges) { (inputs.get(e.t) || inputs.set(e.t, []).get(e.t)).push(e); (users.get(e.s) || users.set(e.s, []).get(e.s)).push(e) }
+  prodBy = d3.group(D.producers, p => p.node);
+  firmsBy = new Map();
+  for (const f of D.firms) for (const n of f.nodes) (firmsBy.get(n) || firmsBy.set(n, []).get(n)).push(f);
+  const c = D.meta.counts;
+  $("#sub").textContent = `${c.nodes} products and materials · ${c.edges.toLocaleString()} sourced links · ${c.producers} producer records · ${c.firms_distinct} AWS-linked firms · ${c.sites} US sites`;
+  $("#loading").hidden = true;
+  const saved = store.get("atlas-node"); if (saved && byId.has(saved)) current = saved;
+  buildIndex(); buildSearch(); buildWorldStatic(); buildUS(); buildAws(); buildSources();
+  addEventListener("hashchange", route); route();
+}
+
+/* ---------------- routing ---------------- */
+const nodeHash = id => "#n-" + id.replace(/_/g, "-");
+function idFromHash(h) { const k = h.slice(3); for (const id of byId.keys()) if (id.replace(/_/g, "-") === k) return id; return null }
+function route() {
+  let h = location.hash || "#products", view = h.slice(1);
+  if (h.startsWith("#n-")) { const id = idFromHash(h); if (id) current = id; view = "products" }
+  if (!["products", "world", "us", "aws", "sources"].includes(view)) view = "products";
+  document.querySelectorAll("section.view").forEach(s => s.hidden = s.id !== "v-" + view);
+  document.querySelectorAll("nav.tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.view === view ? "page" : "false"));
+  if (view === "products") renderDossier();
+  if (view === "world") renderWorld();
+  if (view === "us") renderUS();
+}
+function select(id, view) {
+  current = id; store.set("atlas-node", id);
+  const v = view || (location.hash.startsWith("#n-") || !location.hash || location.hash === "#products" ? "products" : location.hash.slice(1));
+  if (v === "products") { if (location.hash !== nodeHash(id)) location.hash = nodeHash(id); else route() }
+  else { if (location.hash !== "#" + v) location.hash = "#" + v; else route() }
+  markIndex();
+}
+
+/* ---------------- search ---------------- */
+function buildSearch() {
+  const q = $("#q"), box = $("#results"); let hits = [], on = 0;
+  const items = D.nodes.map(n => ({ n, key: (n.name + " " + n.id.replace(/_/g, " ") + " " + n.hs + " " + n.naics).toLowerCase() }));
+  function draw() {
+    box.innerHTML = hits.map((n, i) => `<button type="button" data-id="${esc(n.id)}" class="${i === on ? "on" : ""}"><span class="dot fit-${fitKey(n.fit)}"></span><span>${esc(n.name)}</span><span class="lv">${esc(LEVEL[n.level])}${n.hs ? " · HS " + esc(n.hs.split(";")[0]) : ""}</span></button>`).join("") || `<div class="empty" style="padding:8px 10px">No product matches.</div>`;
+    box.hidden = false;
+  }
+  q.addEventListener("input", () => {
+    const t = q.value.trim().toLowerCase(); if (!t) { box.hidden = true; return }
+    const words = t.split(/\s+/);
+    hits = items.filter(x => words.every(w => x.key.includes(w))).sort((a, b) => (a.n.name.toLowerCase().startsWith(t) ? 0 : 1) - (b.n.name.toLowerCase().startsWith(t) ? 0 : 1) || LVORD[a.n.level] - LVORD[b.n.level]).slice(0, 30).map(x => x.n);
+    on = 0; draw();
+  });
+  q.addEventListener("keydown", e => {
+    if (box.hidden) return;
+    if (e.key === "ArrowDown") { on = Math.min(on + 1, hits.length - 1); draw(); e.preventDefault() }
+    else if (e.key === "ArrowUp") { on = Math.max(on - 1, 0); draw(); e.preventDefault() }
+    else if (e.key === "Enter" && hits[on]) { pick(hits[on].id) }
+    else if (e.key === "Escape") { box.hidden = true }
+  });
+  box.addEventListener("click", e => { const b = e.target.closest("button[data-id]"); if (b) pick(b.dataset.id) });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) box.hidden = true });
+  function pick(id) { box.hidden = true; q.value = ""; const v = location.hash.slice(1); select(id, ["world", "us"].includes(v) ? v : "products") }
+}
+
+/* ---------------- index ---------------- */
+function buildIndex() {
+  const sel = $("#sysSel");
+  sel.innerHTML = `<option value="">All systems</option>` + D.systems.map(s => `<option value="${esc(s)}">${esc(byId.get(s).name)}</option>`).join("");
+  const syss = store.get("atlas-sys"); if (syss !== null && (syss === "" || D.systems.includes(syss))) sel.value = syss;
+  [sel, $("#fAws"), $("#fAi"), $("#fPoor")].forEach(el => el.addEventListener("change", () => { store.set("atlas-sys", sel.value); drawIndex() }));
+  $("#idx").addEventListener("click", e => { const b = e.target.closest("button[data-id]"); if (b) select(b.dataset.id, "products") });
+  drawIndex();
+}
+function drawIndex() {
+  const s = $("#sysSel").value, aws = $("#fAws").checked, ai = $("#fAi").checked, poor = $("#fPoor").checked;
+  let list = D.nodes.filter(n => n.level !== "facility" && n.level !== "system" && (!s || n.sys.includes(s)) && (!aws || firmsBy.has(n.id)) && (!ai || n.ai) && (!poor || n.fit === "poor"));
+  list.sort((a, b) => LVORD[a.level] - LVORD[b.level] || a.name.localeCompare(b.name));
+  let html = "", last = "";
+  if (!s && !aws && !ai && !poor) html += `<li><button type="button" data-id="facility"><span class="dot fit-na"></span><span class="nm">Datacenter campus (whole facility)</span></button></li>`;
+  for (const n of list) {
+    if (n.level !== last) { html += `<li class="grp">${esc(LEVEL[n.level])}s</li>`; last = n.level }
+    html += `<li><button type="button" data-id="${esc(n.id)}"><span class="dot fit-${fitKey(n.fit)}" title="Code fit: ${esc(n.fit)}"></span><span class="nm">${esc(n.name)}</span>${firmsBy.has(n.id) ? `<span class="chip aws-tag" title="Has AWS-linked firms">AWS</span>` : ""}</button></li>`;
+  }
+  $("#idx").innerHTML = html || `<li class="empty" style="padding:10px 12px">No products match these filters.</li>`;
+  $("#idxCount").textContent = `${list.length} products`;
+  markIndex();
+}
+function markIndex() { document.querySelectorAll("#idx button[data-id]").forEach(b => b.setAttribute("aria-current", b.dataset.id === current ? "true" : "false")) }
+
+/* ---------------- dossier ---------------- */
+function renderDossier() {
+  const n = byId.get(current) || byId.get("ai_server"); if (!n) return;
+  const ins = inputs.get(n.id) || [], outs = users.get(n.id) || [];
+  const prods = prodBy.get(n.id) || [], firms = firmsBy.get(n.id) || [];
+  const codes = [];
+  if (n.hs) codes.push(`<span class="lbl">HS 2022</span>` + n.hs.split(";").map(c => `<span class="chip code">${esc(c)}</span>`).join(""));
+  if (n.naics) codes.push(`<span class="lbl">NAICS</span>` + n.naics.split(";").map(c => `<span class="chip code" title="${esc(D.naics_titles[c] || "")}">${esc(c)}</span>`).join(""));
+  if (n.hts) codes.push(`<span class="lbl">US HTS</span>` + n.hts.split(";").slice(0, 6).map(c => `<span class="chip code">${esc(c)}</span>`).join(""));
+  const share = n.us_share !== "" && n.us_share != null ? `<div class="stat">Its own US tariff lines carried <b>${money(n.us_val) || "$0"}</b> of 2025 US imports, <b>${pct(+n.us_share)}</b> of its HS heading.</div>` : "";
+  const sysNames = n.sys.filter(s => s !== n.id).map(s => byId.get(s).name).join(", ");
+  let h = `<div class="card dhead">
+    <div class="eyebrow">${esc(LEVEL[n.level])}${sysNames ? " · feeds " + esc(sysNames) : ""}</div>
+    <h2>${esc(n.name)}</h2>
+    <div class="codes">${codes.join('<span style="width:10px"></span>') || '<span class="muted">No product code.</span>'}
+      ${n.ai ? `<span class="chip ai-tag">AI-specific</span>` : ""}${firms.length ? `<span class="chip aws-tag">${new Set(firms.map(f => f.firm)).size} AWS-linked firm${firms.length > 1 ? "s" : ""}</span>` : ""}</div>
+    <div class="fitline"><span class="dot fit-${fitKey(n.fit)}" style="margin-top:5px"></span><span><b>Code fit: ${esc(n.fit)}.</b> ${esc(FIT_TXT[fitKey(n.fit)] || "")}</span></div>
+    ${share}${n.notes ? `<div class="notes">${esc(n.notes)}</div>` : ""}
+  </div>`;
+  h += `<div class="card"><h3>Inputs and users <span class="muted">${ins.length} inputs · ${outs.length} users. Click a box to move along the chain.</span></h3><div class="ego-wrap" id="ego"></div>
+    <div class="legend" style="margin-top:8px">${legendLines()}</div></div>`;
+  h += `<div class="two"><div class="card" id="where"></div><div class="card" id="who"></div></div>`;
+  if (firms.length) h += `<div class="card"><h3>AWS-linked firms for this product <span class="muted">Layer B: firm-level ties documented for AWS / Amazon.</span></h3>${firmTable(firms, false)}</div>`;
+  h += `<div class="card"><h3>Evidence for each link <span class="muted">Grade A: official source · B: credible secondary · C: assumption.</span></h3>${evidenceTable(ins, outs)}</div>`;
+  $("#dossier").innerHTML = h;
+  drawEgo(n, ins, outs);
+  drawWhere($("#where"), n, true);
+  drawWho($("#who"), prods);
+  $("#dossier").querySelectorAll("[data-go]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); select(a.dataset.go, "products"); scrollTo({ top: 0 }) }));
+  $("#dossier").querySelectorAll("button.more").forEach(b => b.addEventListener("click", () => { b.previousElementSibling.querySelectorAll("tr[hidden]").forEach(r => r.hidden = false); b.remove() }));
+}
+function legendLines() {
+  const l = (cls, dash) => `<svg width="30" height="8"><line x1="0" y1="4" x2="30" y2="4" stroke="currentColor" stroke-width="1.4" ${dash ? `stroke-dasharray="${dash}"` : ""}/></svg>`;
+  return `<span>${l("A")} grade A</span><span>${l("B", "5 3")} grade B</span><span>${l("C", "1.5 3")} grade C</span>
+    <span><span class="dot fit-exact"></span>exact</span><span><span class="dot fit-approximate"></span>approximate</span><span><span class="dot fit-poor"></span>poor code fit</span><span><span class="dot fit-none"></span>no code</span>`;
+}
+function drawEgo(n, ins, outs) {
+  const MAX = 14, rank = e => ({ A: 0, B: 1, C: 2 }[e.g] ?? 3);
+  const L = [...ins].sort((a, b) => rank(a) - rank(b) || byId.get(a.s).name.localeCompare(byId.get(b.s).name));
+  const R = [...outs].sort((a, b) => rank(a) - rank(b) || byId.get(a.t).name.localeCompare(byId.get(b.t).name));
+  const Ls = L.slice(0, MAX), Rs = R.slice(0, MAX);
+  const rows = Math.max(Ls.length + (L.length > MAX), Rs.length + (R.length > MAX), 1);
+  const W = 900, rowH = 30, H = Math.max(120, rows * rowH + 50), bw = 250, cw = 230;
+  const xL = 10, xR = W - bw - 10, xC = (W - cw) / 2, top = 34;
+  const yOf = (i, len) => top + (rows - len) * rowH / 2 + i * rowH;
+  const trunc = (s, k) => s.length > k ? s.slice(0, k - 1) + "…" : s;
+  let s = `<svg class="ego" viewBox="0 0 ${W} ${H}" role="img" aria-label="Inputs and users of ${esc(n.name)}">`;
+  s += `<text class="colh" x="${xL}" y="18">Inputs</text><text class="colh" x="${xR}" y="18">Used in</text>`;
+  const cy = top + rows * rowH / 2 - 15;
+  const lines = (arr, side) => arr.map((e, i) => {
+    const y = yOf(i, arr.length + ((side === "L" ? L : R).length > MAX)) + 11;
+    const x1 = side === "L" ? xL + bw : xC + cw, x2 = side === "L" ? xC : xR;
+    const ya = side === "L" ? y : cy + 15, yb = side === "L" ? cy + 15 : y;
+    const mx = (x1 + x2) / 2;
+    return `<path class="lnk ${esc(e.g)}" d="M${x1},${ya} C${mx},${ya} ${mx},${yb} ${x2},${yb}"/>`;
+  }).join("");
+  s += lines(Ls, "L") + lines(Rs, "R");
+  const box = (id, x, y, w, label, fit, cls) => `<g class="box ${cls}" ${id ? `data-go="${esc(id)}" tabindex="0" role="link" aria-label="${esc(label)}"` : ""} transform="translate(${x},${y})">
+      <rect width="${w}" height="22" rx="4"/>${fit ? `<circle cx="10" cy="11" r="4" fill="${css("--" + ({ approximate: "approx", "not applicable": "na" }[fit] || fit))}"/>` : ""}
+      <text x="${fit ? 20 : 10}" y="15">${esc(trunc(label, Math.floor((w - 24) / 6.3)))}</text></g>`;
+  Ls.forEach((e, i) => { const m = byId.get(e.s); s += box(m.id, xL, yOf(i, Ls.length + (L.length > MAX)), bw, m.name, m.fit, "click") });
+  if (L.length > MAX) s += `<text class="colh" x="${xL + 8}" y="${yOf(Ls.length, Ls.length + 1) + 15}">+${L.length - MAX} more inputs (see table)</text>`;
+  Rs.forEach((e, i) => { const m = byId.get(e.t); s += box(m.id, xR, yOf(i, Rs.length + (R.length > MAX)), bw, m.name, m.fit, "click") });
+  if (R.length > MAX) s += `<text class="colh" x="${xR + 8}" y="${yOf(Rs.length, Rs.length + 1) + 15}">+${R.length - MAX} more uses (see table)</text>`;
+  if (!Ls.length) s += `<text class="colh" x="${xL}" y="${cy + 15}">None: start of the chain</text>`;
+  s += box(null, xC, cy, cw, n.name, null, "center");
+  s += `</svg>`;
+  const el = $("#ego"); el.innerHTML = s;
+  el.querySelectorAll("[data-go]").forEach(g => {
+    g.addEventListener("click", () => { select(g.dataset.go, "products"); scrollTo({ top: 0 }) });
+    g.addEventListener("keydown", e => { if (e.key === "Enter") { select(g.dataset.go, "products"); scrollTo({ top: 0 }) } });
+  });
+}
+function evidenceTable(ins, outs) {
+  const row = (e, other, dir) => { const m = byId.get(other);
+    return `<tr><td><span class="grade ${e.g === "taxonomy" ? "T" : esc(e.g)}">${e.g === "taxonomy" ? "–" : esc(e.g)}</span></td>
+      <td>${dir}</td><td><a class="node" href="${nodeHash(m.id)}" data-go="${esc(m.id)}">${esc(m.name)}</a></td>
+      <td>${link(e.url, e.title || e.pub || "source")}${e.pub ? `<span class="sub">${esc(e.pub)}${e.date ? ", " + esc(e.date) : ""}</span>` : ""}${e.notes ? `<span class="sub">${esc(e.notes)}</span>` : ""}</td></tr>` };
+  const all = [...ins.map(e => row(e, e.s, "Input")), ...outs.map(e => row(e, e.t, "Used in"))];
+  if (!all.length) return `<div class="empty">No links.</div>`;
+  const LIM = 12;
+  return `<div class="tbl"><table><thead><tr><th>Grade</th><th>Link</th><th>Product</th><th>Source</th></tr></thead><tbody>${all.map((r, i) => i >= LIM ? r.replace("<tr>", "<tr hidden>") : r).join("")}</tbody></table>${all.length > LIM ? `<button class="more" type="button">Show all ${all.length} links</button>` : ""}</div>`;
+}
+function drawWho(el, prods) {
+  if (!prods.length) { el.innerHTML = `<h3>Who makes it</h3><div class="empty">No producer firms recorded for this product yet. See gaps.md.</div>`; return }
+  const LIM = 10, rk = p => ({ A: 0, B: 1, C: 2 }[p.g] ?? 3);
+  const rows = [...prods].sort((a, b) => (parseFloat(b.share) || 0) - (parseFloat(a.share) || 0) || rk(a) - rk(b)).map((p, i) => `<tr ${i >= LIM ? "hidden" : ""}>
+    <td><b>${esc(p.firm)}</b>${p.hq ? `<span class="sub">HQ ${esc(p.hq)}</span>` : ""}</td>
+    <td>${esc(p.plants.join(", ") || p.plant_raw || "not recorded")}${p.loc ? `<span class="sub">${esc(p.loc)}</span>` : ""}</td>
+    <td>${p.share ? esc(isNaN(+p.share) ? p.share : pct(+p.share)) : ""}${p.basis || p.year ? `<span class="sub">${esc([p.basis, p.year].filter(Boolean).join(", "))}</span>` : ""}</td>
+    <td><span class="grade ${esc(p.g)}">${esc(p.g)}</span></td><td>${link(p.url, "source")}</td></tr>`).join("");
+  el.innerHTML = `<h3>Who makes it <span class="muted">${prods.length} producer record${prods.length > 1 ? "s" : ""}</span></h3>
+    <div class="tbl"><table><thead><tr><th>Firm</th><th>Plants</th><th>Share</th><th>Grade</th><th></th></tr></thead><tbody>${rows}</tbody></table>${prods.length > LIM ? `<button class="more" type="button">Show all ${prods.length}</button>` : ""}</div>`;
+  el.querySelectorAll("button.more").forEach(b => b.addEventListener("click", () => { b.previousElementSibling.querySelectorAll("tr[hidden]").forEach(r => r.hidden = false); b.remove() }));
+}
+function firmTable(firms, withNodes) {
+  return `<div class="tbl"><table><thead><tr><th>Firm</th>${withNodes ? "<th>Products</th>" : ""}<th>Tie to AWS</th><th>Grade</th><th>Source</th></tr></thead><tbody>${firms.map(f => `<tr>
+    <td><b>${esc(f.firm)}</b>${f.parent && f.parent !== f.firm ? `<span class="sub">${esc(f.parent)}</span>` : ""}${f.country ? `<span class="sub">${esc(f.country)}</span>` : ""}</td>
+    ${withNodes ? `<td>${f.nodes.map(x => byId.has(x) ? `<a class="node" href="${nodeHash(x)}" data-go="${esc(x)}">${esc(byId.get(x).name)}</a>` : esc(x.replace(/^NEW:/, "new: "))).join("<br>")}</td>` : ""}
+    <td><span class="chip">${esc(f.type.replace(/_/g, " "))}</span>${f.aws ? `<span class="sub">${esc(f.aws)}</span>` : ""}${f.detail ? `<span class="sub">${esc(f.detail)}</span>` : ""}</td>
+    <td><span class="grade ${esc(f.g)}">${esc(f.g)}</span></td>
+    <td>${link(f.url, f.title || f.pub || "source")}${f.date ? `<span class="sub">${esc(f.date)}</span>` : ""}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+/* ---------------- world maps ---------------- */
+let countries, worldMesh;
+function buildWorldStatic() {
+  countries = topojson.feature(W, W.objects.countries).features.filter(f => f.id !== "010");
+  $("#wPick").addEventListener("click", () => { $("#q").focus() });
+}
+function seriesFor(n) { return D.geo[n.id] || [] }
+function drawWhere(el, n, compact) {
+  const ser = seriesFor(n);
+  if (!ser.length) { el.innerHTML = `<h3>Where it is made</h3><div class="empty">No country data for this product. It has no traded product code and no producer plants recorded yet.</div>`; return }
+  let k = 0;
+  const pref = ser.findIndex(x => n.fit === "poor" ? x.kind === "plants" : x.kind === "production");
+  if (pref >= 0) k = pref;
+  el.innerHTML = `<h3>Where it is made</h3><div class="mtabs"></div><div class="mapbox"></div><div class="ramp"></div><div class="stat"></div><div class="rank"></div><div class="caveat"></div>`;
+  const tabs = el.querySelector(".mtabs");
+  const draw = () => {
+    tabs.innerHTML = ser.map((s, i) => `<button type="button" aria-pressed="${i === k}" data-i="${i}">${esc(tabLabel(s))}</button>`).join("");
+    paintSeries(ser[k], el.querySelector(".mapbox"), el.querySelector(".rank"), el.querySelector(".stat"), el.querySelector(".ramp"), el.querySelector(".caveat"), compact ? 8 : 25, n);
+  };
+  tabs.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) { k = +b.dataset.i; draw() } });
+  draw();
+}
+function tabLabel(s) { return s.kind === "exports" ? s.label.replace("Exports, ", "Exports ") : s.kind === "plants" ? "Producer plants" : s.label.split(":")[0] }
+function paintSeries(s, mapEl, rankEl, statEl, rampEl, cavEl, topN, n) {
+  const val = new Map();
+  for (const r of s.rows) if (r[0] != null) val.set(String(r[0]).padStart(3, "0"), s.kind === "plants" ? r[3] : r[2]);
+  const max = d3.max([...val.values()]) || 1;
+  const color = d3.scaleSequentialSqrt([0, max], d3.interpolateRgb(css("--map-lo"), css("--map-hi")));
+  const w = 960, h = 470, proj = d3.geoNaturalEarth1().fitSize([w, h], { type: "Sphere" }), path = d3.geoPath(proj);
+  const svg = d3.create("svg").attr("viewBox", `0 0 ${w} ${h}`).attr("role", "img").attr("aria-label", "World map of " + s.label);
+  svg.append("path").attr("d", path({ type: "Sphere" })).attr("fill", css("--water")).attr("stroke", css("--line"));
+  const nm = new Map(s.rows.map(r => [String(r[0]).padStart(3, "0"), r]));
+  svg.append("g").selectAll("path").data(countries).join("path").attr("class", "country").attr("d", path)
+    .attr("fill", f => val.has(f.id) ? color(val.get(f.id)) : css("--land"))
+    .on("mousemove", (ev, f) => { const r = nm.get(f.id); showTip(ev, `<b>${esc(f.properties.name)}</b><br>${r ? (s.kind === "plants" ? `${r[3]} producer firm${r[3] > 1 ? "s" : ""} with plants` : `${pct(r[2])} of ${s.kind === "exports" ? "world exports" : "world production"}`) : "Not among the listed countries"}`) })
+    .on("mouseleave", hideTip);
+  mapEl.replaceChildren(svg.node());
+  rampEl.innerHTML = `<span>0</span><i></i><span>${s.kind === "plants" ? max + " firms" : pct(max)}</span>`;
+  const rows = s.rows.filter(r => r[1] && !/^other/i.test(r[1]));
+  const vmax = d3.max(rows, r => s.kind === "plants" ? r[3] : r[2]) || 1;
+  rankEl.innerHTML = rows.slice(0, topN).map((r, i) => { const v = s.kind === "plants" ? r[3] : r[2];
+    return `<div class="row"><span class="muted">${i + 1}</span><span class="nm" title="${esc(r[1])}">${esc(r[1])}</span><span class="bar" style="width:${Math.max(2, v / vmax * 100)}%"></span><span class="v">${s.kind === "plants" ? v + " firm" + (v > 1 ? "s" : "") : pct(v)}</span></div>` }).join("");
+  const hhi = s.hhi != null ? `<span>HHI <b>${s.hhi.toLocaleString()}</b> ${s.hhi >= 2500 ? "(highly concentrated)" : s.hhi >= 1500 ? "(moderately concentrated)" : "(unconcentrated)"}</span>` : "";
+  statEl.innerHTML = [s.year ? `<span>Year <b>${s.year}</b></span>` : "", hhi, s.total && s.unit === "USD" ? `<span>World exports <b>${money(s.total)}</b></span>` : "", `<span>${esc(s.source)}</span>`].filter(Boolean).join("");
+  const cav = s.kind === "exports" ? (n && n.fit === "poor" ? "This product is a small or unknown share of its HS code, so these export shares describe the whole code, not the product. Prefer producer plants where shown." : "Exports are a proxy for production; assembly hubs and re-exports inflate some shares.")
+    : s.kind === "plants" ? "Counts firms with a plant in each country, from graded sources. Market shares, where known, are in the producer table." : "USGS production. HHI is a lower bound because USGS groups small producers as 'Other countries'. 2025 values are estimates.";
+  if (cavEl) cavEl.textContent = cav;
+}
+let wSel = 0;
+function renderWorld() {
+  const n = byId.get(current); $("#wPick").textContent = n.name;
+  const ser = seriesFor(n);
+  if (!ser.length) { $("#wTabs").innerHTML = ""; $("#wMap").innerHTML = `<div class="empty">No country data for this product. Search another product above.</div>`; $("#wRank").innerHTML = ""; $("#wStat").innerHTML = ""; $("#wRamp").innerHTML = ""; $("#wCav").textContent = ""; return }
+  if (wSel >= ser.length) wSel = 0;
+  $("#wTabs").innerHTML = ser.map((s, i) => `<button type="button" aria-pressed="${i === wSel}" data-i="${i}">${esc(tabLabel(s))}</button>`).join("");
+  $("#wTabs").onclick = e => { const b = e.target.closest("button[data-i]"); if (b) { wSel = +b.dataset.i; renderWorld() } };
+  $("#wListH").textContent = ser[wSel].label;
+  paintSeries(ser[wSel], $("#wMap"), $("#wRank"), $("#wStat"), $("#wRamp"), $("#wCav"), 25, n);
+}
+
+/* ---------------- US ---------------- */
+let usPath, countyFeat, countyCentroid = new Map(), stateCentroid = new Map(), siteFilter = "", siteOn = null;
+function buildUS() {
+  usPath = d3.geoPath();
+  countyFeat = topojson.feature(US, US.objects.counties).features;
+  for (const f of countyFeat) countyCentroid.set(f.id, usPath.centroid(f));
+  for (const f of topojson.feature(US, US.objects.states).features) stateCentroid.set(f.id, usPath.centroid(f));
+  $("#usNaics").addEventListener("change", renderUSMap);
+  $("#siteTabs").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) { siteFilter = siteFilter === b.dataset.s ? "" : b.dataset.s; renderSites(); renderUSMap() } });
+  $("#siteList").addEventListener("click", e => { const b = e.target.closest("button[data-site]"); if (b) { siteOn = b.dataset.site; renderSites(); renderUSMap() } });
+  $("#usLegend").innerHTML = STATUS.map(s => `<span><span class="dot ${stc(s)}"></span>${s}</span>`).join("") + `<span>Dot size: announced investment</span>`;
+}
+function sitePos(s) {
+  if (s.fips && countyCentroid.has(s.fips)) return countyCentroid.get(s.fips);
+  const sf = STATE_FIPS[(s.state || "").trim().toUpperCase()];
+  return sf && stateCentroid.has(sf) ? stateCentroid.get(sf) : null;
+}
+function renderUS() {
+  const n = byId.get(current);
+  const codes = (n.naics || "").split(";").filter(c => D.us[c]);
+  const all = Object.keys(D.us).sort();
+  const sel = $("#usNaics"), prev = sel.value;
+  sel.innerHTML = (codes.length ? `<optgroup label="${esc(n.name)}">${codes.map(c => `<option value="${c}">${c} ${esc(D.naics_titles[c] || "")}</option>`).join("")}</optgroup>` : "")
+    + `<optgroup label="All industries in the atlas">${all.map(c => `<option value="${c}">${c} ${esc(D.naics_titles[c] || "")}</option>`).join("")}</optgroup>`;
+  sel.value = codes[0] || (all.includes(prev) ? prev : "335311");
+  renderSites(); renderUSMap();
+}
+function renderUSMap() {
+  const code = $("#usNaics").value, d = D.us[code] || { county: [] };
+  const v = new Map(d.county.map(r => [r[0], r[1]]));
+  const max = d3.max(d.county, r => r[1]) || 1;
+  const color = d3.scaleSequentialLog([1, Math.max(2, max)], d3.interpolateRgb(css("--map-lo"), css("--map-hi")));
+  const svg = d3.create("svg").attr("viewBox", "0 0 975 610").attr("role", "img").attr("aria-label", "US county map");
+  svg.append("g").selectAll("path").data(countyFeat).join("path").attr("class", "county").attr("d", usPath)
+    .attr("fill", f => v.has(f.id) ? color(v.get(f.id)) : css("--land"))
+    .on("mousemove", (ev, f) => { const r = d.county.find(x => x[0] === f.id); showTip(ev, `<b>${esc(f.properties.name)} County</b><br>${r ? `${r[1]} establishment${r[1] > 1 ? "s" : ""}${r[2] != null ? `, ${r[2].toLocaleString()} jobs` : ", employment suppressed"}` : "No establishments reported"}<br><span style="opacity:.75">NAICS ${esc(code)}, QCEW 2025</span>`) })
+    .on("mouseleave", hideTip);
+  svg.append("path").attr("class", "states").attr("d", usPath(topojson.mesh(US, US.objects.states, (a, b) => a !== b)));
+  svg.append("path").attr("class", "nation").attr("d", usPath(topojson.feature(US, US.objects.nation)));
+  const sites = D.sites.filter(s => !siteFilter || s.status === siteFilter).map(s => ({ s, p: sitePos(s) })).filter(x => x.p);
+  const r = d3.scaleSqrt([0, 40e9], [4, 18]);
+  svg.append("g").selectAll("circle").data(sites.sort((a, b) => (+b.s.inv || 0) - (+a.s.inv || 0))).join("circle")
+    .attr("class", x => "site" + (x.s.id === siteOn ? " on" : "")).attr("cx", x => x.p[0]).attr("cy", x => x.p[1]).attr("r", x => r(+x.s.inv || 0))
+    .attr("fill", x => css({ operating: "--op", "under construction": "--uc", approved: "--ap", announced: "--an", proposed: "--pr", cancelled: "--ca" }[x.s.status] || "--pr"))
+    .on("mousemove", (ev, x) => showTip(ev, `<b>${esc(x.s.name || x.s.campus)}</b><br>${esc([x.s.city, x.s.county, x.s.state].filter(Boolean).join(", "))}<br>${esc(x.s.status)}${x.s.inv ? " · " + money(x.s.inv) + (x.s.shared ? " (shared figure)" : "") : ""}`))
+    .on("mouseleave", hideTip).on("click", (ev, x) => { siteOn = x.s.id; renderSites(); renderUSMap() });
+  $("#usMap").replaceChildren(svg.node());
+  $("#usRamp").innerHTML = `<span>1</span><i></i><span>${max} establishments per county (log scale)</span>`;
+}
+function renderSites() {
+  const counts = d3.rollup(D.sites, v => v.length, s => s.status);
+  $("#siteTabs").innerHTML = STATUS.filter(s => counts.get(s)).map(s => `<button type="button" data-s="${s}" aria-pressed="${siteFilter === s}"><span class="dot ${stc(s)}"></span> ${s} ${counts.get(s)}</button>`).join("");
+  const list = D.sites.filter(s => !siteFilter || s.status === siteFilter).sort((a, b) => a.state.localeCompare(b.state) || (a.county || "").localeCompare(b.county || ""));
+  $("#siteCount").textContent = `${list.length} of ${D.sites.length}`;
+  $("#siteList").innerHTML = list.map(s => `<button type="button" data-site="${esc(s.id)}" class="${s.id === siteOn ? "on" : ""}"><span class="dot ${stc(s.status)}"></span><span class="nm">${esc(s.state)} · ${esc(s.county || s.city)} <span class="muted">${esc(s.name || s.campus)}</span></span><span class="inv">${s.inv ? money(s.inv) : ""}</span></button>`).join("");
+  const s = D.sites.find(x => x.id === siteOn);
+  if (!s) { $("#siteDetail").innerHTML = `<p class="muted" style="font-size:13.5px;margin:0 0 8px">Select a site to see its utility, power arrangements, public records and sources.</p>`; return }
+  const kv = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
+  $("#siteDetail").innerHTML = `<div class="card" style="padding:12px;margin-bottom:10px;background:var(--panel2)">
+    <h3 style="margin-bottom:6px">${esc(s.name || s.campus)} <span class="grade ${esc(s.g)}">${esc(s.g)}</span></h3>
+    <dl class="kv">${kv("Location", esc([s.city, s.county && s.county + " County", s.state].filter(Boolean).join(", ")))}${kv("Status", esc(s.status_raw || s.status))}
+    ${kv("Investment", s.inv ? esc(money(s.inv)) + (s.shared ? " <span class='muted'>(shared across sites; counted once in totals)</span>" : "") + (s.period ? `<br><span class="muted">${esc(s.period)}</span>` : "") : "")}
+    ${kv("Announced", esc(s.date))}${kv("Utility", esc(s.utility))}${kv("Power", esc(s.power))}${kv("Capacity", esc(s.mw))}${kv("Public records", esc(s.records))}
+    ${kv("Source", link(s.url, s.title || s.pub || "source") + (s.pub ? ` <span class="muted">${esc(s.pub)}${s.sdate ? ", " + esc(s.sdate) : ""}</span>` : ""))}${kv("Notes", esc(s.notes))}</dl></div>`;
+}
+
+/* ---------------- AWS ledger ---------------- */
+let awsType = "";
+function buildAws() {
+  $("#awsSys").innerHTML += D.systems.map(s => `<option value="${esc(s)}">${esc(byId.get(s).name)}</option>`).join("");
+  ["#awsQ", "#awsGrade", "#awsSys"].forEach(s => $(s).addEventListener("input", drawAws));
+  $("#tally").addEventListener("click", e => { const b = e.target.closest("button[data-t]"); if (b) { awsType = awsType === b.dataset.t ? "" : b.dataset.t; drawAws() } });
+  $("#awsT").addEventListener("click", e => { const a = e.target.closest("[data-go]"); if (a) { e.preventDefault(); select(a.dataset.go, "products"); scrollTo({ top: 0 }) } });
+  const g = d3.rollup(D.firms, v => v.length, f => f.g);
+  $("#awsSub").textContent = `${D.meta.counts.firms} ties, ${D.meta.counts.firms_distinct} firms · grade A ${g.get("A") || 0}, B ${g.get("B") || 0}, C ${g.get("C") || 0}`;
+  drawAws();
+}
+function drawAws() {
+  const q = $("#awsQ").value.trim().toLowerCase(), gr = $("#awsGrade").value, sy = $("#awsSys").value;
+  const types = d3.rollup(D.firms, v => v.length, f => f.type);
+  $("#tally").innerHTML = [...types].sort((a, b) => b[1] - a[1]).map(([t, k]) => `<button type="button" data-t="${esc(t)}" aria-pressed="${awsType === t}">${esc(t.replace(/_/g, " "))} <b>${k}</b></button>`).join("");
+  const list = D.firms.filter(f => (!awsType || f.type === awsType) && (!gr || f.g === gr)
+    && (!sy || f.nodes.some(x => byId.has(x) && byId.get(x).sys.includes(sy)))
+    && (!q || (f.firm + " " + f.parent + " " + f.aws + " " + f.detail).toLowerCase().includes(q)))
+    .sort((a, b) => a.g.localeCompare(b.g) || a.firm.localeCompare(b.firm));
+  $("#awsT").innerHTML = list.length ? firmTable(list, true).replace(/^<div class="tbl"><table>|<\/table><\/div>$/g, "") : `<tbody><tr><td class="empty">No firms match these filters.</td></tr></tbody>`;
+}
+
+/* ---------------- sources ---------------- */
+function buildSources() {
+  const g = D.meta.grades;
+  $("#srcProse").innerHTML = `<h2 style="font-size:24px">How this atlas was built</h2>
+  <p>The atlas maps what a hyperscale or AI datacenter campus is made of, from the facility down to mined materials, and where each input is produced. Product-level structure (layer A) is generic to datacenters. Firm-level ties to AWS / Amazon (layer B) are recorded separately and only where documented.</p>
+  <h3>Evidence grades</h3>
+  <p><b>A</b> official source: government report, technical standard, regulator record or company filing. <b>B</b> credible secondary source: trade press, manufacturer documentation, technical literature. <b>C</b> inference from industry structure, labelled as an assumption; anything resting on Wikipedia or a dead link is downgraded to C. Links in the network: A ${g.A || 0}, B ${g.B || 0}, C ${g.C || 0}.</p>
+  <h3>Product codes and code fit</h3>
+  <p>Every product carries HS 2022 (6-digit) and NAICS 2022 codes, and US 10-digit tariff lines where they isolate it better. Code fit says how well the HS code captures the product. Most AI-specific inputs fit poorly: advanced packaging, coolant distribution units and co-packaged optics have no code at all, and GPUs sit inside the code for all processors.</p>
+  <h3>Where things are made</h3>
+  <p>Country shares come from three measures shown side by side: exports (CEPII BACI, 2024) as a proxy for production; mine, refinery and smelter output for minerals (USGS Mineral Commodity Summaries 2026, 2025 estimates); and plant locations of producer firms. US county shading uses BLS QCEW 2025 establishment counts by industry, which are published even where employment is suppressed.</p>
+  <h3>AWS sites</h3>
+  <p>Announced and operating US sites from Amazon announcements, state economic-development releases, regulator orders, permits and tax-abatement records. Investment figures shared across several counties are flagged and counted once. Statewide and county announcements can overlap, so the atlas does not report a national total.</p>
+  <h3>Data sources and access dates</h3>
+  <div class="tbl"><table><thead><tr><th>Dataset</th><th>Version</th><th>Accessed</th></tr></thead><tbody>${D.meta.manifest.map(m => `<tr><td>${link(m.url.split(" ")[0], m.dataset)}</td><td>${esc(m.version)}</td><td class="mono">${esc(m.access)}</td></tr>`).join("")}</tbody></table></div>
+  <p class="muted">Data built ${esc(D.meta.built)}. Full method, limitations and open gaps are in methods.md and gaps.md in the project folder.</p>`;
+}
+</script>

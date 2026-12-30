@@ -1,0 +1,5 @@
+node_id,action,replaced_by,reason
+xfmr_oil,retire,xfmr_oil_mineral;natural_ester,"Draft umbrella; power branch split it into mineral (naphthenic) oil and natural ester, each with sourced links"
+refrigerant,retire,r134a;r1234ze;r1233zd;r513a,"Draft umbrella; cooling branch replaced it with specific refrigerants and their fluorochemical chains"
+nickel_cobalt,retire,nickel;cobalt,"Lumped node; split into nickel and cobalt (proposed by all branches). Links re-pointed in edge_overrides"
+gallium_germanium,retire,gallium;germanium;indium,"Lumped node (one HS6, 811292); split into gallium, germanium, indium (US HTS 8112.92.10/.30/.60 separate them). Links re-pointed in edge_overrides"

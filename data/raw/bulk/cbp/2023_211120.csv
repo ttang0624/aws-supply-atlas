@@ -1,0 +1,280 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Mobile County, Alabama",4,13,0,3968,211120,01,097
+"Tuscaloosa County, Alabama",4,17,0,1313,211120,01,125
+"Anchorage Municipality, Alaska",10,453,0,96714,211120,02,020
+"North Slope Borough, Alaska",7,1075,0,275182,211120,02,185
+"Maricopa County, Arizona",3,3,0,80,211120,04,013
+"Columbia County, Arkansas",5,19,0,1137,211120,05,027
+"Ouachita County, Arkansas",6,40,0,2613,211120,05,103
+"Sebastian County, Arkansas",3,2,0,99,211120,05,131
+"Union County, Arkansas",25,78,0,5317,211120,05,139
+"Contra Costa County, California",3,10,0,1228,211120,06,013
+"Kern County, California",40,2244,0,364863,211120,06,029
+"Los Angeles County, California",25,1226,0,258952,211120,06,037
+"Monterey County, California",3,5,0,112,211120,06,053
+"Orange County, California",10,42,0,3209,211120,06,059
+"Santa Barbara County, California",9,103,0,11105,211120,06,083
+"Ventura County, California",6,359,0,44622,211120,06,111
+"Adams County, Colorado",4,57,0,12580,211120,08,001
+"Arapahoe County, Colorado",31,147,0,23408,211120,08,005
+"Boulder County, Colorado",4,7,0,317,211120,08,013
+"Denver County, Colorado",68,2115,0,607464,211120,08,031
+"Douglas County, Colorado",10,8,0,570,211120,08,035
+"Jefferson County, Colorado",18,134,0,22926,211120,08,059
+"Larimer County, Colorado",3,4,0,186,211120,08,069
+"Mesa County, Colorado",7,53,0,6974,211120,08,077
+"Weld County, Colorado",17,1081,0,156865,211120,08,123
+"Clark County, Illinois",5,18,0,722,211120,17,023
+"Clay County, Illinois",6,8,0,406,211120,17,025
+"Crawford County, Illinois",15,47,0,2596,211120,17,033
+"Fayette County, Illinois",12,32,0,1346,211120,17,051
+"Franklin County, Illinois",3,20,0,1048,211120,17,055
+"Gallatin County, Illinois",3,6,0,254,211120,17,059
+"Jasper County, Illinois",7,10,0,224,211120,17,079
+"Jefferson County, Illinois",6,25,0,1882,211120,17,081
+"Lawrence County, Illinois",6,27,0,1532,211120,17,101
+"Marion County, Illinois",7,43,0,3232,211120,17,121
+"Richland County, Illinois",5,17,0,451,211120,17,159
+"Wabash County, Illinois",11,70,0,3930,211120,17,185
+"Wayne County, Illinois",9,34,0,1893,211120,17,191
+"White County, Illinois",4,11,0,652,211120,17,193
+"Gibson County, Indiana",3,23,0,1546,211120,18,051
+"Vanderburgh County, Indiana",9,31,0,2424,211120,18,163
+"Allen County, Kansas",4,52,0,3462,211120,20,001
+"Anderson County, Kansas",6,30,0,1897,211120,20,003
+"Barber County, Kansas",8,65,0,6335,211120,20,007
+"Barton County, Kansas",21,45,0,1611,211120,20,009
+"Butler County, Kansas",5,7,0,274,211120,20,015
+"Chautauqua County, Kansas",3,19,0,544,211120,20,019
+"Coffey County, Kansas",6,33,0,1638,211120,20,031
+"Cowley County, Kansas",4,8,0,310,211120,20,035
+"Douglas County, Kansas",4,5,0,183,211120,20,045
+"Ellis County, Kansas",22,112,0,6854,211120,20,051
+"Finney County, Kansas",5,11,0,866,211120,20,055
+"Franklin County, Kansas",5,33,0,1509,211120,20,059
+"Greenwood County, Kansas",7,26,0,1861,211120,20,073
+"Harvey County, Kansas",3,19,0,1110,211120,20,079
+"Johnson County, Kansas",7,23,0,1324,211120,20,091
+"Kingman County, Kansas",6,23,0,1159,211120,20,095
+"McPherson County, Kansas",11,17,0,939,211120,20,113
+"Marion County, Kansas",3,9,0,249,211120,20,115
+"Miami County, Kansas",8,26,0,1804,211120,20,121
+"Phillips County, Kansas",3,13,0,1069,211120,20,147
+"Rice County, Kansas",5,7,0,444,211120,20,159
+"Rooks County, Kansas",4,5,0,397,211120,20,163
+"Russell County, Kansas",14,43,0,2826,211120,20,167
+"Sedgwick County, Kansas",44,190,0,17133,211120,20,173
+"Stafford County, Kansas",4,13,0,980,211120,20,185
+"Sumner County, Kansas",3,8,0,1005,211120,20,191
+"Woodson County, Kansas",6,35,0,1836,211120,20,207
+"Floyd County, Kentucky",3,38,0,1667,211120,21,071
+"Muhlenberg County, Kentucky",3,4,0,153,211120,21,177
+"Pike County, Kentucky",3,6,0,146,211120,21,195
+"Warren County, Kentucky",4,10,0,1354,211120,21,227
+"Acadia Parish, Louisiana",4,10,0,341,211120,22,001
+"Bossier Parish, Louisiana",8,54,0,3830,211120,22,015
+"Caddo Parish, Louisiana",60,370,0,28226,211120,22,017
+"Calcasieu Parish, Louisiana",5,31,0,5676,211120,22,019
+"East Baton Rouge Parish, Louisiana",3,6,0,264,211120,22,033
+"Jefferson Parish, Louisiana",11,82,0,9024,211120,22,051
+"Lafayette Parish, Louisiana",33,809,0,123843,211120,22,055
+"Lafourche Parish, Louisiana",7,1211,0,176544,211120,22,057
+"LaSalle Parish, Louisiana",8,85,0,5168,211120,22,059
+"Orleans Parish, Louisiana",7,68,0,12441,211120,22,071
+"Sabine Parish, Louisiana",3,5,0,235,211120,22,085
+"St. Tammany Parish, Louisiana",8,192,0,48602,211120,22,103
+"Terrebonne Parish, Louisiana",12,222,0,42736,211120,22,109
+"Bay County, Michigan",3,25,0,2971,211120,26,017
+"Grand Traverse County, Michigan",5,20,0,2143,211120,26,055
+"Isabella County, Michigan",3,42,0,2576,211120,26,073
+"Kent County, Michigan",3,25,0,3421,211120,26,081
+"Leelanau County, Michigan",3,54,0,5362,211120,26,089
+"Ogemaw County, Michigan",3,6,0,211,211120,26,129
+"Adams County, Mississippi",7,24,0,1965,211120,28,001
+"Hinds County, Mississippi",9,149,0,10625,211120,28,049
+"Jones County, Mississippi",7,60,0,9158,211120,28,067
+"Madison County, Mississippi",3,9,0,743,211120,28,089
+"Marion County, Mississippi",4,4,0,385,211120,28,091
+"Rankin County, Mississippi",4,34,0,8034,211120,28,121
+"Fallon County, Montana",4,111,0,18099,211120,30,025
+"Flathead County, Montana",3,4,0,183,211120,30,029
+"Glacier County, Montana",5,33,0,2139,211120,30,035
+"Toole County, Montana",10,38,0,2610,211120,30,101
+"Yellowstone County, Montana",18,92,0,16723,211120,30,111
+"Kimball County, Nebraska",3,16,0,1503,211120,31,105
+"Clark County, Nevada",4,26,0,2904,211120,32,003
+"Washoe County, Nevada",5,17,0,1464,211120,32,031
+"Bernalillo County, New Mexico",3,23,0,1687,211120,35,001
+"Chaves County, New Mexico",19,131,0,13780,211120,35,005
+"Eddy County, New Mexico",25,1285,0,199385,211120,35,015
+"Lea County, New Mexico",19,572,0,94146,211120,35,025
+"San Juan County, New Mexico",8,94,0,14229,211120,35,045
+"Santa Fe County, New Mexico",3,3,0,710,211120,35,049
+"Cattaraugus County, New York",7,34,0,2183,211120,36,009
+"Chautauqua County, New York",3,17,0,481,211120,36,013
+"New York County, New York",3,57,0,9784,211120,36,061
+"Bottineau County, North Dakota",4,9,0,782,211120,38,009
+"Burleigh County, North Dakota",8,103,0,12965,211120,38,015
+"Dunn County, North Dakota",4,245,0,34005,211120,38,025
+"McKenzie County, North Dakota",8,342,0,63076,211120,38,053
+"Stark County, North Dakota",7,213,0,29442,211120,38,089
+"Ward County, North Dakota",3,20,0,1747,211120,38,101
+"Williams County, North Dakota",10,302,0,75564,211120,38,105
+"Franklin County, Ohio",3,18,0,1551,211120,39,049
+"Guernsey County, Ohio",5,19,0,1047,211120,39,059
+"Holmes County, Ohio",4,12,0,636,211120,39,075
+"Knox County, Ohio",3,10,0,499,211120,39,083
+"Licking County, Ohio",4,14,0,488,211120,39,089
+"Monroe County, Ohio",5,21,0,1247,211120,39,111
+"Muskingum County, Ohio",4,6,0,208,211120,39,119
+"Perry County, Ohio",5,24,0,876,211120,39,127
+"Stark County, Ohio",4,4,0,229,211120,39,151
+"Tuscarawas County, Ohio",4,73,0,4440,211120,39,157
+"Washington County, Ohio",10,31,0,2631,211120,39,167
+"Wayne County, Ohio",11,36,0,1422,211120,39,169
+"Beckham County, Oklahoma",3,57,0,5904,211120,40,009
+"Canadian County, Oklahoma",10,95,0,11560,211120,40,017
+"Carter County, Oklahoma",26,143,0,11532,211120,40,019
+"Cleveland County, Oklahoma",17,36,0,2409,211120,40,027
+"Creek County, Oklahoma",26,106,0,6547,211120,40,037
+"Custer County, Oklahoma",3,8,0,1631,211120,40,039
+"Garfield County, Oklahoma",12,23,0,1800,211120,40,047
+"Garvin County, Oklahoma",8,58,0,5834,211120,40,049
+"Grady County, Oklahoma",8,21,0,604,211120,40,051
+"Kay County, Oklahoma",8,18,0,1138,211120,40,071
+"Kingfisher County, Oklahoma",18,190,0,34419,211120,40,073
+"Lincoln County, Oklahoma",3,7,0,138,211120,40,081
+"Logan County, Oklahoma",5,7,0,294,211120,40,083
+"McClain County, Oklahoma",3,1,0,165,211120,40,087
+"Noble County, Oklahoma",4,11,0,820,211120,40,103
+"Oklahoma County, Oklahoma",182,3934,0,1105409,211120,40,109
+"Okmulgee County, Oklahoma",3,3,0,69,211120,40,111
+"Osage County, Oklahoma",20,117,0,5595,211120,40,113
+"Pawnee County, Oklahoma",11,22,0,1542,211120,40,117
+"Payne County, Oklahoma",15,90,0,7184,211120,40,119
+"Pontotoc County, Oklahoma",16,74,0,3838,211120,40,123
+"Pottawatomie County, Oklahoma",6,18,0,866,211120,40,125
+"Seminole County, Oklahoma",8,45,0,2476,211120,40,133
+"Stephens County, Oklahoma",21,142,0,14457,211120,40,137
+"Tulsa County, Oklahoma",135,1139,0,188359,211120,40,143
+"Washington County, Oklahoma",14,34,0,1674,211120,40,147
+"Woodward County, Oklahoma",7,64,0,9705,211120,40,153
+"Allegheny County, Pennsylvania",7,402,0,55072,211120,42,003
+"Elk County, Pennsylvania",4,3,0,151,211120,42,047
+"Indiana County, Pennsylvania",4,24,0,2162,211120,42,063
+"McKean County, Pennsylvania",8,71,0,4130,211120,42,083
+"Venango County, Pennsylvania",4,16,0,481,211120,42,121
+"Warren County, Pennsylvania",12,67,0,3794,211120,42,123
+"Washington County, Pennsylvania",3,5,0,1937,211120,42,125
+"Anderson County, Texas",4,9,0,562,211120,48,001
+"Andrews County, Texas",10,142,0,17511,211120,48,003
+"Atascosa County, Texas",3,87,0,5424,211120,48,013
+"Bee County, Texas",3,12,0,360,211120,48,025
+"Bexar County, Texas",51,725,0,150256,211120,48,029
+"Brazoria County, Texas",3,38,0,7097,211120,48,039
+"Brazos County, Texas",6,24,0,1334,211120,48,041
+"Burleson County, Texas",6,41,0,2355,211120,48,051
+"Caldwell County, Texas",10,36,0,2524,211120,48,055
+"Callahan County, Texas",4,8,0,489,211120,48,059
+"Coleman County, Texas",3,26,0,1481,211120,48,083
+"Collin County, Texas",30,128,0,13987,211120,48,085
+"Comal County, Texas",4,6,0,328,211120,48,091
+"Cooke County, Texas",7,27,0,1311,211120,48,097
+"Crane County, Texas",4,154,0,20558,211120,48,103
+"Dallas County, Texas",146,1532,0,294035,211120,48,113
+"Denton County, Texas",7,56,0,8927,211120,48,121
+"Dimmit County, Texas",3,134,0,12037,211120,48,127
+"Eastland County, Texas",12,72,0,5119,211120,48,133
+"Ector County, Texas",28,223,0,32467,211120,48,135
+"Erath County, Texas",3,6,0,400,211120,48,143
+"Fayette County, Texas",4,4,0,186,211120,48,149
+"Fort Bend County, Texas",11,42,0,4552,211120,48,157
+"Gaines County, Texas",5,60,0,6842,211120,48,165
+"Galveston County, Texas",3,5,0,583,211120,48,167
+"Garza County, Texas",6,36,0,2718,211120,48,169
+"Gray County, Texas",14,84,0,5374,211120,48,179
+"Grayson County, Texas",6,26,0,2357,211120,48,181
+"Gregg County, Texas",23,78,0,4387,211120,48,183
+"Hansford County, Texas",3,50,0,5283,211120,48,195
+"Hardin County, Texas",6,31,0,1655,211120,48,199
+"Harris County, Texas",218,9383,0,2598870,211120,48,201
+"Harrison County, Texas",5,26,0,4785,211120,48,203
+"Hays County, Texas",5,8,0,339,211120,48,209
+"Hidalgo County, Texas",4,12,0,511,211120,48,215
+"Hockley County, Texas",6,204,0,36873,211120,48,219
+"Howard County, Texas",9,65,0,7241,211120,48,227
+"Hutchinson County, Texas",5,23,0,837,211120,48,233
+"Jack County, Texas",5,36,0,2392,211120,48,237
+"Jackson County, Texas",4,23,0,3166,211120,48,239
+"Jim Wells County, Texas",3,7,0,320,211120,48,249
+"Johnson County, Texas",5,101,0,8828,211120,48,251
+"Karnes County, Texas",8,739,0,129435,211120,48,255
+"Kerr County, Texas",4,6,0,267,211120,48,265
+"La Salle County, Texas",3,4,0,477,211120,48,283
+"Lee County, Texas",4,160,0,40016,211120,48,287
+"Live Oak County, Texas",3,91,0,18228,211120,48,297
+"Lubbock County, Texas",10,13,0,850,211120,48,303
+"Midland County, Texas",201,4165,0,973126,211120,48,329
+"Milam County, Texas",3,9,0,496,211120,48,331
+"Montague County, Texas",8,79,0,4692,211120,48,337
+"Montgomery County, Texas",27,1656,0,526445,211120,48,339
+"Nacogdoches County, Texas",4,11,0,795,211120,48,347
+"Nueces County, Texas",20,257,0,50016,211120,48,355
+"Ochiltree County, Texas",3,2,0,49,211120,48,357
+"Panola County, Texas",3,113,0,13118,211120,48,365
+"Parker County, Texas",8,40,0,4619,211120,48,367
+"Pecos County, Texas",6,64,0,8121,211120,48,371
+"Potter County, Texas",8,92,0,10733,211120,48,375
+"Randall County, Texas",8,28,0,1467,211120,48,381
+"Reagan County, Texas",5,18,0,2213,211120,48,383
+"Reeves County, Texas",10,308,0,47162,211120,48,389
+"Refugio County, Texas",4,84,0,12650,211120,48,391
+"Rusk County, Texas",3,95,0,8509,211120,48,401
+"San Patricio County, Texas",4,109,0,15053,211120,48,409
+"Scurry County, Texas",4,31,0,4705,211120,48,415
+"Shackelford County, Texas",5,16,0,1009,211120,48,417
+"Smith County, Texas",29,285,0,66995,211120,48,423
+"Stephens County, Texas",16,166,0,11673,211120,48,429
+"Sutton County, Texas",3,103,0,10089,211120,48,435
+"Tarrant County, Texas",81,668,0,125142,211120,48,439
+"Taylor County, Texas",22,100,0,8117,211120,48,441
+"Terry County, Texas",3,23,0,3297,211120,48,445
+"Throckmorton County, Texas",3,8,0,452,211120,48,447
+"Tom Green County, Texas",14,46,0,3883,211120,48,451
+"Travis County, Texas",24,147,0,31278,211120,48,453
+"Van Zandt County, Texas",4,18,0,1376,211120,48,467
+"Victoria County, Texas",12,83,0,10500,211120,48,469
+"Ward County, Texas",13,289,0,37294,211120,48,475
+"Washington County, Texas",4,9,0,867,211120,48,477
+"Webb County, Texas",7,66,0,3692,211120,48,479
+"Wharton County, Texas",3,7,0,412,211120,48,481
+"Wichita County, Texas",40,332,0,29398,211120,48,485
+"Wilbarger County, Texas",4,21,0,872,211120,48,487
+"Williamson County, Texas",3,3,0,477,211120,48,491
+"Wilson County, Texas",3,4,0,285,211120,48,493
+"Winkler County, Texas",4,111,0,15935,211120,48,495
+"Wise County, Texas",4,7,0,279,211120,48,497
+"Yoakum County, Texas",6,196,0,31952,211120,48,501
+"Young County, Texas",26,66,0,3346,211120,48,503
+"Zavala County, Texas",3,16,0,1338,211120,48,507
+"Duchesne County, Utah",3,221,0,58476,211120,49,013
+"Salt Lake County, Utah",6,16,0,1083,211120,49,035
+"Uintah County, Utah",9,101,0,8277,211120,49,047
+"Cabell County, West Virginia",3,5,0,161,211120,54,011
+"Calhoun County, West Virginia",6,17,0,761,211120,54,013
+"Harrison County, West Virginia",5,10,0,445,211120,54,033
+"Kanawha County, West Virginia",5,20,0,1188,211120,54,039
+"Lewis County, West Virginia",3,10,0,471,211120,54,041
+"Ritchie County, West Virginia",4,15,0,651,211120,54,085
+"Roane County, West Virginia",10,38,0,1005,211120,54,087
+"Wetzel County, West Virginia",4,8,0,171,211120,54,103
+"Wood County, West Virginia",4,102,0,14298,211120,54,107
+"Campbell County, Wyoming",10,231,0,41692,211120,56,005
+"Converse County, Wyoming",3,15,0,1730,211120,56,009
+"Fremont County, Wyoming",5,29,0,5998,211120,56,013
+"Laramie County, Wyoming",5,16,0,5624,211120,56,021
+"Natrona County, Wyoming",25,82,0,11020,211120,56,025
+"Park County, Wyoming",6,71,0,7333,211120,56,029
+"Sublette County, Wyoming",5,35,0,3370,211120,56,035
+"Sweetwater County, Wyoming",3,39,0,5511,211120,56,037
+"Weston County, Wyoming",4,5,0,369,211120,56,045

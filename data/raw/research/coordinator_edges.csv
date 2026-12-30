@@ -1,0 +1,2 @@
+source_node,target_node,evidence_grade,source_url,source_title,source_publisher,source_date,access_date,notes
+ic_substrate,switch_asic,C,,,,,2026-11-22,"ASSUMPTION (industry structure): high-I/O switch ASICs (e.g. 51.2-102.4 Tb/s parts) are flip-chip packages on organic build-up (ABF-type) substrates like other large logic dies; no public source confirming substrate type was found (TechInsights teardowns are paywalled)"

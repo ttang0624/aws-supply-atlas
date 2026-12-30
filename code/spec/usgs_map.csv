@@ -1,0 +1,49 @@
+node_id,usgs_commodity,usgs_statistic,measure,notes
+cu_ore,Copper,Mine production,mine production,
+cu_refined,Copper,Refinery production,refinery production,
+bauxite,Bauxite,"Bauxite, mine production",mine production,
+alumina,Alumina,"Alumina, refinery production",refinery production,
+aluminium,Aluminum,Smelter production,smelter production,
+iron_ore,Iron Ore,Mine production: Iron content,mine production,
+pig_iron,Iron And Steel,Pig iron,production,
+steel,Iron And Steel,Raw steel,production,
+mg_silicon,Silicon,Silicon metal,production,
+metallurgical_silicon,Silicon,Silicon metal,production,
+gallium,Gallium,Primary production,primary production,
+gallium_germanium,Gallium,Primary production,primary production,Combined node: gallium only (USGS publishes no world germanium production)
+indium,Indium,Refinery production,refinery production,
+helium,Helium,Helium Production,production,
+neon,Neon,"Rare gases production, (million liters)",production,USGS lists few countries for rare gases
+krypton,Krypton,"Rare gases production, (million liters)",production,
+xenon,Xenon,"Rare gases production, (million liters)",production,
+fluorspar,Fluorspar,Mine production,mine production,
+lithium,Lithium,Mine production,mine production,Lithium content
+graphite,Graphite (Natural),Mine production,mine production,Natural graphite only; synthetic graphite not covered by USGS
+natural_graphite,Graphite (Natural),Mine production,mine production,
+nickel,Nickel,Mine production,mine production,
+nickel_cobalt,Nickel,Mine production,mine production,Combined node: nickel shown
+cobalt,Cobalt,Mine production,mine production,
+tantalum,Tantalum,Mine production,mine production,
+tin,Tin,Mine production,mine production,
+gold,Gold,Mine production,mine production,
+silver,Silver,Mine production,mine production,
+tungsten,Tungsten,Mine production,mine production,
+rare_earths,Rare Earths,Mine production,mine production,Mine production only; separation/refining concentration is higher (see producers)
+lead,Lead,Mine production,mine production,
+zinc,Zinc,Mine production,mine production,
+manganese,Manganese,Mine production,mine production,
+rhenium,Rhenium,Mine production,mine production,
+phosphate_rock,Phosphate Rock,Mine production,mine production,
+sulfur,Sulfur,"Production, all forms",production,
+cement,Cement,Cement production,production,
+aggregates,Stone (Crushed),Mine production,mine production,
+quartz,Sand And Gravel (Industrial),Mine production,mine production,Proxy only: USGS has no high-purity quartz series
+zirconium,Zirconium,"Zirconium mineral concentrates, mine production (thousand metric tons, gross weight)",mine production,
+platinum,Platinum,Mine production: Platinum,mine production,
+niobium,Niobium (Columbium),Mine production,mine production,
+vanadium,Vanadium,Mine production,mine production,
+molybdenum,Molybdenum,Mine production,mine production,
+chromium,Chromium,Mine production,mine production,
+titanium,Titanium Sponge Metal,Titanium sponge metal production,production,
+uranium,,,,Not in MCS (covered by EIA/WNA); gap
+germanium,,,,USGS publishes no world production for germanium; gap

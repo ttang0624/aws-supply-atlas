@@ -1,0 +1,11 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Los Angeles County, California",3,246,0,17292,331222,06,037
+"Riverside County, California",3,32,0,1957,331222,06,065
+"Miami-Dade County, Florida",3,6,0,205,331222,12,086
+"Cook County, Illinois",3,235,0,17571,331222,17,031
+"Allen County, Indiana",4,1414,0,94515,331222,18,003
+"Cuyahoga County, Ohio",4,165,0,10398,331222,39,035
+"Marshall County, Oklahoma",3,616,0,53877,331222,40,095
+"York County, Pennsylvania",5,454,0,32880,331222,42,133
+"Harris County, Texas",4,233,0,12871,331222,48,201
+"Tarrant County, Texas",3,22,0,1726,331222,48,439

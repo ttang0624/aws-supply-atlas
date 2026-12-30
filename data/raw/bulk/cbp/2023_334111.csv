@@ -1,0 +1,13 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Orange County, California",9,127,0,12935,334111,06,059
+"El Paso County, Colorado",3,125,0,21435,334111,08,041
+"Middlesex County, Massachusetts",5,100,0,39254,334111,25,017
+"Santa Clara County, California",13,2448,0,580540,334111,06,085
+"King County, Washington",4,130,0,13014,334111,53,033
+"Maricopa County, Arizona",3,115,0,8104,334111,04,013
+"Dallas County, Texas",4,12,0,1331,334111,48,113
+"Chippewa County, Wisconsin",4,441,0,57373,334111,55,017
+"Harris County, Texas",3,254,0,44448,334111,48,201
+"Los Angeles County, California",9,90,0,5953,334111,06,037
+"Alameda County, California",12,1392,0,165672,334111,06,001
+"San Diego County, California",10,312,0,33179,334111,06,073

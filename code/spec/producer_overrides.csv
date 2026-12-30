@@ -1,0 +1,5 @@
+node_id,firm_contains,new_node_id,reason
+gallium_germanium,gallium,gallium,Lumped node split
+gallium_germanium,indium,indium,Lumped node split
+gallium_germanium,germanium,germanium,Lumped node split; only country-level evidence for germanium (USGS publishes no world production table)
+refrigerant,Chemours,r134a,"Umbrella node retired; Chemours makes Freon 134a (and Opteon HFO-1234yf), per its 10-K"

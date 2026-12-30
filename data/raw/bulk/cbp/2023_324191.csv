@@ -1,0 +1,20 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Pulaski County, Arkansas",3,28,0,3151,324191,05,119
+"Los Angeles County, California",7,437,0,33579,324191,06,037
+"Cook County, Illinois",8,394,0,45947,324191,17,031
+"Kane County, Illinois",3,67,0,6233,324191,17,089
+"Lake County, Indiana",4,148,0,12739,324191,18,089
+"Marion County, Indiana",3,282,0,19225,324191,18,097
+"Sedgwick County, Kansas",5,725,0,57100,324191,20,173
+"Wayne County, Michigan",5,121,0,10574,324191,26,163
+"St. Louis County, Missouri",3,51,0,5953,324191,29,189
+"St. Louis city, Missouri",4,179,0,18860,324191,29,510
+"Cuyahoga County, Ohio",7,116,0,12743,324191,39,035
+"Hamilton County, Ohio",3,172,0,14149,324191,39,061
+"Tulsa County, Oklahoma",3,203,0,13350,324191,40,143
+"Allegheny County, Pennsylvania",3,136,0,11827,324191,42,003
+"Warren County, Pennsylvania",3,49,0,2040,324191,42,123
+"Bexar County, Texas",3,93,0,4876,324191,48,029
+"Harris County, Texas",19,2814,0,254698,324191,48,201
+"Tarrant County, Texas",4,97,0,9861,324191,48,439
+"Waukesha County, Wisconsin",3,132,0,16617,324191,55,133

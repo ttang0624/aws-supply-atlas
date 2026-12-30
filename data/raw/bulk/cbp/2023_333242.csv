@@ -1,0 +1,14 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",12,358,0,20275,333242,04,013
+"Alameda County, California",20,5181,0,1072863,333242,06,001
+"San Diego County, California",4,181,0,12850,333242,06,073
+"Santa Clara County, California",32,4257,0,1114703,333242,06,085
+"Pinellas County, Florida",3,238,0,23768,333242,12,103
+"Ada County, Idaho",3,338,0,23153,333242,16,001
+"Essex County, Massachusetts",3,2179,0,289168,333242,25,009
+"Middlesex County, Massachusetts",5,1140,0,119019,333242,25,017
+"Washington County, Oregon",6,3903,0,474339,333242,41,067
+"Lehigh County, Pennsylvania",3,390,0,42165,333242,42,077
+"Dallas County, Texas",5,65,0,5128,333242,48,113
+"Travis County, Texas",8,4936,0,572929,333242,48,453
+"Williamson County, Texas",3,314,0,31143,333242,48,491

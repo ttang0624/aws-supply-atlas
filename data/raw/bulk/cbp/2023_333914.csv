@@ -1,0 +1,47 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",3,27,0,1709,333914,04,013
+"Alameda County, California",4,50,0,4066,333914,06,001
+"Fresno County, California",3,661,0,49872,333914,06,019
+"Kern County, California",4,62,0,2494,333914,06,029
+"Los Angeles County, California",10,338,0,34904,333914,06,037
+"Orange County, California",9,440,0,36357,333914,06,059
+"Riverside County, California",3,50,0,5643,333914,06,065
+"San Diego County, California",4,179,0,12052,333914,06,073
+"Ventura County, California",4,65,0,3978,333914,06,111
+"Broward County, Florida",3,92,0,5603,333914,12,011
+"Marion County, Florida",3,223,0,21478,333914,12,083
+"Palm Beach County, Florida",3,57,0,3587,333914,12,099
+"Volusia County, Florida",3,119,0,8993,333914,12,127
+"Forsyth County, Georgia",3,36,0,3377,333914,13,117
+"Jackson County, Georgia",3,192,0,18388,333914,13,157
+"Cook County, Illinois",8,617,0,63841,333914,17,031
+"DuPage County, Illinois",3,90,0,4248,333914,17,043
+"Kane County, Illinois",3,206,0,21481,333914,17,089
+"Johnson County, Kansas",4,255,0,16974,333914,20,091
+"Middlesex County, Massachusetts",5,293,0,23935,333914,25,017
+"Macomb County, Michigan",3,33,0,2354,333914,26,099
+"Hennepin County, Minnesota",6,1383,0,141689,333914,27,053
+"Bergen County, New Jersey",3,172,0,16369,333914,34,003
+"Monroe County, New York",4,131,0,11901,333914,36,055
+"Nassau County, New York",3,86,0,9627,333914,36,059
+"Seneca County, New York",5,707,0,43599,333914,36,099
+"Guilford County, North Carolina",3,1093,0,112147,333914,37,081
+"Lee County, North Carolina",3,1430,0,101844,333914,37,105
+"Butler County, Ohio",3,522,0,35970,333914,39,017
+"Hamilton County, Ohio",3,111,0,11103,333914,39,061
+"Richland County, Ohio",3,739,0,60376,333914,39,139
+"Creek County, Oklahoma",3,250,0,11366,333914,40,037
+"Oklahoma County, Oklahoma",7,949,0,84117,333914,40,109
+"Tulsa County, Oklahoma",6,605,0,50642,333914,40,143
+"Allegheny County, Pennsylvania",3,662,0,86987,333914,42,003
+"Bucks County, Pennsylvania",4,313,0,29145,333914,42,017
+"Shelby County, Tennessee",3,122,0,8798,333914,47,157
+"Ector County, Texas",6,134,0,10404,333914,48,135
+"Harris County, Texas",37,1107,0,102387,333914,48,201
+"Lubbock County, Texas",5,363,0,28097,333914,48,303
+"Midland County, Texas",5,228,0,24336,333914,48,329
+"Montgomery County, Texas",4,93,0,6345,333914,48,339
+"Tarrant County, Texas",6,1261,0,114968,333914,48,439
+"Dane County, Wisconsin",5,947,0,92066,333914,55,025
+"Milwaukee County, Wisconsin",3,127,0,12037,333914,55,079
+"Waukesha County, Wisconsin",8,478,0,35579,333914,55,133

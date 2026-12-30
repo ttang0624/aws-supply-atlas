@@ -1,0 +1,31 @@
+source_node,target_node,action,new_source,reason,proposed_by,date
+quartz,polysilicon,remove,,"DOE solar deep dive and semis research: polysilicon is made from metallurgical silicon smelted from selected quartzite, not high-purity quartz; HPQ feeds quartz crucibles instead. Replaced by quartzite -> mg_silicon -> trichlorosilane -> polysilicon chain",semis + grid_materials branches,2026-11-22
+adv_pkg,hbm,remove,,"HBM stacks are inputs to the advanced package (HBM -> adv_pkg -> GPU), not outputs of it; draft direction was wrong",semis branch,2026-11-22
+quartz,optical_fiber,remove,,"Optical fiber glass is deposited from SiCl4 / GeCl4 vapor (MCVD/OVD), not melted from quartz; replaced by sicl4/gecl4 -> preform chain",servers_network branch,2026-11-22
+gallium_germanium,implant_gases,rewire,germanium,Germanium (GeF4/GeH4 implant and SiGe precursors); evidence is the USGS germanium chapter,coordinator reconciliation,2026-11-22
+gallium_germanium,logic_wafer,rewire,germanium,SiGe in leading-edge logic uses germanium,coordinator reconciliation,2026-11-22
+gallium_germanium,power_semi,rewire,gallium,GaN power devices use gallium,coordinator reconciliation,2026-11-22
+gallium_germanium,tim,rewire,indium,Indium-based metal thermal interface materials,coordinator reconciliation,2026-11-22
+nickel_cobalt,braze_alloy,rewire,nickel,Nickel-based brazing alloys,coordinator reconciliation,2026-11-22
+nickel_cobalt,ni_plating,rewire,nickel,Nickel plating,coordinator reconciliation,2026-11-22
+nickel_cobalt,sputter_target,rewire,nickel,Nickel (NiPt silicide) sputtering targets,coordinator reconciliation,2026-11-22
+nickel_cobalt,ss_316,rewire,nickel,316 stainless contains ~10-14% nickel,coordinator reconciliation,2026-11-22
+mem_wafer,hbm,remove,,Superseded by deeper chain mem_wafer > hbm_core_die/hbm_base_die > hbm,coordinator reconciliation,2026-11-22
+cu_wire,genset,remove,,Superseded by deeper chain cu_wire > magnet_wire > alternator > genset,coordinator reconciliation,2026-11-22
+cu_wire,mv_xfmr,remove,,Superseded by deeper chain cu_wire > magnet_wire > mv_xfmr,coordinator reconciliation,2026-11-22
+steel,struct_steel,remove,,Superseded by deeper chain via steel sections / deck & joists,coordinator reconciliation,2026-11-22
+steel,rebar,remove,,Superseded by eaf_steel > rebar (rebar is EAF steel),coordinator reconciliation,2026-11-22
+polysilicon,si_wafer,remove,,Superseded by deeper chain polysilicon > cz_ingot > si_wafer,coordinator reconciliation,2026-11-22
+iron_ore,steel,remove,,Superseded by deeper chain iron_ore > pig_iron/dri > steel,coordinator reconciliation,2026-11-22
+rare_earths,fans,remove,,Superseded by rare_earths > ndfeb_magnet > ec_motor > fans; note CONFLICT: ebm-papst EC motors use ferrite,coordinator reconciliation,2026-11-22
+neon,fab_tools,remove,,Superseded by neon > arfi_scanner (excimer laser gas) > fab_tools,coordinator reconciliation,2026-11-22
+fluorspar,spec_gas,remove,,Superseded by fluorspar > ahf > fluorocarbon etch gases,coordinator reconciliation,2026-11-22
+fluorspar,wet_chem,remove,,Superseded by fluorspar > ahf > electronic-grade HF,coordinator reconciliation,2026-11-22
+tungsten,spec_gas,remove,,Superseded by tungsten > APT > WF6,coordinator reconciliation,2026-11-22
+gallium_germanium,inp_wafer,remove,,Duplicate of sourced indium > inp_wafer,coordinator reconciliation,2026-11-22
+gallium_germanium,optical_fiber,remove,,Duplicate of sourced germanium > gecl4 > preform > optical_fiber,coordinator reconciliation,2026-11-22
+nickel_cobalt,battery_li,remove,,Duplicate of sourced nickel/cobalt > sulfates > precursor > cathode > cell chain,coordinator reconciliation,2026-11-22
+cu_tube,heat_exch,remove,,"Umbrella link; specific exchangers (fin_coil, shell_tube_hx, bphe) carry sourced copper inputs",coordinator reconciliation,2026-11-22
+aluminium,heat_exch,remove,,Umbrella link; aluminium fins enter via fin_coil,coordinator reconciliation,2026-11-22
+cu_tube,cold_plate,remove,,"Unsupported: cold plates are skived/machined from copper plate (cu_plate), not tube",coordinator reconciliation,2026-11-22
+rare_earths,pumps,remove,,Unsupported draft assumption: no source found for rare-earth magnets in datacenter pumps (mostly induction motors),coordinator reconciliation,2026-11-22

@@ -1,0 +1,16 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",3,39,0,2582,334417,04,013
+"Los Angeles County, California",14,3384,0,317654,334417,06,037
+"Orange County, California",12,584,0,42102,334417,06,059
+"Riverside County, California",3,148,0,7038,334417,06,065
+"San Bernardino County, California",4,115,0,7073,334417,06,071
+"San Diego County, California",7,818,0,60119,334417,06,073
+"Santa Clara County, California",7,138,0,11513,334417,06,085
+"Naugatuck Valley Planning Region, Connecticut",3,135,0,9948,334417,09,140
+"Cook County, Illinois",4,476,0,25845,334417,17,031
+"Anoka County, Minnesota",3,491,0,37788,334417,27,003
+"Hillsborough County, New Hampshire",3,242,0,40958,334417,33,011
+"Nassau County, New York",3,220,0,22448,334417,36,059
+"Suffolk County, New York",4,76,0,3933,334417,36,103
+"Lancaster County, Pennsylvania",5,518,0,35263,334417,42,071
+"York County, Pennsylvania",4,215,0,17545,334417,42,133

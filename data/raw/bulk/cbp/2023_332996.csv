@@ -1,0 +1,59 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Jefferson County, Alabama",6,59,0,3571,332996,01,073
+"Tuscaloosa County, Alabama",3,200,0,12704,332996,01,125
+"Maricopa County, Arizona",10,149,0,10234,332996,04,013
+"Alameda County, California",4,136,0,9777,332996,06,001
+"Kern County, California",6,121,0,7094,332996,06,029
+"Los Angeles County, California",21,421,0,27020,332996,06,037
+"Orange County, California",7,229,0,16832,332996,06,059
+"San Bernardino County, California",6,129,0,8300,332996,06,071
+"San Diego County, California",4,221,0,16957,332996,06,073
+"Broward County, Florida",4,24,0,1604,332996,12,011
+"Orange County, Florida",4,100,0,7662,332996,12,095
+"Cook County, Illinois",6,101,0,8221,332996,17,031
+"DuPage County, Illinois",6,126,0,8667,332996,17,043
+"Kane County, Illinois",4,141,0,9742,332996,17,089
+"Will County, Illinois",3,74,0,5485,332996,17,197
+"Winnebago County, Illinois",3,85,0,4969,332996,17,201
+"Elkhart County, Indiana",3,30,0,1351,332996,18,039
+"East Baton Rouge Parish, Louisiana",4,105,0,8426,332996,22,033
+"Jefferson Parish, Louisiana",3,21,0,2831,332996,22,051
+"Kent County, Michigan",3,13,0,525,332996,26,081
+"Macomb County, Michigan",6,47,0,2720,332996,26,099
+"Oakland County, Michigan",5,198,0,11935,332996,26,125
+"Oscoda County, Michigan",3,100,0,4524,332996,26,135
+"Wayne County, Michigan",5,215,0,14829,332996,26,163
+"Anoka County, Minnesota",3,83,0,4877,332996,27,003
+"Hennepin County, Minnesota",3,68,0,6218,332996,27,053
+"Rockingham County, New Hampshire",3,14,0,640,332996,33,015
+"Erie County, New York",3,4,0,335,332996,36,029
+"Kings County, New York",3,36,0,1780,332996,36,047
+"Mecklenburg County, North Carolina",3,279,0,31631,332996,37,119
+"Cuyahoga County, Ohio",3,118,0,10073,332996,39,035
+"Mahoning County, Ohio",3,9,0,962,332996,39,099
+"Summit County, Ohio",3,37,0,1748,332996,39,153
+"Oklahoma County, Oklahoma",3,76,0,4571,332996,40,109
+"Rogers County, Oklahoma",3,370,0,19012,332996,40,131
+"Tulsa County, Oklahoma",13,568,0,39750,332996,40,143
+"Lane County, Oregon",5,192,0,8726,332996,41,039
+"Multnomah County, Oregon",3,171,0,13931,332996,41,051
+"Allegheny County, Pennsylvania",6,148,0,8362,332996,42,003
+"Delaware County, Pennsylvania",4,432,0,30001,332996,42,045
+"Erie County, Pennsylvania",3,86,0,4920,332996,42,049
+"Franklin County, Pennsylvania",4,352,0,17433,332996,42,055
+"Montgomery County, Pennsylvania",3,646,0,38040,332996,42,091
+"Northampton County, Pennsylvania",3,154,0,9243,332996,42,095
+"Spartanburg County, South Carolina",3,169,0,13189,332996,45,083
+"Bexar County, Texas",6,104,0,6394,332996,48,029
+"Brazoria County, Texas",4,51,0,9873,332996,48,039
+"Dallas County, Texas",3,46,0,3786,332996,48,113
+"Galveston County, Texas",4,87,0,5797,332996,48,167
+"Harris County, Texas",50,3516,0,292894,332996,48,201
+"Jefferson County, Texas",5,334,0,26289,332996,48,245
+"Montgomery County, Texas",3,78,0,6263,332996,48,339
+"Tarrant County, Texas",4,108,0,8797,332996,48,439
+"Travis County, Texas",3,6,0,257,332996,48,453
+"Salt Lake County, Utah",3,92,0,6095,332996,49,035
+"King County, Washington",3,130,0,7597,332996,53,033
+"Clark County, Wisconsin",3,196,0,12671,332996,55,019
+"Outagamie County, Wisconsin",5,355,0,30970,332996,55,087

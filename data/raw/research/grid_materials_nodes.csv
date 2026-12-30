@@ -1,0 +1,144 @@
+id,name,level,parents,hs2022,naics2022,hts_us,expected_fit,ai_specific,notes
+transmission,Transmission lines & utility substations,component,sys_grid,730820;761410;761490;854620;854610;854690;853529,237130,,poor,no,"Built on site (237130 is construction). Decomposed into towers, conductors, insulators, substation switchgear, HVDC converters. HS codes capture parts only."
+gas_turbine,Gas turbines (CCGT / peakers),component,sys_grid,841182;841199,333611,,approximate,no,841182 = gas turbines >5 MW (shares code with aero-derivative and mechanical-drive units); parts in 841199. Heavy-duty frame vs aeroderivative not split.
+solar_pv,Solar PV modules,component,sys_grid,854143,334413,,exact,no,HS 2022 split 8541.43 (cells assembled in modules) from 8541.42 (cells). c-Si 84% / CdTe 16% of US market (DOE 2022). CdTe modules share the code.
+wind,Wind turbine generator sets,component,sys_grid,850231;850300,333611,,approximate,no,Nacelles are traded under 850231 or 850300 parts; blades and towers often under 850300 / 730820. DOE notes nacelle imports combined with other components in trade data.
+bess,Grid-scale battery storage,component,sys_grid,850760;850440,335910;335999,,approximate,no,Structure only: cells -> modules -> packs -> racks + power conversion. Cell chemistry covered by battery agent (battery_li). Same HS as all Li-ion batteries.
+nuclear,Nuclear (SMR) reactors & fuel,component,sys_grid,840110;840140;840130;284420,332410;325180,,approximate,no,"Emerging (announced, not built). Reactor, fuel and fuel cycle decomposed below."
+hv_xfmr,Substation power transformer (>10 MVA),component,sys_grid;sys_power;transmission,850423,335311,,exact,no,"Shared with sys_power agent; here only as utility-substation component. Internals (GOES, CTC copper, insulation, bushings, tap changers) per DOE grid deep dive; see power agent for full decomposition."
+mv_cable,Medium & high-voltage power cable,component,sys_grid;sys_power;wind,854460,335929,,approximate,no,Shared with sys_power. Grid/wind interconnection and subsea export cable; subsea cable has lead-alloy sheath (DOE wind).
+lattice_tower,Galvanized steel lattice towers & tubular steel poles,intermediate,transmission,730820,332312,,approximate,no,"730820 also covers telecom/radio towers and lattice masts. Members typically ASTM A572 high-strength steel, hot-dip galvanized (ASTM A123) per utility specs (not opened; B-level inference from AGA)."
+oh_conductor_acsr,"Bare overhead conductor, steel-reinforced (ACSR / ACSS / TACSR / Invar)",intermediate,transmission,761410,331318,,exact,no,761410 = aluminium stranded wire with steel core: essentially ACSR-family conductors. Most common overhead conductor (DOE 2020).
+oh_conductor_composite,Composite-core HTLS conductor (ACCC / ACFR / ACCR),intermediate,transmission,761490,331318,,poor,no,Classification gap: composite-core conductors fall in 761490 (stranded Al wire without steel core) together with AAC/AAAC conductors; no split.
+al_conductor_wire,Electrical-grade aluminium wire rod & strand (incl. annealed and Al-Zr heat-resistant alloy),intermediate,oh_conductor_acsr;oh_conductor_composite,760511;760521,331318,,approximate,no,Wire >7 mm (rod) used for drawing conductor strand; shares codes with non-electrical Al wire.
+galv_steel_core_wire,Galvanized high-strength steel core wire (ACSR core),intermediate,oh_conductor_acsr,721720;731210,331222,,poor,no,"721720 = zinc-coated non-alloy steel wire, all uses (fencing, springs, ACSR core)."
+composite_core_rod,Carbon/glass-fibre polymer composite core rod (ACCC/ACFR core),intermediate,oh_conductor_composite,392690;681511,326199,,poor,no,No code identifies conductor core rods; ACCR uses aluminium-matrix composite core instead (DOE 2020). Matrix resin type (epoxy) not stated in source; assumption.
+carbon_fiber,Carbon fibre (PAN-based),intermediate,composite_core_rod;wind_blade,681511,335991;325220,,approximate,no,"HS 2022 681511 = carbon fibres for non-electrical use. Wind = ~24% of carbon fibre demand (DOE wind, citing BNEF 2019)."
+pan_precursor,Polyacrylonitrile (PAN) precursor tow,intermediate,carbon_fiber,550130,325220,,poor,no,C: assumption from industry structure; 550130 = acrylic filament tow for all uses (mostly textile).
+acrylonitrile,Acrylonitrile,raw material,pan_precursor,292610,325199,,exact,no,"Basic chemical; mostly used for ABS, acrylic fibre and PAN. Assumed feedstock of PAN (C)."
+glass_fiber,E-glass fibre (rovings / fabrics),intermediate,composite_core_rod;insulator_composite;wind_blade,701912;701966,327212,,approximate,no,Wind = ~10% of fiberglass demand (DOE wind). Shares codes with all reinforcement glass fibre.
+epoxy_resin,Epoxy resin (infusion / prepreg grade),intermediate,composite_core_rod;wind_blade,390730,325211,,approximate,no,Nearly all utility-scale blades use epoxy resin (DOE wind). 390730 covers all epoxide resins in primary forms.
+balsa,Balsa wood core,raw material,wind_blade,440722,113310;321999,,approximate,no,"440722 groups virola, imbuia and balsa. Sourced near the Equator; not available domestically (DOE wind)."
+pet_foam,PET / PVC structural foam core,intermediate,wind_blade,392119;392113,326150,,poor,no,Cellular plastic sheets; foam core used in some blades (DOE wind). Not separable from packaging/insulation foams.
+insulator_porcelain,Porcelain line & post insulators,intermediate,transmission,854620,327110,,approximate,no,Ceramic insulators; also distribution and station insulators.
+insulator_glass,Toughened glass disc insulators,intermediate,transmission,854610,327212,,exact,no,
+insulator_composite,Composite (polymer) insulators: fibreglass rod + silicone rubber/EPDM housing + metal end fittings,intermediate,transmission,854690,335932;326199,,approximate,no,854690 also includes other plastic insulators. Increasingly replacing porcelain (EEPower 2025) - CONFLICT on which material dominates; see edges.
+silicone_rubber,Silicone rubber (HTV/LSR) housing compound,intermediate,insulator_composite,391000,325211,,approximate,no,"391000 covers all silicones in primary forms (fluids, resins, elastomers)."
+kaolin,Kaolin,raw material,insulator_porcelain,250700,212323,,exact,no,
+feldspar,Feldspar,raw material,insulator_porcelain;quartz,252910,212390,,exact,no,
+hv_breaker_gis,HV circuit breakers & gas-insulated switchgear (SF6),intermediate,transmission,853529;853530,335313,,approximate,no,853529 = automatic breakers >=72.5 kV; GIS assemblies may also enter 853720.
+sf6,Sulfur hexafluoride (SF6) insulating gas,intermediate,hv_breaker_gis,281290,325120;325180,,poor,no,"Shares 281290 with other non-metal halides (NF3, etc.). Usually made from fluorine (from HF) and sulfur (C assumption)."
+surge_arrester,Surge (lightning) arresters,intermediate,transmission,853540,335313,,approximate,no,Metal-oxide (ZnO) varistor composition not found in opened sources.
+hvdc_converter,"HVDC converter station (VSC/MMC or LCC valves, DC breakers, DC filters)",intermediate,transmission,850440;853529,335999;335313,,poor,no,Station assembled on site; valve modules traded as static converters (850440) with all other converters.
+gt_hot_section_blades,Hot-section turbine blades & vanes (DS / single-crystal investment-cast nickel superalloy),intermediate,gas_turbine,841199,331529,,poor,no,Parts of gas turbines (841199) - no split for airfoils; aero-engine airfoils in 841191/880000-series. Chokepoint: castings named a major constraint by OEMs (POWER 2026).
+ceramic_core,Ceramic cores for investment casting of cooled airfoils,intermediate,gt_hot_section_blades,690919;690390,327120,,poor,no,Composition not given in opened sources. Siemens Energy investing in in-house ceramic core production (POWER 2026).
+gt_forgings,Large rotor discs & seamless rolled rings (nickel superalloy / alloy-steel forgings),intermediate,gas_turbine,732619;841199,332111,,poor,no,Forgings appear as parts; no forging-specific code.
+ni_superalloy,"Nickel-base superalloy (cast & wrought, incl. Re-bearing single-crystal alloys)",intermediate,gt_forgings;gt_hot_section_blades,750220;722490,331492;331110,,poor,no,750220 = unwrought nickel alloys of all kinds; superalloy master alloy not separated.
+tbc_ysz,Thermal barrier coating: 7-8 wt% yttria-stabilized zirconia top coat,intermediate,gt_hot_section_blades,282560,325180,,poor,no,282560 lumps zirconium dioxide with germanium oxides. Thermal spray (APS) or EB-PVD.
+bond_coat_mcraly,"MCrAlY / diffusion aluminide bond coat (M = Ni, Co, NiCo)",intermediate,gt_hot_section_blades,750400;810520,325180;332812,,poor,no,Powders traded as nickel/cobalt powders; no code.
+mo_concentrate,Molybdenum concentrate (incl. by-product of porphyry copper),intermediate,rhenium,261390,212230;212290,2613.90,exact,no,BY-PRODUCT host for rhenium.
+rhenium,"Rhenium (ammonium perrhenate, metal)",raw material,ni_superalloy,811241;284190,331410,8112.41.1000;8112.41.5000;2841.90.2000,approximate,no,80% of use in superalloys for turbine engines (USGS 2026). By-product of Mo roasting from Cu-Mo porphyry ores.
+niobium,"Niobium (ferroniobium, metal)",raw material,ni_superalloy,720293;811292,331110;331410,7202.93.4000;8112.92.4000,approximate,no,Superalloys ~23% of US use (USGS 2026). Unwrought Nb shares 811292 with Ga/Ge/In/V.
+hafnium,Hafnium metal,raw material,ni_superalloy,811231,331410,8112.31.0000,exact,no,Leading use superalloys. By-product of zirconium purification (nuclear-grade Zr).
+chromium,"Chromium (ferrochromium, metal)",raw material,bond_coat_mcraly;ni_superalloy,811221;720241,331110;331410,,approximate,no,Required in superalloys (USGS 2026).
+zircon,"Zircon (zirconium silicate, heavy-mineral sands)",raw material,hafnium;tbc_ysz;zr_cladding,261510,212290,2615.10.0000,exact,no,"Co-product of heavy-mineral-sand mining (with titanium minerals, monazite)."
+yttrium,Yttrium oxide,raw material,bond_coat_mcraly;tbc_ysz,284690;280530,325180,2846.90.4000;2805.30.0050,poor,no,A rare-earth element; shares codes with other RE compounds. No US separation (USGS 2026).
+pv_cell,Crystalline-silicon PV cells (PERC/TOPCon/HJT),intermediate,solar_pv,854142,334413,,exact,no,HS 2022 isolates PV cells not assembled (854142).
+pv_wafer,Monocrystalline silicon solar wafers,intermediate,pv_cell,381800,334413,,poor,no,"381800 lumps solar wafers with all doped semiconductor wafers (incl. electronic-grade Si, GaAs). Classification gap."
+pv_ingot,Czochralski monocrystalline (or DS multicrystalline) silicon ingot,intermediate,pv_wafer,381800;280461,334413,,poor,no,Ingots shift between 2804.61 and 3818 depending on doping.
+quartz_crucible,Fused-quartz crucibles for ingot pulling,intermediate,pv_ingot,702000,327215,,poor,no,No dedicated code; 702000 = glass articles n.e.c. Process consumable / chokepoint (made from HPQ).
+mg_silicon,Metallurgical-grade silicon metal,intermediate,polysilicon;silicone_rubber;trichlorosilane,280469,331110,2804.69.1000,approximate,no,"2804.69.10 (99.00-99.99% Si) isolates silicon metal from lower grades. Competing uses: aluminium alloys, silicones (USGS 2026). China ~70% of MGS capacity (DOE 2022)."
+quartzite,Lump quartz / quartzite (silica) for silicon smelting,raw material,insulator_porcelain;mg_silicon,250610;250510,212322,2506.10.0050,approximate,no,PROPOSED SPLIT of existing quartz node: lump quartzite for MGS (<10% of MGS cost) vs high-purity quartz (HPQ) for crucibles/fused quartz.
+low_ash_coal,Low-ash coal & woodchips (silicon smelting reductants),raw material,mg_silicon,270112;440121,212114;113310,,poor,no,"Specialized reductants; much from Cerrejon mine, Colombia (DOE 2022). Codes cover all bituminous coal / wood chips."
+trichlorosilane,Trichlorosilane / silane (Siemens & FBR precursors),intermediate,polysilicon,285390;281219,325180,,poor,no,Mostly captive (made inside polysilicon plants); HS placement varies.
+hcl,Hydrogen chloride,raw material,trichlorosilane,280610,325180,,approximate,no,Basic chemical; feed to TCS synthesis (C assumption - DOE describes TCS but not its chlorine source).
+silver_paste,Silver metallization paste (front/rear contacts),intermediate,pv_cell,710610;382499,325998,,poor,no,Classification gap: traded as silver powder or chemical preparations. PV = 15% of US silver use (USGS 2026).
+solar_glass,"Low-iron patterned (rolled) tempered AR-coated cover glass, 3.2 mm",intermediate,solar_pv,700719;700490,327211;327215,,poor,no,Rolled PV glass not separated from other tempered/flat glass. Rear glass for bifacial: 2.0 mm soda-lime (DOE 2022).
+silica_sand,"Industrial (glass) silica sand, low-iron",raw material,solar_glass,250510,212322,2505.10.1000,approximate,no,Code shared with all silica sand incl. frac sand. HTS 2505.10.10 also contains ground HPQ (USGS 2026).
+encapsulant,EVA / POE encapsulant film,intermediate,solar_pv,392010,326113,,poor,no,392010 = all ethylene-polymer sheet/film.
+eva_resin,Ethylene-vinyl acetate (EVA) and polyolefin elastomer (POE) resin,intermediate,encapsulant,390130;390190,325211,,approximate,no,"EVA for monofacial, POE for bifacial/thin-film (DOE 2022)."
+vinyl_acetate,Vinyl acetate monomer,raw material,eva_resin,291532,325199,,exact,no,
+ethylene,Ethylene,raw material,eva_resin,290121,325110,,exact,no,Basic petrochemical.
+backsheet,PV backsheet (PET core with PVF/PVDF outer layers),intermediate,solar_pv,392062;392099,326113,,poor,no,Laminated multilayer film; no code.
+pet_film,PET (polyester) film,intermediate,backsheet,392062,326113,,approximate,no,
+fluoropolymer_pvf_pvdf,PVF / PVDF fluoropolymer resin & film,intermediate,backsheet,390469,325211,,approximate,no,"390469 = fluoropolymers other than PTFE (also FEP, ETFE...). DuPont PVF all US-made; ~50% to PV backsheets (DOE 2022)."
+hf,Hydrogen fluoride (anhydrous / aqueous),intermediate,aluminium;fluoropolymer_pvf_pvdf;sf6;uf6_conversion,281111,325180,2811.11.0000,exact,no,Primary feedstock for virtually all fluorine chemicals (USGS 2026).
+pv_frame,Anodized aluminium extruded module frame,intermediate,solar_pv,760429;761090,331318,,poor,no,"Extruded profiles, all uses."
+junction_box,"PV junction box (bypass diodes, connectors)",intermediate,solar_pv,853690,335931,,poor,no,
+pv_ribbon,Tinned-copper interconnect ribbon,intermediate,solar_pv,740819;740829,331420,,poor,no,"C: tinned-copper composition assumed; DOE names only ""metallic ribbons""."
+cdte,Cadmium telluride (CdTe) thin-film semiconductor,intermediate,solar_pv,284290;285390,325180;334413,,poor,no,Deposited directly onto module glass (DOE 2022); compound rarely traded.
+tellurium,Tellurium,raw material,cdte,280450,331410,,poor,no,280450 lumps boron with tellurium. By-product of copper electrorefining (anode slimes).
+cadmium,Cadmium,raw material,cdte,811269,331410,,approximate,no,By-product of zinc smelting.
+wind_blade,Wind turbine rotor blades (glass/carbon-fibre epoxy composite),intermediate,wind,850300;841290,333611,,poor,no,Classification gap; blades usually entered as generator parts.
+wind_nacelle,Nacelle & drivetrain assembly,intermediate,wind,850231;850300,333611,,approximate,no,
+wind_tower,Tubular steel wind tower sections,intermediate,wind,730820,332312,,approximate,no,Shares 730820 with transmission lattice towers. ~30% of US towers imported (DOE 2022).
+wind_gearbox,Wind gearbox,intermediate,wind_nacelle,848340,333612,,poor,no,All gearboxes. Domestic content ~10% by value (DOE 2022).
+wind_bearings,"Large-diameter main, yaw and pitch bearings",intermediate,wind_nacelle,848280;848299,332991,,poor,no,Domestic content ~75% by value; >4 m yaw / >6 m pitch not made in US (DOE 2022).
+wind_generator,Wind generator (DFIG or direct-drive PMSG),intermediate,wind_nacelle,850164;850300,335312,,approximate,no,"850164 = AC generators >750 kVA, all uses."
+wind_castings,"Large ductile-iron castings (rotor hub, bedplate)",intermediate,wind_nacelle,732510;850300,331511,,poor,no,Limited US capability at required size (DOE 2022).
+steel_plate,"Heavy steel plate (towers, monopiles)",intermediate,wind_tower,720851;720852,331110,,approximate,no,Sub-node of steel.
+ndfeb_magnet,Sintered NdFeB permanent magnets,intermediate,wind_generator,850511,332999;327110,,poor,no,"850511 = all metal permanent magnets (also SmCo, AlNiCo). NAICS assignment uncertain. ~93% of NdFeB market is sintered (DOE 2022). Composition ~30% RE, 69% Fe, 1% B by weight."
+ndpr_metal,NdPr metal / NdFeB alloy (strip-cast),intermediate,ndfeb_magnet,280530,331410,2805.30.0000,poor,no,"280530 = all RE metals incl. Sc, Y."
+ndpr_oxide,Separated NdPr oxide (and Dy/Tb oxides),intermediate,ndpr_metal,284690,325180,2846.90.2000,poor,no,All RE compounds share 284690 (except Ce). Separation by solvent extraction (DOE 2022).
+ferroboron,Ferroboron (17-20% B),intermediate,ndfeb_magnet,720299,331110,,poor,no,"Ferro-alloys n.e.c.; made in China, India, Turkey; no US production (DOE 2022)."
+boron,Boron minerals (borates),raw material,ferroboron,252800,212390,,exact,no,
+bess_rack,Battery racks/modules (cells -> modules -> packs -> racks),intermediate,bess,850760,335910,,approximate,no,US has significant module/pack/rack capability (DOE 2022).
+bess_pcs,Power conversion system (bidirectional inverter) & transformer,intermediate,bess,850440,335999,,poor,no,C: structure assumption; static converters of all kinds.
+bess_bos,"BESS enclosure, thermal management, fire suppression, BMS/EMS",intermediate,bess,860900;853710,332311;335313,,poor,no,C for enclosure/HVAC; BMS named by DOE 2022.
+u_ore,Uranium ore / concentrate (U3O8),raw material,uf6_conversion,261210;284410,212290,,approximate,no,Mining & milling -> U3O8. NAICS 2022 places uranium mining in 212290.
+uf6_conversion,Natural uranium hexafluoride (conversion),intermediate,enriched_uranium,284410,325180,,poor,no,UF6 shares 284410 with all natural-uranium compounds incl. U3O8.
+enriched_uranium,Enriched uranium (LEU <5% and HALEU 5-20% U-235),intermediate,nuclear;triso_fuel,284420,325180,,approximate,no,No HS split between LEU and HALEU. Classification gap.
+enrichment_centrifuge,Gas centrifuge enrichment cascades (capital equipment),intermediate,enriched_uranium,840120,333998,,approximate,no,"Chokepoint; not decomposed. Four suppliers: Urenco, Orano, Rosatom, CNNC."
+triso_fuel,"TRISO particle fuel (UO2/UCO kernel, carbon & ceramic layers) in pebbles or compacts",intermediate,nuclear,840130,325180,,poor,no,Fuel elements n.e.c.; not separable from LWR fuel assemblies.
+nuclear_graphite,Nuclear-grade graphite (moderator & structural blocks),intermediate,nuclear,380190;380110,335991,,poor,no,Shares codes with electrodes and other artificial graphite shapes.
+rpv_forgings,Reactor pressure vessel & large forgings,intermediate,nuclear,840140,332111;332410,,poor,no,Large forging facilities are in South Korea and Japan (DOE 2022). SMR vessels smaller.
+zr_cladding,Zirconium-alloy fuel cladding (LWR-type SMRs),intermediate,nuclear,810991;810999,331491,,approximate,no,8109.91 = Zr articles with <1 part Hf per 500 Zr (nuclear grade).
+li7,Enriched lithium-7 (PWR coolant chemistry; molten salts),intermediate,nuclear,284590,325180,,poor,no,Isotopes other than heading 2844 in 2845.90. Only China and Russia enrich Li-7 (DOE 2022).
+cu_ore,Copper ores & concentrates,raw material,cobalt_hydroxide;cu_anode;cu_refined;mo_concentrate;silver;sulfuric_acid,260300,212230,2603.00.0010,exact,no,"Flotation concentrate (to smelters) or leach ore (to SX-EW). Host ore for by-product Mo, Re, Co, Ag, Au, Te."
+cu_anode,Copper matte / blister / anode (smelter output),intermediate,cu_refined;tellurium,740100;740200,331410,7402.00.0000,exact,no,Smelting & converting; sulfuric acid captured as by-product.
+cu_refined,Refined copper (cathode),intermediate,cu_foil;cu_tube;cu_wire;ndfeb_magnet;pcba;pv_ribbon,740311,331410,7403.00.0000,exact,no,"Electrolytic (from anode) or electrowon (SX-EW). US 2021: 37% electrolytic, 58% electrowon, 5% secondary (USGS MYB). NAICS 331410 for cathode (draft had 331420 - rolling/drawing). HTS shown is the heading-level line used in USGS MCS tariff table, not a 10-digit statistical line."
+cu_scrap,Copper scrap,raw material,cu_refined,740400,423930,7404.00.0000,exact,no,
+sulfuric_acid,Sulfuric acid,intermediate,cu_refined;nickel_intermediate,280700,325180,2807.00.0000,exact,no,BY-PRODUCT of non-ferrous smelters (~6% of US sulfur in all forms) and input to SX-EW and HPAL leaching.
+bauxite,Bauxite,raw material,alumina;aluminium,260600,212290,2606.00.0090,exact,no,HTS 2606.00.0090 = crude dry metallurgical grade.
+alumina,"Alumina (aluminium oxide, Bayer process)",intermediate,aluminium;gallium,281820,331313,2818.20.0000,exact,no,4 t bauxite -> 2 t alumina -> 1 t aluminium (USGS 2026). Host stream for by-product gallium.
+aluminium,Unwrought aluminium,intermediate,al_conductor_wire;bond_coat_mcraly;heat_exch;mv_cable;pv_frame;rack;transmission,760110;760120,331313,7601.10.6040;7601.20.9045,exact,no,Hall-Heroult smelting of alumina using AlF3/cryolite flux (HF-derived) and carbon anodes.
+al_scrap,Aluminium scrap,raw material,aluminium,760200,423930,7602.00.0095,exact,no,
+pet_coke,Calcined petroleum coke & coal-tar pitch (carbon anodes),intermediate,aluminium,271312;270810,324199,,approximate,no,C for anode use; source confirms petroleum coke + coal tar pitch for graphite electrodes.
+iron_ore,Iron ore (concentrates & pellets),raw material,dri;goes;pig_iron;steel,260111;260112,212210,2601.11.0030;2601.12.0030,exact,no,
+met_coal,Metallurgical coal / coke,raw material,germanium;pig_iron,270112;270400,212114;324199,,approximate,no,Added to US critical minerals list 2025 for role in BF/BOF ironmaking (USGS 2026).
+pig_iron,Pig iron (blast furnace hot metal),intermediate,steel;wind_castings,720110,331110,,approximate,no,Mostly consumed captive in integrated mills (BOF).
+dri,Direct-reduced iron / HBI,intermediate,steel,720310,331110,,exact,no,For EAF steelmaking.
+steel_scrap,Iron & steel scrap,raw material,steel;wind_castings,720449;720410,423930,7204.49.0020,exact,no,EAF feed; US apparent consumption 57 Mt (2025).
+steel,Carbon steel (flat & long products),intermediate,galv_steel_core_wire;gt_forgings;hv_xfmr;lattice_tower;ndfeb_magnet;rack;rebar;rpv_forgings;steel_plate;struct_steel;switchgear;transmission;wind_bearings;wind_gearbox;zinc,720851;721420,331110,7208.00.0000;7216.00.0000,approximate,no,Representative codes only. Routes: BF-BOF (iron ore + coke) and EAF (scrap + DRI/pig iron); 102 US EAF minimills (USGS 2026). HTS lines are heading-level as summarized in USGS MCS.
+zinc_ore,Zinc ores & concentrates,raw material,cadmium;gallium;germanium;indium;silver;zinc,260800,212230,2608.00.0030,exact,no,"Host ore for by-product Ge, In, Cd, Ga, Ag."
+zinc,Refined zinc (SHG),raw material,galv_steel_core_wire;lattice_tower,790111,331410,7901.11.0000,exact,no,Leading use galvanizing steel (USGS 2026). Secondary zinc recovered from EAF dust.
+quartz,High-purity quartz (HPQ),raw material,optical_fiber;polysilicon;quartz_crucible,250610;250510,212322,2505.10.1000;2506.10.0050,poor,no,"CONFLICT on code: draft uses 250610; USGS says HPQ trade is in HTS 2505.10.1000 and 2506.10.0050 mixed with other sand/quartz. Spruce Pine NC (two US producers). Feeds fused-quartz crucibles, not MGS (see quartzite)."
+polysilicon,Polysilicon (solar & electronic grade),intermediate,pv_ingot;si_wafer;solar_pv,280461,325180,2804.61.0000,approximate,no,"No electronic-grade vs solar-grade split. Siemens CVD >90%, FBR 3-5% of output (DOE 2022). Classification gap."
+fluorspar,Acid-grade fluorspar,raw material,hf;refrigerant;spec_gas;wet_chem,252922,212390,2529.22.0000,exact,no,US 100% import reliant (USGS 2026). Fluorosilicic acid from phosphate rock is an alternative HF source.
+rare_earths,"Rare-earth ores & mineral concentrates (bastnaesite, monazite, ionic clays)",raw material,fans;ndpr_oxide;pumps;wind;yttrium,253090;261220;280530,212290,2805.30.0000;2846.90.8000,poor,no,"REDEFINED: draft id kept as the mined RE input; chain continues ndpr_oxide -> ndpr_metal -> ndfeb_magnet. Bastnaesite concentrate has no own HS (253090). HREs (Dy, Tb) mostly from ionic clays in South China and Burma."
+gallium,Gallium (low-grade primary and high-purity refined),raw material,,811292,331410,8112.92.1000,poor,no,"PROPOSED SPLIT of gallium_germanium. HS6 811292 lumps Ga, Ge, In, Nb, V; HTS 8112.92.1000 isolates gallium. BY-PRODUCT of alumina (Bayer liquor), minor from zinc residues."
+germanium,"Germanium (metal, GeO2, GeCl4)",raw material,,811292;282560,331410,8112.92.6000;2825.60.0010,poor,no,PROPOSED SPLIT of gallium_germanium. HTS 8112.92.6000 isolates unwrought Ge. BY-PRODUCT of zinc refining residues and coal fly ash.
+indium,Indium (refined metal),raw material,,811292,331410,8112.92.3000,poor,no,PROPOSED SPLIT of gallium_germanium. HTS 8112.92.3000 isolates indium. BY-PRODUCT of zinc-sulfide ore refining.
+helium,"Helium (crude, gaseous, Grade-A liquid)",raw material,logic_wafer;mem_wafer;nuclear;optical_fiber,280429,325120;211130,2804.29.0000,poor,no,"Shares 280429/2804.29.0000 with neon, krypton, xenon (no HTS split). Extracted from natural gas."
+natural_gas,Helium-bearing natural gas,raw material,helium,271121,211130,,approximate,no,Host for helium; some deposits are non-hydrocarbon (USGS 2026).
+lithium,Lithium carbonate & hydroxide (battery grade),intermediate,battery_li;li7,283691;282520,325180,2836.91.0050;2825.20.0000,exact,no,Level revised to intermediate (refined chemical). 88% of global use is batteries (USGS 2026).
+li_brine,"Lithium brine (continental salar, geothermal, oilfield)",raw material,lithium,,212390,,poor,no,No HS code for in-situ brine (traded only as chemicals). Classification gap.
+spodumene,Spodumene concentrate (~6% Li2O) & other hard-rock Li minerals,raw material,lithium,253090,212390,,poor,no,No HS6 for lithium minerals (253090 n.e.c.). Classification gap.
+graphite,Battery-grade graphite anode material (spherical natural / synthetic),intermediate,battery_li,250410;380110,212390;335991,2504.10.5000,approximate,no,Spherical natural graphite (from flake) or synthetic (graphitized coke). No HS split for anode-grade material.
+flake_graphite,Natural flake graphite concentrate,raw material,graphite,250410,212390,2504.10.1000,approximate,no,Only flake suitable for Li-ion anodes (DOE 2022).
+needle_coke,Needle coke (petroleum- or coal-tar-pitch-based),intermediate,graphite;nuclear_graphite,271312;270400,324199,,poor,no,Main raw material for synthetic graphite (DOE 2022); shares codes with fuel/anode-grade coke.
+nickel,"Nickel, class 1 (>99% Ni: cathode, briquette, powder)",raw material,bond_coat_mcraly;ndfeb_magnet;ni_superalloy;nickel_sulfate,750210,331410,7502.10.0000,approximate,no,PROPOSED SPLIT of nickel_cobalt. Only class-1 nickel used for battery nickel sulfate (DOE 2022).
+nickel_ore,Nickel ores (sulfide & laterite) & concentrates,raw material,cobalt;nickel_intermediate,260400,212230,2604.00.0040,exact,no,Host ore for by-product cobalt (~22% of Co supply).
+nickel_intermediate,"Nickel matte / mixed hydroxide precipitate (MHP, from HPAL)",intermediate,cobalt;nickel,750110;750120,331410,,approximate,no,HPAL MHP carries Ni and Co (IISD 2026).
+nickel_sulfate,Nickel sulfate (battery grade),intermediate,battery_li,283324,325180,,exact,no,
+cobalt,Cobalt (refined metal & chemicals),raw material,bond_coat_mcraly;cobalt_sulfate;ndfeb_magnet;ni_superalloy,810520;282200,331410,8105.20.6000;2822.00.0010,approximate,no,"PROPOSED SPLIT of nickel_cobalt. ~78% by-product of copper, ~22% of nickel, <0.5% primary (IISD 2026, citing AfDB/IGF 2025). Superalloys 51% of US use."
+cobalt_hydroxide,Cobalt hydroxide / intermediates (DRC SX-EW output),intermediate,cobalt,282200;810520,331410,2822.00.0090,approximate,no,
+cobalt_sulfate,Cobalt sulfate (battery grade),intermediate,battery_li,283329,325180,2833.29.1000,approximate,no,HTS 2833.29.10 isolates cobalt sulfate.
+tantalum,"Tantalum (metal, powder)",raw material,ni_superalloy;passives,810320,331410,8103.20.0030;8103.20.0090,approximate,no,
+coltan,Tantalum ores & concentrates (coltan),raw material,tantalum,261590,212290,2615.90.6060,approximate,no,"HS6 lumps Nb, Ta, V ores; HTS 2615.90.6060 isolates Ta ores. Congo (Kinshasa) and Rwanda lead mine output (USGS 2026)."
+tin,Tin (refined),raw material,pcba;pv_ribbon,800110,331410,8001.10.0000,approximate,no,
+tin_ore,Tin ores & concentrates (cassiterite),raw material,tin,260900,212290,,exact,no,
+tungsten,Tungsten ores & concentrates,raw material,apt;spec_gas,261100,212290,2611.00.6000,exact,no,
+apt,Ammonium paratungstate (APT) / tungsten oxide,intermediate,spec_gas,284180;282590,325180,2841.80.0010;2825.90.3000,approximate,no,"Intermediate to W metal powder, carbide and WF6."
+silver,Silver (refined),raw material,silver_paste,710691,212220;331410,7106.91.1010,approximate,no,Mined primary at 4 US mines and as by-product at 31 base/precious-metal operations (USGS 2026).
+lead,Refined lead,raw material,battery_pb;mv_cable,780110,331410,,approximate,no,Existing node; here only as subsea cable sheath input.

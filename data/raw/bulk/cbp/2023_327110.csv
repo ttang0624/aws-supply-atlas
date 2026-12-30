@@ -1,0 +1,48 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Jefferson County, Colorado",7,1034,0,85164,327110,08,059
+"Orange County, California",7,37,0,2889,327110,06,059
+"Windham County, Vermont",4,21,0,673,327110,50,025
+"Randolph County, North Carolina",5,56,0,2761,327110,37,151
+"King County, Washington",3,26,0,668,327110,53,033
+"Bristol County, Massachusetts",4,265,0,19219,327110,25,005
+"Dallas County, Texas",5,49,0,2243,327110,48,113
+"Yavapai County, Arizona",3,2,0,61,327110,04,025
+"Middlesex County, Massachusetts",3,39,0,1616,327110,25,017
+"Baltimore County, Maryland",3,20,0,332,327110,24,005
+"Sevier County, Tennessee",4,47,0,1530,327110,47,155
+"Butler County, Pennsylvania",5,188,0,11456,327110,42,019
+"Salt Lake County, Utah",3,4,0,96,327110,49,035
+"Lancaster County, Pennsylvania",3,5,0,35,327110,42,071
+"Utah County, Utah",3,13,0,251,327110,49,049
+"Hudson County, New Jersey",3,1,0,256,327110,34,017
+"Pima County, Arizona",6,134,0,5452,327110,04,019
+"Harrison County, Texas",4,170,0,6413,327110,48,203
+"Hennepin County, Minnesota",3,11,0,534,327110,27,053
+"Santa Fe County, New Mexico",5,38,0,1801,327110,35,049
+"Taos County, New Mexico",3,1,0,57,327110,35,055
+"Muskingum County, Ohio",3,30,0,874,327110,39,119
+"Los Angeles County, California",21,184,0,6662,327110,06,037
+"Ramsey County, Minnesota",4,139,0,6535,327110,27,123
+"San Francisco County, California",7,107,0,6880,327110,06,075
+"Howard County, Maryland",4,12,0,628,327110,24,027
+"Santa Clara County, California",10,163,0,9298,327110,06,085
+"Kings County, New York",6,21,0,687,327110,36,047
+"Cayuga County, New York",4,61,0,7794,327110,36,011
+"Deschutes County, Oregon",3,8,0,92,327110,41,017
+"Allegheny County, Pennsylvania",8,24,0,1843,327110,42,003
+"Cumberland County, Maine",3,10,0,302,327110,23,005
+"Pinellas County, Florida",3,8,0,266,327110,12,103
+"Buncombe County, North Carolina",8,155,0,9345,327110,37,021
+"Brevard County, Florida",5,16,0,1275,327110,12,009
+"Travis County, Texas",5,22,0,555,327110,48,453
+"Cuyahoga County, Ohio",4,12,0,203,327110,39,035
+"Bexar County, Texas",3,3,0,91,327110,48,029
+"Columbiana County, Ohio",4,48,0,2386,327110,39,029
+"Harris County, Texas",5,2,0,3031,327110,48,201
+"Alameda County, California",4,136,0,10451,327110,06,001
+"Davis County, Utah",3,9,0,1870,327110,49,011
+"Moore County, North Carolina",4,6,0,241,327110,37,125
+"Miami-Dade County, Florida",3,15,0,602,327110,12,086
+"San Diego County, California",4,51,0,1927,327110,06,073
+"San Mateo County, California",3,14,0,666,327110,06,081
+"Multnomah County, Oregon",8,28,0,890,327110,41,051

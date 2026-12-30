@@ -1,0 +1,37 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",4,100,0,5659,325991,04,013
+"Los Angeles County, California",6,260,0,16636,325991,06,037
+"Orange County, California",4,88,0,5347,325991,06,059
+"San Bernardino County, California",3,32,0,1441,325991,06,071
+"Capitol Planning Region, Connecticut",3,111,0,13157,325991,09,110
+"Northeastern Connecticut Planning Region, Connecticut",3,157,0,13641,325991,09,150
+"Western Connecticut Planning Region, Connecticut",3,105,0,5941,325991,09,190
+"Hillsborough County, Florida",3,58,0,3811,325991,12,057
+"Whitfield County, Georgia",4,128,0,6605,325991,13,313
+"Cook County, Illinois",5,78,0,5399,325991,17,031
+"DuPage County, Illinois",3,213,0,14132,325991,17,043
+"Marshall County, Indiana",3,296,0,13635,325991,18,099
+"Vanderburgh County, Indiana",9,761,0,58347,325991,18,163
+"Sedgwick County, Kansas",4,134,0,10660,325991,20,173
+"Hampden County, Massachusetts",3,26,0,1043,325991,25,013
+"Worcester County, Massachusetts",8,431,0,28199,325991,25,027
+"Oakland County, Michigan",3,28,0,2008,325991,26,125
+"Hennepin County, Minnesota",3,256,0,17530,325991,27,053
+"Washoe County, Nevada",3,124,0,9265,325991,32,031
+"Bergen County, New Jersey",3,121,0,9148,325991,34,003
+"Suffolk County, New York",3,57,0,3368,325991,36,103
+"Gaston County, North Carolina",3,78,0,6176,325991,37,071
+"Randolph County, North Carolina",3,93,0,5173,325991,37,151
+"Franklin County, Ohio",3,63,0,2472,325991,39,049
+"Huron County, Ohio",3,525,0,62718,325991,39,077
+"Portage County, Ohio",3,84,0,6156,325991,39,133
+"Summit County, Ohio",5,225,0,14353,325991,39,153
+"Williams County, Ohio",3,61,0,3938,325991,39,171
+"Chester County, Pennsylvania",3,69,0,4717,325991,42,029
+"Northampton County, Pennsylvania",5,245,0,19416,325991,42,095
+"Washington County, Pennsylvania",3,592,0,21095,325991,42,125
+"Kent County, Rhode Island",3,18,0,1490,325991,44,003
+"Providence County, Rhode Island",3,635,0,63230,325991,44,007
+"Greenville County, South Carolina",4,146,0,10428,325991,45,045
+"Harris County, Texas",13,460,0,31347,325991,48,201
+"Tarrant County, Texas",6,368,0,26337,325991,48,439

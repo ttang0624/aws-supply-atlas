@@ -1,0 +1,172 @@
+id,name,level,parents,hs2022,naics2022,hts_us,expected_fit,ai_specific,notes
+ai_server,"AI accelerator server / rack-scale system (GPU / Trainium node, NVL72-type rack)",component,sys_compute,847150;847330,334111,8471.50.01.50;8473.30.11.80,approximate,yes,"Rack-scale systems (e.g. GB200 NVL72) ship as integrated racks of compute trays, switch trays, busbar, power shelves and manifold; customs may enter them as processing units (8471.50) or as parts/boards (8473.30). Shares 847150 with all CPU servers and many other processing units; no split by accelerator content."
+gp_server,General-purpose CPU server,component,sys_compute,847150,334111,8471.50.01.50,approximate,no,"Same HS6 as AI servers; 8471.50.01.50 = processing units, other (non-CRT). DC-MHS (OCP) standardises host processor module, DC-SCM, M-CRPS PSUs."
+storage_sys,"Storage servers, JBOD/JBOF enclosures & arrays",component,sys_compute,847170;847150,334112,8471.70.60.00;8471.70.90.00,approximate,no,847170 storage units also covers external drives and consumer storage; storage servers with CPUs may enter as 847150.
+rack,Server rack frame & enclosure (ORv3 / EIA 19in),component,sys_compute;ai_server,940320;732690;847330,332322;337215,9403.20.00.82;8473.30.51.00,poor,no,"Racks classed variously as metal furniture (9403.20.00.82 steel racks), other steel articles (7326.90) or ADP parts (8473.30.51); none isolates datacenter racks. ORv3 accepts 48 mm OpenU or 44.45 mm EIA RU gear."
+server_psu,"Server / rack power supply unit (CRPS, ORv3 3 kW 48V rectifier)",intermediate,ai_server;power_shelf;gp_server;switch,850440,335999,8504.40.60.18;8504.40.85.00,poor,no,"850440 static converters also covers UPS, inverters, chargers; 8504.40.60 isolates converters for ADP machines (heading 8471); 8504.40.85 = for telecom apparatus (switch PSUs)."
+pcba,Server motherboard / host processor module (assembled PCB),intermediate,ai_server;compute_tray;gp_server;switch,847330,334418,8473.30.11.80,approximate,no,"8473.30.11.80 = printed circuit assemblies for heading 8471 machines, other than memory modules; switch mainboards fall in 8517.79 (parts of 8517)."
+bare_pcb,"Bare printed circuit board (high layer count, low-loss)",intermediate,gpu_baseboard;dc_scm;nic_dpu;storage_backplane;hdd_pcba;ssd;dram;transceiver;dac_cable;pcba,853400,334412,8534.00.00.20,approximate,no,"8534.00.00.20 isolates boards with 3+ conducting layers but no split by layer count, HDI or low-loss material; server/AI boards are 20-40+ layers."
+ccl,Copper-clad laminate (incl. low/ultra-low-loss grades),intermediate,bare_pcb,741021;392690,326130,7410.21.30.20;7410.21.30.40,approximate,no,"CCL often classed in 7410.21 (copper foil backed) per HTS 7410.21.30 'copper clad laminates'; some customs use 3921/3926 plastics. No split by Df/Dk grade (e.g. MEGTRON 6/7/8, Tachyon). CONFLICT: TrendForce describes CCL as glass + epoxy; EMC patent and SABIC paper show high-end grades use PPE / bismaleimide / hydrocarbon resins; Panasonic only says MEGTRON 8 is a thermoset, not PTFE."
+cu_foil,Electrodeposited copper foil (standard PCB grade),intermediate,bare_pcb;ccl,741011,331420,7410.11.00.00,approximate,no,"741011 also includes battery (Li-ion anode) foil, which is the larger volume; no split by roughness grade."
+glass_cloth,E-glass fiber cloth (PCB grade),intermediate,ccl;prepreg,701963;701964,313210;327212,7019.63.15.10,approximate,no,Woven E-glass fabric; 7019.63.15.10 = plain-weave fabrics <=185 g/m2 (most PCB cloth is 20-200 g/m2) but also covers non-electronic fabrics.
+connectors,"High-speed board, backplane & busbar connectors",intermediate,compute_tray;cable_cartridge;power_shelf;storage_backplane;pcba,853669;853690,334417,8536.69.40.40;8536.69.40.30,approximate,no,8536.69.40.40 printed circuit connectors; 8536.69.40.30 rack and panel connectors. Shares code with all low-voltage connectors.
+hdd,"Hard disk drive (nearline, helium, CMR/SMR/HAMR)",intermediate,storage_sys,847170,334112,8471.70.40.65;8471.70.50.65,approximate,no,HTS 8471.70.40.65 / 8471.70.50.65 isolate hard magnetic disk drive units (not in cabinets / other); HS6 847170 also covers SSD-based storage units and arrays.
+ssd,"Solid-state drive (enterprise NVMe, EDSFF E1.S/E3.S, U.2)",intermediate,ai_server;compute_tray;gp_server;storage_sys;switch,852351;847170,334112,8523.51.00.00,approximate,no,8523.51 solid-state non-volatile storage covers USB sticks and memory cards too; some enterprise SSDs enter as 8471.70 storage units. EDSFF form factors: SFF-TA-1006/1007/1008 (SNIA).
+dram,Server DRAM modules (DDR5 RDIMM / MRDIMM),intermediate,ai_server;gp_server;switch,847330,334413;334418,8473.30.11.40,exact,no,"HTS 8473.30.11.40 = memory modules for heading 8471 machines (isolates modules, incl. client modules). Packaged DRAM chips moved to new node dram_chip (854232). Draft listed 854232 for this node; revised."
+switch,Datacenter Ethernet / InfiniBand switches & routers,component,sys_network;ai_server,851762,334210,8517.62.00.20,approximate,no,8517.62.00.20 switching and routing apparatus; also includes enterprise/campus/home switches and routers.
+transceiver,"Pluggable optical transceiver (400G/800G/1.6T; OSFP, QSFP-DD)",component,sys_network,851762;851779,334210;334413,8517.62.00.90;8517.79.00.00,poor,yes,Classified variably as apparatus (8517.62) or parts of 8517 (8517.79); no code isolates optical modules. CONFLICT: customs practice differs across importers.
+fiber_cable,"Fiber-optic cable (high-fiber-count ribbon, indoor/outdoor)",component,sys_network,854470,335921,8544.70.00.00,exact,no,854470 = optical fibre cables made up of individually sheathed fibres; preterminated assemblies with connectors may still be 8544.70.
+dac_cable,Passive direct-attach copper cable (DAC) & linear active copper (LACC/ACC),component,sys_network,854442,335929,8544.42.20.00;8544.42.90.90,approximate,yes,854442 = insulated conductors <=1000 V fitted with connectors; also covers all cord sets/data cables.
+switch_asic,Switch ASIC (merchant / NVLink switch silicon) as a packaged part,intermediate,nvlink_switch_tray;gpu_baseboard;switch,854231;854239,334413,8542.31.00.75;8542.39.00.90,poor,yes,No code distinguishes switch ASICs from other logic ICs.
+laser,"Laser diode chips (EML, DFB/CW, VCSEL) & sub-assemblies",intermediate,hdd_head;elsfp;transceiver,854141;854149,334413,8541.41.00.00;8541.49.10.10,poor,yes,CONFLICT: draft used 8541.49 ('diodes other than LEDs'); WCO HS explanatory notes are generally understood to group laser diodes with LEDs in 8541.41 - not verified from an opened source. Silicon photonics PICs are a separate node (sipho_pic).
+optical_fiber,Optical fiber (single-mode / multimode glass fiber),intermediate,fiber_cable,900110,327212;335921,9001.10.00.30,approximate,no,9001.10.00.30 = optical fibres for voice/data/video transmission (isolates telecom fibre); NAICS fibre drawing may sit in 327212 or 335921.
+inp_wafer,Indium phosphide substrates (semi-insulating / semi-conducting),intermediate,photodetector;laser,381800,334413,3818.00.00.91,poor,no,3818.00.00 also covers Si wafers; HTS has a separate line only for GaAs (3818.00.00.10); InP falls in 'other'.
+gpu,GPU / AI accelerator (packaged) [shared node],intermediate,ai_server;compute_tray;gpu_baseboard,854231;847330,334413,8542.31.00.40,poor,yes,"Shared node owned by chip branch; included here only for parent links (gpu_baseboard, compute_tray)."
+cpu,Server CPU [shared node],intermediate,ai_server;compute_tray;gp_server;switch,854231,334413,8542.31.00.45,poor,no,"Shared node; parent links added here: compute_tray, switch (control-plane CPU)."
+logic_wafer,Leading-edge logic wafer fabrication [shared node],intermediate,nic_asic;retimer;bmc_chip;switch_asic;optical_dsp,854231,334413,,poor,yes,"Shared node owned by chip branch; this branch adds parents switch_asic, optical_dsp, retimer (TSMC foundry per 10-Ks)."
+si_wafer,Prime polished silicon wafers [shared node],intermediate,sipho_pic,381800,334413,,approximate,no,Shared; this branch adds parent sipho_pic (assumption).
+passives,"Passive components (MLCC, polymer/tantalum caps, inductors) [shared node]",intermediate,vrm;server_psu;ssd;pcba,853224;853221;850450,334416,,approximate,no,"Shared; parents added: ssd (PLP capacitors), vrm."
+fans,Fans & EC/BLDC fan motors [shared node],intermediate,ai_server;gp_server;server_psu;switch,841459,333413,8414.59.15.00,approximate,no,"Shared node. HTS 8414.59.15.00 isolates fans for cooling microprocessors, telecom apparatus, ADP machines - a good fit for server/switch/PSU fans. Parents added: gp_server, switch, server_psu."
+cold_plate,Direct-to-chip cold plates [shared node],intermediate,ai_server;compute_tray,841950;847330,332999,,poor,yes,Shared; parent compute_tray added.
+power_semi,"Power semiconductors (Si MOSFET, SiC MOSFET, IGBT) [shared node]",intermediate,power_stage;server_psu,854129,334413,8541.29.00.55,approximate,no,Shared; parents added: power_stage. SiC/GaN not separated in HS.
+battery_li,Lithium-ion cells [shared node],intermediate,bbu,850760,335910,8507.60.00.90,approximate,no,"Shared; parent bbu added (ORv3 BBU uses 18650 cells, 11S6P)."
+steel,Carbon steel (flat & long products) [shared node],intermediate,rack;galv_steel_sheet,720851;720916,331110,,approximate,no,Shared; this branch routes rack/chassis steel via galv_steel_sheet.
+aluminium,Unwrought aluminium [shared node],intermediate,rack;hdd;hdd_substrate_al,760110,331313,,exact,no,Shared; parents added: hdd_substrate_al.
+cu_refined,Refined copper cathode [shared node],intermediate,rack_busbar;silver_plated_cu_wire;pcba;solder_paste;pcb_plating_chem;connectors;cu_foil;hvlp_foil,740311,331420,,exact,no,"Shared; parents added: rack_busbar, hvlp_foil, solder_paste, silver_plated_cu_wire."
+cu_wire,Copper wire & magnet wire [shared node],intermediate,power_inductor;psu_transformer,740811;854411,331420,,approximate,no,"Shared; parents added: power_inductor, psu_transformer."
+quartz,High-purity quartz [shared node],raw material,inp_wafer;fiber_preform;optical_fiber;silicon_metal;fused_silica_filler,250610,212322,,approximate,no,"Shared. CONFLICT: draft edge quartz -> optical_fiber; fibre core/cladding silica is deposited from SiCl4 vapour, quartz enters only via silicon metal (SiCl4 feed) and fused-silica substrate/jacket tubes (MCVD) and AXT's quartz tubing for InP crystal growth."
+helium,Helium [shared node],raw material,hdd;optical_fiber;fiber_preform,280429,325120;211130,,poor,no,"Shared. Parents in this branch: fiber_preform (deposition carrier, consolidation, draw cooling), hdd (hermetic helium drives)."
+gold,Gold [shared node],raw material,pcba;enig_chem;connectors,710812,212220;331410,,approximate,no,Shared. Used here via enig_chem (immersion gold) and connector contact plating.
+tin,Tin [shared node],raw material,pcba;solder_paste,800110,212290;331410,,approximate,no,Shared. Enters via solder_paste (SAC305 = 96.5Sn/3.0Ag/0.5Cu); USGS: solder 11% of US tin use 2025.
+rare_earths,"Rare-earth metals (Nd, Pr, Dy) [shared node]",raw material,ndfeb_magnet,280530,331410,,approximate,no,Shared. Parent added: ndfeb_magnet.
+tungsten,Tungsten [shared node],raw material,pcb_drill_bit,261100,212290,,approximate,no,Shared. Parent added: pcb_drill_bit (tungsten carbide) - assumption.
+compute_tray,"Rack-scale compute tray (e.g. 2 CPU + 4 GPU, liquid-cooled 1RU)",intermediate,ai_server,847330;847150,334111,8473.30.11.80,poor,yes,No dedicated code; trays shipped separately enter as ADP parts or processing units.
+nvlink_switch_tray,Scale-up switch tray (NVLink switch tray),intermediate,ai_server,847330;851762,334111;334210,8473.30.11.80,poor,yes,Internal fabric switch for rack-scale GPU systems; no code.
+gpu_baseboard,Accelerator baseboard (NVIDIA HGX / OCP OAI Universal Baseboard),intermediate,ai_server,847330,334418,8473.30.11.80,poor,yes,"8-GPU baseboard with OAM/SXM modules, NVLink switches, retimers, hot-swap and VR; shares 8473.30.11.80 with all ADP printed circuit assemblies."
+cable_cartridge,Rack copper interconnect spine / NVLink cable cartridge,intermediate,ai_server,854442,335929,8544.42.90.90,poor,yes,"Bundled twinax assemblies at rack rear (GB200 NVL72: 4 cartridges, >5,000 copper cables per NVIDIA); classified with other connectorised cables."
+rack_busbar,Rack DC busbar (ORv3 48-54 V; high-power busbar),intermediate,ai_server,740710;853890,331420;335999,7407.10.50.10,poor,no,"Fabricated copper bar; 7407.10.50.10 = refined copper bars of rectangular cross-section covers unfabricated bar stock generally. GB200 NVL72 busbar rated 1,400 A."
+power_shelf,"ORv3 48V power shelf (6 x 3 kW PSU, N+1) / HPR shelf",intermediate,ai_server,850440,335999,,poor,yes,"Power shelf ~18-33 kW (HPR 72 kW); falls in static converters; 8504.40.95.75 (650 W - 20 kW) only fits single PSUs, shelves may exceed it."
+bbu,Rack battery backup unit (ORv3 BBU module & shelf),intermediate,ai_server,850760,335910,8507.60.00.90,poor,no,Li-ion 18650 11S6P pack with BMS (~3 kW for 4 min); shares 8507.60 with all Li-ion batteries.
+liquid_manifold,"Rack liquid-cooling manifold (blind-mate, with UQDs)",intermediate,ai_server,841950;730640;848180,332996;332999,,poor,yes,"No code; stainless tube assemblies; may enter as tubes (7306.40), valves/couplings (8481.80) or heat-exchange parts."
+uqd_coupling,Universal quick-disconnect couplings (UQD/UQDB),intermediate,liquid_manifold,848180;730729,332919;332996,,poor,yes,No dedicated code; dry-break fluid couplings.
+stainless_tube,Stainless steel tube (SS304/316),intermediate,liquid_manifold,730640,331210,,approximate,no,730640 welded stainless tube; also seamless 730441.
+coolant_pg25,PG25 coolant (25% propylene glycol in water),intermediate,liquid_manifold,290532;382000,325199;325998,,approximate,no,Propylene glycol 290532 (pure) or antifreeze preparations 382000.
+galv_steel_sheet,"Hot-dip zinc-coated steel sheet (SGCC, JIS G3302)",intermediate,rack;power_shelf;server_chassis;server_psu,721049;721030,331110,7210.49.00.91;7210.30.00.60,approximate,no,"Used for rack, chassis and power-shelf sheet metal; OCP specs require zinc pre-plated steel (Z18 minimum, zinc-whisker controls)."
+zinc,Zinc (slab),raw material,galv_steel_sheet;dac_cable,790111,331410,,approximate,no,Coating metal for galvanized steel; also DAC backshell die-cast. Zinc ore 260800 upstream.
+server_chassis,Server chassis / tray sheet-metal enclosure,intermediate,gp_server;storage_sys,847330,332322;334111,8473.30.51.00,poor,no,ADP parts other than PCAs (8473.30.51) - shared with all computer parts.
+dc_scm,"Datacenter secure control module (OCP DC-SCM: BMC, RoT, TPM, flash)",intermediate,ai_server;compute_tray;gp_server,847330,334418,8473.30.11.80,poor,no,Plug-in management card; no code.
+bmc_chip,Baseboard management controller SoC (e.g. AST2600),intermediate,nvlink_switch_tray;dc_scm,854231,334413,8542.31.00.70,poor,no,8542.31.00.70 SoCs - shared with all SoCs.
+rot_tpm,Platform root-of-trust & TPM ICs,intermediate,dc_scm,854231;854239,334413,,poor,no,Security microcontrollers; no dedicated code.
+spi_flash,SPI NOR flash (BMC / BIOS firmware),intermediate,dc_scm,854232,334413,8542.32.00.71,poor,no,Within memories 8542.32; no NOR-specific HS line.
+nic_dpu,"Network interface cards, DPUs & SuperNICs (ConnectX, BlueField, OCP NIC 3.0)",intermediate,ai_server;compute_tray;gp_server,851762;847180,334210;334418,8517.62.00.90;8471.80.10.00,poor,yes,"CONFLICT: NICs enter either as data-network apparatus (8517.62) or ADP control/adapter units (8471.80.10); no code isolates DPUs. Cloud-provider offload cards (e.g. AWS Nitro cards, https://docs.aws.amazon.com/whitepapers/latest/security-design-of-aws-nitro-system/the-components-of-the-nitro-system.html) are the same product class - firm link, not used as edge evidence."
+nic_asic,NIC / DPU controller IC (Ethernet/InfiniBand adapter silicon),intermediate,nic_dpu,854231,334413,8542.31.00.70,poor,yes,No code distinguishes network adapter silicon; ConnectX-8 integrates a 48-lane PCIe Gen6 switch.
+retimer,PCIe / CXL / Ethernet retimer & gearbox ICs,intermediate,gpu_baseboard;aec_cable,854239,334413,8542.39.00.90,poor,yes,"Signal-conditioning ICs (Astera Aries/Taurus, Credo, Broadcom, Marvell); no code."
+vrm,Multiphase voltage regulator (CPU/GPU core VR on board),intermediate,compute_tray;gpu_baseboard;pcba,850440;854239,334418;334416,8504.40.60.18,poor,yes,"Usually built onto the board, not traded separately; discrete VR modules may be 8504.40."
+vrm_controller,Digital multiphase PWM controller IC,intermediate,vrm,854239,334413,8542.39.00.90,poor,no,
+power_stage,Smart power stage / DrMOS (driver + HS/LS MOSFETs co-packaged),intermediate,vrm;ibc_converter,854239;854129,334413,8542.39.00.90;8541.29.00.55,poor,no,"CONFLICT: multi-die power stages can be classed as ICs (8542.39, MCO) or as transistors (8541.29); classification depends on structure."
+power_inductor,Power inductor (molded metal-composite / ferrite core),intermediate,vrm,850450,334416,8504.50.40.00;8504.50.80.00,approximate,no,8504.50.40.00 isolates inductors for ADP power supplies; board-level VR inductors more often 8504.50.80.
+soft_magnetic_core,"Soft-magnetic core material (Mn-Zn ferrite, Fe-Si metal powder)",intermediate,power_inductor;psu_transformer,850590;720529,327110;331221,,poor,no,"Assumption node: industry-standard core materials for power inductors and PSU transformers; ferrite cores 8505.90, iron powders 7205.29. No opened source."
+psu_transformer,"High-frequency power transformer (LLC, current sense)",intermediate,server_psu,850431,334416;335311,8504.31.40.35;8504.31.40.65,approximate,no,8504.31 small transformers <=1 kVA; shares code with all small transformers.
+gan_power_transistor,GaN power transistor (650 V / 100 V HEMT),intermediate,server_psu,854129,334413,8541.29.00.55,poor,yes,No GaN vs silicon split in HS/HTS; draft power_semi node covers SiC/Si.
+ibc_converter,48V-to-12V/low-voltage intermediate bus converter (board level),intermediate,pcba;gpu_baseboard,850440,334418;335999,8504.40.60.18,poor,yes,Needed because ORv3 busbars deliver 48-54 V to IT gear; no code.
+fan_motor,Brushless DC fan motor,intermediate,fans,850131;850110,335312,8501.10.40.40;8501.31.20.00,approximate,no,Small BLDC motors; usually sold inside fans.
+raid_controller,RAID / HBA adapter (tri-mode SAS/SATA/NVMe),intermediate,storage_sys,847330;847180,334418,8473.30.11.80;8471.80.10.00,poor,no,
+storage_controller_ic,RAID-on-chip / IO controller IC,intermediate,raid_controller,854231,334413,8542.31.00.70,poor,no,
+sas_expander_ic,SAS expander IC,intermediate,storage_sys,854231;854239,334413,,poor,no,
+storage_backplane,Drive backplane (EDSFF / U.2 / SAS),intermediate,storage_sys,847330,334418,8473.30.11.80,poor,no,
+dram_chip,Packaged DRAM chip (DDR5 / LPDDR),intermediate,raid_controller;hdd_pcba;ssd;dram,854232,334413,8542.32.00.36,approximate,no,8542.32.00.36 memories over 1 Gbit includes NAND and other memories; DRAM not separated. Wafer fabrication covered by chip branch (mem_wafer).
+nand_flash,Packaged 3D NAND flash,intermediate,raid_controller;ssd,854232,334413,8542.32.00.36,approximate,no,Same HTS line as DRAM chips.
+ssd_controller,SSD controller SoC,intermediate,ssd,854231,334413,8542.31.00.70,poor,no,
+rcd,DDR5 registering clock driver (RCD) / MRCD / MDB,intermediate,dram,854239,334413,8542.39.00.90,poor,yes,Memory-interface logic; no code.
+pmic_dimm,DDR5 on-module PMIC,intermediate,dram,854239,334413,8542.39.00.90,poor,no,
+spd_hub,SPD hub with temperature sensor (JESD300-5) & module temperature sensors,intermediate,dram,854239;854232,334413,,poor,no,
+hdd_head,"HDD read/write head (TMR reader, PMR/HAMR writer, slider)",intermediate,hdd,847330,334112,8473.30.51.00,poor,no,Parts of heading 8471; no code for heads.
+hdd_media,HDD media / platter (sputtered disk),intermediate,hdd,847330;852329,334112,8473.30.51.00,poor,no,Media sold as drive parts (8473.30); unrecorded magnetic disks 8523.29 otherwise.
+hdd_substrate_al,Aluminium-magnesium alloy disk substrate (NiP plated),intermediate,hdd_media,760612;847330,331318;334112,7606.12.30.96,poor,no,Al-Mg blanks; no code for disk substrates.
+hdd_substrate_glass,Glass disk substrate (aluminosilicate / glass-ceramic),intermediate,hdd_media,700600;847330,327215;334112,,poor,no,No code; may enter as worked glass (7006) or drive parts.
+hdd_suspension,HDD suspension / head-gimbal assembly,intermediate,hdd,847330,334112,8473.30.51.00,poor,no,
+spindle_motor,HDD spindle motor (fluid dynamic bearing),intermediate,hdd,850110;847330,335312;334112,8501.10.40.40,poor,no,
+fdb_bearing,Fluid dynamic bearing,intermediate,spindle_motor,848299;848330,332991,,poor,no,Usually integrated in the spindle motor; no code.
+hdd_pcba,"HDD controller PCBA (SoC, preamp, DRAM cache, motor driver)",intermediate,hdd,847330,334418,8473.30.11.80,poor,no,Seagate outsources PCBAs to contract manufacturers.
+hdd_soc_preamp,HDD controller SoC & preamplifier ICs,intermediate,hdd_pcba,854231;854233,334413,,poor,no,
+ndfeb_magnet,Sintered NdFeB permanent magnet (VCM / spindle),intermediate,hdd;spindle_motor,850511,332999;327110,8505.11.00.70,exact,no,HTS 8505.11.00.70 isolates sintered NdFeB magnets (all end-uses). DOE: HDD magnets need little or no Dy.
+altic_wafer,AlTiC (Al2O3-TiC) slider substrate wafer,intermediate,hdd_head,690390;690919,327110,,poor,no,Ceramic substrate; no code.
+pfpe_lubricant,Perfluoropolyether (PFPE) disk lubricant,intermediate,hdd_media,340399;390469,325998,,poor,no,
+ruthenium,Ruthenium,raw material,hdd_media,711041,212290;331410,7110.41.00.30,exact,no,HTS 7110.41.00.30 isolates unwrought ruthenium. By-product of PGM mining (South Africa dominant).
+platinum,Platinum,raw material,hdd_media,711011,212290;331410,,exact,no,
+cobalt,Cobalt (unwrought),raw material,hdd_media,810520,331410,,approximate,no,Proposed split of shared node nickel_cobalt into nickel / cobalt.
+nickel,Nickel (unwrought),raw material,hdd_head;hdd_substrate_al;enig_chem;connectors,750210,331410,,approximate,no,Proposed split of shared node nickel_cobalt into nickel / cobalt.
+chromium,Chromium,raw material,hdd_media,811221,331410,,approximate,no,
+prepreg,Prepreg (resin-impregnated glass cloth bonding sheet),intermediate,bare_pcb,701990;392099,326130,,poor,no,No dedicated code; customs use glass-fibre articles or plastics sheets.
+hvlp_foil,Low-profile ED copper foil (HVLP / VLP / RTF),intermediate,ccl,741011,331420,7410.11.00.00,poor,yes,Same code as all copper foil (incl. battery foil). Roughness Rz down to ~0.5 um for 800GbE-class boards.
+low_dk_glass_cloth,"Low-Dk / low-Df glass cloth (NE/L-glass, quartz Q-glass)",intermediate,ccl;prepreg,701963;701969,313210,7019.63.15.10;7019.63.40.30,poor,yes,No code separates low-Dk cloth; quartz (silica >93%) fabric falls in 7019.63.40.30/7019.63.90.30. Distinct from low-CTE T-glass used mainly for IC substrates (TrendForce).
+glass_yarn,"E-glass yarn (PCB grade, 4-9 um filaments)",intermediate,glass_cloth,701913,327212,7019.13.28.00,approximate,no,
+low_dk_glass_yarn,Low-Dk glass yarn (L / NE glass),intermediate,low_dk_glass_cloth,701913,327212,,poor,yes,
+ppe_resin,Polyphenylene ether (PPE/PPO) resin & vinyl-PPE oligomers,intermediate,ccl;prepreg,390729,325211,3907.29.00.00,poor,yes,3907.29 other polyethers; shares code with many polyethers.
+epoxy_resin,Epoxy resin (multifunctional / difunctional),intermediate,underfill;solder_mask;ccl;prepreg,390730,325211,3907.30.00.00,exact,no,
+bmi_resin,Bismaleimide / maleimide resin,intermediate,ccl,391190,325211,3911.90.35.00,poor,no,3911.90.35 isolates one BMI copolymer only.
+hydrocarbon_resin,"Hydrocarbon thermoset resin (ceramic-filled, e.g. RO4000)",intermediate,ccl,391110;390290,325211,,poor,no,
+ptfe_resin,PTFE resin (ceramic-filled RF laminates),intermediate,ccl,390461,325211,3904.61.00.10,approximate,no,Niche in server/switch boards; mainly RF/antenna.
+fused_silica_filler,Fused / spherical silica filler,intermediate,ccl,281122,327992,,poor,no,281122 silicon dioxide covers all synthetic silica.
+p_flame_retardant,Halogen-free phosphorus flame retardant (DOPO derivatives),intermediate,ccl,293149,325199,,poor,no,
+silane_coupling,Silane coupling agent (glass cloth finish),intermediate,glass_cloth;low_dk_glass_cloth,293190,325199,,poor,no,
+xylenol,"2,6-Dimethylphenol (2,6-xylenol) - PPE monomer",intermediate,ppe_resin,290719,325199,,approximate,no,Assumption: standard PPE monomer (oxidative coupling); no opened source.
+bisphenol_a,Bisphenol A,intermediate,epoxy_resin,290723,325199,,exact,no,Assumption: epoxy precursor.
+epichlorohydrin,Epichlorohydrin,intermediate,epoxy_resin,291030,325199,,exact,no,Assumption: epoxy precursor.
+solder_mask,Liquid photoimageable solder resist,intermediate,bare_pcb,320890;370790,325510,3208.90.00.00,poor,no,"Two-component, alkaline-developable; resin chemistry not stated by Taiyo."
+enig_chem,Surface-finish plating chemistry (ENIG / ENEPIG / immersion Ag),intermediate,bare_pcb,382499;284330,325998,,poor,no,ENIG: 3-6 um electroless Ni + 0.04-0.1 um immersion Au (IPC-4552); ENEPIG adds 0.05-0.3 um Pd (IPC-4556).
+pcb_plating_chem,"PCB copper metallization chemistry (electroless Cu, electroplating)",intermediate,bare_pcb,382499;283325,325998,,poor,no,Electroless copper uses formaldehyde reducer (Atotech).
+formaldehyde,Formaldehyde,intermediate,pcb_plating_chem,291211,325199,,approximate,no,
+pcb_etchant,PCB etchant (cupric chloride / ammoniacal),intermediate,bare_pcb,282739;382499,325180,,poor,no,
+pcb_drill_bit,PCB micro-drill bits (tungsten carbide),intermediate,bare_pcb,820750,333515,,poor,no,Process consumable; no PCB-specific code.
+solder_paste,Lead-free solder paste (SAC305 powder + flux),intermediate,pcba,381010,325998;331491,3810.10.00.00,approximate,no,3810.10 also includes pickling preparations and brazing pastes.
+solder_flux,"No-clean solder flux (ROL1, J-STD-004)",intermediate,solder_paste,381090,325998,,approximate,no,
+underfill,Reworkable epoxy underfill (BGA/CSP),intermediate,pcba,350691;390730,325520,,poor,no,
+sulfuric_acid,Sulfuric acid,intermediate,pcb_plating_chem;cu_foil;hvlp_foil,280700,325180,,exact,no,
+silver,Silver,raw material,silver_plated_cu_wire;solder_paste;enig_chem,710691,212220;331410,,exact,no,
+palladium,Palladium,raw material,enig_chem,711021,212290;331410,,exact,no,
+borates,"Borate minerals (colemanite, ulexite) / boric oxide",raw material,boron_oxide;glass_yarn;low_dk_glass_yarn,252800;281000,212390,,approximate,no,
+silica_sand,Industrial silica sand,raw material,glass_yarn;low_dk_glass_yarn,250510,212322,,approximate,no,
+kaolin,Kaolin,raw material,glass_yarn,250700,212323,,approximate,no,Assumption: standard E-glass batch alumina source; no opened source.
+limestone,Limestone,raw material,glass_yarn,252100,212312,,approximate,no,Assumption: standard E-glass batch CaO source; no opened source.
+port_cage,Front-panel module cages & connectors (OSFP / QSFP-DD),intermediate,switch,853669;851779,334417,8536.69.40.40,poor,yes,
+cpo_engine,"Co-packaged optical engine (silicon-photonic, 3.2-6.4T)",intermediate,switch,854239;851779,334413,,poor,yes,No code; new 2024+ product.
+elsfp,External laser source pluggable (ELSFP) for CPO,intermediate,switch,851779;854141,334413,,poor,yes,
+optical_dsp,Optical PAM4 DSP / retimer IC for transceivers,intermediate,transceiver,854231,334413,8542.31.00.35,poor,yes,"8542.31.00.35 = DSPs (likely line, not verified); shares with general-purpose DSPs."
+sipho_pic,"Silicon photonics PIC (modulators, Ge photodiodes, couplers)",intermediate,cpo_engine;transceiver,854239;854149,334413,,poor,yes,No code.
+photodetector,Photodetector chips (InGaAs/InP PIN),intermediate,transceiver,854149,334413,8541.49.10.10,poor,yes,8541.49 diodes other than LEDs.
+driver_tia,Laser/modulator driver & transimpedance amplifier ICs,intermediate,transceiver,854233,334413,8542.33.00.01,approximate,yes,8542.33 amplifiers - shares with all amplifier ICs.
+tec,Thermoelectric cooler (TEC) for lasers,intermediate,transceiver,854370;841869,334413,,poor,no,Bi2Te3 elements.
+optical_isolator,Optical isolator / lenses & micro-optics,intermediate,transceiver,900190;900290,333310,,poor,no,
+module_housing,Transceiver housing & structural parts,intermediate,transceiver,851779,332999,8517.79.00.00,poor,no,
+gaas_wafer,Gallium arsenide substrate,intermediate,laser,381800,334413,3818.00.00.10,exact,no,HTS 3818.00.00.10 isolates doped GaAs wafers.
+mocvd_tool,"MOCVD / MBE epitaxy reactors (capital equipment, chokepoint)",intermediate,laser,848620,333242,8486.20.00.00,poor,no,Not decomposed. 8486.20 covers all semiconductor device manufacturing machines.
+tmin,Trimethylindium (MOCVD precursor),intermediate,laser,293190,325199,,poor,no,
+pbn_crucible,Pyrolytic boron nitride crucible,intermediate,inp_wafer;gaas_wafer,690390,327120,,poor,no,
+boron_oxide,Boric oxide (B2O3 encapsulant),intermediate,inp_wafer;gaas_wafer,281000,325180,,approximate,no,
+indium,Indium (unwrought),raw material,tmin;inp_wafer,811292,331410,,poor,no,"Proposed split of shared gallium_germanium node. 811292 lumps Ga, Ge, In, Nb, V. USGS 2025e: China 69% of refinery output."
+gallium,Gallium (unwrought),raw material,gaas_wafer,811292,331410,,poor,no,Proposed split of gallium_germanium.
+germanium,Germanium (unwrought / GeO2),raw material,sipho_pic;gecl4;optical_fiber,811292;282560,331410,,poor,no,Proposed split of gallium_germanium. By-product of zinc refining and coal ash (not verified from opened source).
+arsenic,Arsenic (high purity),raw material,gaas_wafer,280480,325180,,approximate,no,
+phosphorus,"Phosphorus (red, high purity)",raw material,inp_wafer,280470,325180,,approximate,no,Assumption: InP = In + P.
+fiber_preform,Optical fiber preform (Ge-doped silica core rod + cladding),intermediate,optical_fiber,700220;900190,327212,7002.20.10.00,poor,no,7002.20.10 rods of fused quartz/silica - shares with other silica rods.
+gecl4,Germanium tetrachloride (fibre grade),intermediate,fiber_preform,282739,325180,2827.39.90.50,poor,no,Within 'other chlorides'.
+sicl4,Silicon tetrachloride (high purity),intermediate,fiber_preform,281219,325180,2812.19.00.90,poor,no,Also by-product of polysilicon production.
+silicon_metal,Silicon metal (metallurgical),intermediate,sicl4,280469,331110;325180,,approximate,no,Assumption: SiCl4 made by chlorination of silicon / ferrosilicon.
+chlorine,Chlorine,intermediate,fiber_preform;sicl4;gecl4,280110,325180,,exact,no,
+fiber_coating,UV-cured acrylate fibre coating (primary/secondary),intermediate,optical_fiber,320890;390950,325510,,poor,no,CONFLICT: Wikipedia names a single urethane-acrylate or polyimide coating; industry practice of dual primary/secondary acrylate not verified (Covestro pages blocked).
+aramid_yarn,Aramid yarn strength member,intermediate,fiber_cable,540211,325220,5402.11.30.10,approximate,no,
+lszh_compound,LSZH / LSHF cable jacket compound,intermediate,fiber_cable,390190;382499,325991,,poor,no,Typically polyolefin + mineral flame retardant; composition not verified.
+polyethylene,Polyethylene (jacket / foamed dielectric),intermediate,fiber_cable;twinax_cable,390110;390140,325211,,approximate,no,
+pvc_compound,PVC jacket compound,intermediate,dac_cable,390422,325991,,approximate,no,
+water_block_tape,Water-blocking tape (superabsorbent nonwoven),intermediate,fiber_cable,560392;390690,313230,,poor,no,
+frp_rod,Glass-fibre reinforced plastic strength member,intermediate,fiber_cable,701990;391690,326199,,poor,no,
+mpo_connector,MPO/MTP multi-fibre connector,intermediate,transceiver;fiber_cable,853670,334417,8536.70.00.00,approximate,yes,8536.70 covers all optical fibre connectors.
+mt_ferrule,MT multi-fibre ferrule (PPS composite),intermediate,mpo_connector,853670;392690,326199,,poor,no,
+pps_resin,Polyphenylene sulfide (PPS) resin,intermediate,mt_ferrule,391190,325211,3911.90.91.10,poor,no,
+stainless_steel,Stainless steel (bar / wire / strip),intermediate,stainless_tube;uqd_coupling;mpo_connector,721934;722300,331110,,approximate,no,Not decomposed further here (steel branch).
+twinax_cable,High-speed twinax cable (bulk),intermediate,cable_cartridge;dac_cable;aec_cable,854449,335929,8544.49.10.00,poor,yes,
+silver_plated_cu_wire,Silver-plated copper conductor,intermediate,twinax_cable,740811;740819,331420,,poor,no,
+fep_resin,FEP fluoropolymer (foamed dielectric),intermediate,twinax_cable,390469,325211,,approximate,no,
+aec_cable,"Active electrical cable (AEC, retimed copper)",component,sys_network,854442,335929,8544.42.20.00;8544.42.90.90,poor,yes,Same code as passive DACs.
+redriver_ic,Linear redriver / amplifier IC (LACC/ACC),intermediate,dac_cable,854233,334413,8542.33.00.01,poor,no,

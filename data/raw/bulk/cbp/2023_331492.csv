@@ -1,0 +1,11 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",4,38,0,3449,331492,04,013
+"Los Angeles County, California",4,342,0,30402,331492,06,037
+"Santa Clara County, California",3,28,0,2201,331492,06,085
+"Cook County, Illinois",4,201,0,18867,331492,17,031
+"Bristol County, Massachusetts",5,215,0,19243,331492,25,005
+"New York County, New York",4,63,0,3259,331492,36,061
+"Cuyahoga County, Ohio",3,53,0,3801,331492,39,035
+"Washington County, Pennsylvania",4,185,0,13871,331492,42,125
+"Providence County, Rhode Island",6,137,0,11836,331492,44,007
+"Harris County, Texas",6,246,0,21056,331492,48,201

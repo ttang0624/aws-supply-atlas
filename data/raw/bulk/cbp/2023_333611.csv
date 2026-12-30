@@ -1,0 +1,13 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Maricopa County, Arizona",3,66,0,5427,333611,04,013
+"Los Angeles County, California",3,1149,0,115856,333611,06,037
+"Orange County, California",3,20,0,868,333611,06,059
+"San Diego County, California",4,3092,0,391297,333611,06,073
+"Weld County, Colorado",3,570,0,35645,333611,08,123
+"Capitol Planning Region, Connecticut",7,436,0,37184,333611,09,110
+"Palm Beach County, Florida",4,472,0,59110,333611,12,099
+"Mecklenburg County, North Carolina",4,1208,0,141781,333611,37,119
+"Bucks County, Pennsylvania",3,22,0,1787,333611,42,017
+"York County, Pennsylvania",3,715,0,60459,333611,42,133
+"Greenville County, South Carolina",5,2716,0,259117,333611,45,045
+"Harris County, Texas",11,1006,0,92903,333611,48,201

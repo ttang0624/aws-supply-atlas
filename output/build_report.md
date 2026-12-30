@@ -1,0 +1,75 @@
+# Layer A build report
+
+- Nodes: 558 {'intermediate': 439, 'raw material': 77, 'component': 35, 'system': 6, 'facility': 1}
+- Edges: 1113 by grade {'A': 495, 'B': 318, 'C': 294, 'taxonomy': 6}
+- Producer rows: 779
+- Country geography rows: 9495; US rows: 25191
+- Nodes with no country geography yet (5): construction_svc, hybrid_bond, li_brine, rdl_interposer, tsv
+
+## Issues
+
+- node `si_wafer`: US HTS line `3818.00.00.40` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `38180000`
+- node `inp_wafer`: US HTS line `3818.00.00.91` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `38180000`
+- node `ups`: US HTS line `8504.40.95.79` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85044095`
+- node `power_semi`: US HTS line `8541.29.00.55` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85412900`
+- node `battery_li`: US HTS line `8507.60.00.30` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85076000`
+- node `battery_li`: US HTS line `8507.60.00.90` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85076000`
+- node `battery_pb`: US HTS line `8507.20.80.92` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85072080`
+- node `cu_wire`: US HTS line `7408.11.00.00` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `740811`
+- node `steel`: US HTS line `7208.00.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `7208`
+- node `steel`: US HTS line `7216.00.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `7216`
+- node `cooling_tower`: US HTS line `8419.89.95.90` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `84198995`
+- node `cu_refined`: US HTS line `7403.00.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `7403`
+- node `rare_earths`: US HTS line `2805.30.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `28053000`
+- node `rare_earths`: US HTS line `2846.90.8000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `28469080`
+- node `helium`: US HTS line `2804.29.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `28042900`
+- node `ndpr_oxide`: US HTS line `2846.90.2000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `28469020`
+- node `fin_coil`: US HTS line `8415.90.80.10` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `84159080`
+- node `ndpr_metal`: US HTS line `2805.30.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `28053000`
+- node `cu_scrap`: US HTS line `7404.00.0000` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `740400`
+- node `igbt_module`: US HTS line `8541.29.00.55` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85412900`
+- node `sic_mosfet`: US HTS line `8541.29.00.55` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85412900`
+- node `li_cell`: US HTS line `8507.60.00.90` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85076000`
+- node `teos_organosilane`: US HTS line `2920.90.51.50` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `29209051`
+- node `bbu`: US HTS line `8507.60.00.90` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85076000`
+- node `power_stage`: US HTS line `8541.29.00.55` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85412900`
+- node `gan_power_transistor`: US HTS line `8541.29.00.55` has no 2025 imports (likely a 2026 schedule line); fit evidence falls back to `85412900`
+- link `quartz` -> `polysilicon` removed: DOE solar deep dive and semis research: polysilicon is made from metallurgical silicon smelted from 
+- link `adv_pkg` -> `hbm` removed: HBM stacks are inputs to the advanced package (HBM -> adv_pkg -> GPU), not outputs of it; draft dire
+- link `quartz` -> `optical_fiber` removed: Optical fiber glass is deposited from SiCl4 / GeCl4 vapor (MCVD/OVD), not melted from quartz; replac
+- link `gallium_germanium` -> `implant_gases` re-pointed to `germanium`
+- link `gallium_germanium` -> `logic_wafer` re-pointed to `germanium`
+- link `gallium_germanium` -> `power_semi` re-pointed to `gallium`
+- link `gallium_germanium` -> `tim` re-pointed to `indium`
+- link `nickel_cobalt` -> `braze_alloy` re-pointed to `nickel`
+- link `nickel_cobalt` -> `ni_plating` re-pointed to `nickel`
+- link `nickel_cobalt` -> `sputter_target` re-pointed to `nickel`
+- link `nickel_cobalt` -> `ss_316` re-pointed to `nickel`
+- link `mem_wafer` -> `hbm` removed: Superseded by deeper chain mem_wafer > hbm_core_die/hbm_base_die > hbm
+- link `cu_wire` -> `genset` removed: Superseded by deeper chain cu_wire > magnet_wire > alternator > genset
+- link `cu_wire` -> `mv_xfmr` removed: Superseded by deeper chain cu_wire > magnet_wire > mv_xfmr
+- link `steel` -> `struct_steel` removed: Superseded by deeper chain via steel sections / deck & joists
+- link `steel` -> `rebar` removed: Superseded by eaf_steel > rebar (rebar is EAF steel)
+- link `polysilicon` -> `si_wafer` removed: Superseded by deeper chain polysilicon > cz_ingot > si_wafer
+- link `iron_ore` -> `steel` removed: Superseded by deeper chain iron_ore > pig_iron/dri > steel
+- link `rare_earths` -> `fans` removed: Superseded by rare_earths > ndfeb_magnet > ec_motor > fans; note CONFLICT: ebm-papst EC motors use f
+- link `neon` -> `fab_tools` removed: Superseded by neon > arfi_scanner (excimer laser gas) > fab_tools
+- link `fluorspar` -> `spec_gas` removed: Superseded by fluorspar > ahf > fluorocarbon etch gases
+- link `fluorspar` -> `wet_chem` removed: Superseded by fluorspar > ahf > electronic-grade HF
+- link `tungsten` -> `spec_gas` removed: Superseded by tungsten > APT > WF6
+- link `gallium_germanium` -> `inp_wafer` removed: Duplicate of sourced indium > inp_wafer
+- link `gallium_germanium` -> `optical_fiber` removed: Duplicate of sourced germanium > gecl4 > preform > optical_fiber
+- link `nickel_cobalt` -> `battery_li` removed: Duplicate of sourced nickel/cobalt > sulfates > precursor > cathode > cell chain
+- link `cu_tube` -> `heat_exch` removed: Umbrella link; specific exchangers (fin_coil, shell_tube_hx, bphe) carry sourced copper inputs
+- link `aluminium` -> `heat_exch` removed: Umbrella link; aluminium fins enter via fin_coil
+- link `cu_tube` -> `cold_plate` removed: Unsupported: cold plates are skived/machined from copper plate (cu_plate), not tube
+- link `rare_earths` -> `pumps` removed: Unsupported draft assumption: no source found for rare-earth magnets in datacenter pumps (mostly ind
+- retired node `xfmr_oil` still had links [('xfmr_oil', 'hv_xfmr'), ('xfmr_oil', 'mv_xfmr')] (dropped)
+- retired node `refrigerant` still had links [('fluorspar', 'refrigerant'), ('refrigerant', 'chiller'), ('refrigerant', 'crah')] (dropped)
+- link `power_semi` -> `hvdc_converter` added from grid_materials evidence (not in node parents)
+- link `cu_wire` -> `wind_generator` added from grid_materials evidence (not in node parents)
+- link `battery_li` -> `bess_rack` added from grid_materials evidence (not in node parents)
+- link `power_semi` -> `bess_pcs` added from grid_materials evidence (not in node parents)
+- evidence row `refrigerant` -> `chiller` (cooling_construct) has no matching parent link (dropped)
+- evidence row `refrigerant` -> `crah` (cooling_construct) has no matching parent link (dropped)
+- producer plant_country text not resolved to a country (kept in plant_country_unparsed, excluded from country counts): {'global': np.int64(7), '(fabless)': np.int64(6), 'Europe; Asia': np.int64(3), 'multiple': np.int64(2), 'Europe': np.int64(2), '(not disclosed)': np.int64(2), '10 other countries (Systems Protection segment)': np.int64(1), '(outsourced to BizLink)': np.int64(1), 'China (; overseas)': np.int64(1), 'Asia; Americas; Europe': np.int64(1), 'Asia (not itemized)': np.int64(1), '25; countries': np.int64(1), 'overseas': np.int64(1), '3 foreign countries': np.int64(1), 'global (~350 sites)': np.int64(1), 'others': np.int64(1), 'Asia; North America; Europe': np.int64(1), 'Europe; Asia (regions only)': np.int64(1), 'see ai_server rows': np.int64(1)}

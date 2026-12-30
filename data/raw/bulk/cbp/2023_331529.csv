@@ -1,0 +1,15 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Linn County, Oregon",3,1065,0,70291,331529,41,043
+"Salt Lake County, Utah",3,16,0,808,331529,49,035
+"Westmoreland County, Pennsylvania",3,122,0,8376,331529,42,129
+"Lancaster County, Pennsylvania",4,117,0,5595,331529,42,071
+"Utah County, Utah",5,93,0,4332,331529,49,049
+"Maricopa County, Arizona",3,136,0,9535,331529,04,013
+"Clackamas County, Oregon",3,33,0,1297,331529,41,005
+"Providence County, Rhode Island",5,71,0,3520,331529,44,007
+"Cook County, Illinois",6,128,0,11313,331529,17,031
+"Erie County, Pennsylvania",3,94,0,6586,331529,42,049
+"Los Angeles County, California",11,444,0,34885,331529,06,037
+"Medina County, Ohio",3,113,0,7036,331529,39,103
+"Cuyahoga County, Ohio",4,118,0,6474,331529,39,035
+"Delaware County, Pennsylvania",3,70,0,3529,331529,42,045

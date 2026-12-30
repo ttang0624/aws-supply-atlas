@@ -1,0 +1,159 @@
+id,name,level,parents,hs2022,naics2022,hts_us,expected_fit,ai_specific,notes
+sys_power,Power & electrical distribution (on-site),system,facility,,,,,no,Branch root.
+hv_xfmr,Substation power transformer (>10 MVA; liquid-filled),component,sys_power;sys_grid,850423,335311,8504.23.00.41;8504.23.00.45;8504.23.00.80,exact,no,HTS stat suffixes split 10-60 / 60-100 / >100 MVA. Same code holds grid LPTs and datacenter substation units (no use split). 2019: 137 US-made vs 617 imported LPTs (DOE22).
+mv_xfmr,Medium-voltage distribution / unit-substation transformer (liquid & dry-type),component,sys_power,850421;850422;850433;850434,335311,8504.21.00.80;8504.22.00.40;8504.22.00.80;8504.34.00.00,approximate,no,Liquid 8504.21/22 (by kVA) and dry-type 8504.33/34. Codes also hold utility pole/pad-mount units.
+xfmr_core,"Transformer laminations, stacked & wound cores",intermediate,hv_xfmr;mv_xfmr,850490,335311,8504.90.96.34;8504.90.96.38;8504.90.96.42,exact,no,"HTS 10-digit lines isolate laminations, stacked cores and wound cores (GOES or amorphous; trade stats combine both per BIS20). HS6 850490 is all transformer/converter parts (poor at HS6)."
+goes,"Grain-oriented electrical steel (CGO / HI-B, domain-refined)",intermediate,hv_xfmr;mv_xfmr;xfmr_core,722511;722611,331110,7225.11.00.00;7226.11.10.00;7226.11.90.30;7226.11.90.60,exact,no,"~3.2% Si. Sole US producer Cleveland-Cliffs (Butler PA melt/roll, Zanesville OH finishing). In US National Defense Stockpile acquisition plan (USGS_fe)."
+noes,Non-oriented electrical steel (NOES / CRNGO),intermediate,power_inductor;alternator,722519;722619,331110,7225.19.00.00;7226.19.10.00;7226.19.90.00,exact,no,Motors/generators/small magnetics. Competes with GOES for mill capacity (DOE22: POSCO shifting GOES->NOES).
+amorphous_ribbon,Amorphous metal (Fe-B-Si) transformer ribbon,intermediate,xfmr_core;mv_xfmr,722699;722599,331110,7226.99.01,poor,no,No dedicated HS/HTS line; falls in 'other alloy steel flat-rolled' (7226.99 <600 mm). Shares code with many alloy strips. Metglas (Proterial) Conway SC is sole US producer.
+ctc_conductor,Continuously transposed conductor (CTC) copper winding cable,intermediate,hv_xfmr,854411,335929,8544.11.00.50,approximate,no,Shares 8544.11 with all copper winding (magnet) wire; no CTC line. 2020 US winding-wire imports $108m (DOE22).
+magnet_wire,"Magnet (winding) wire, enamelled round/rectangular, Cu or Al",intermediate,power_inductor;mv_xfmr;alternator,854411;854419,335929,8544.11.00.20;8544.11.00.30;8544.11.00.50;8544.19,approximate,no,"Proposed split of draft node cu_wire: magnet_wire (854411/854419) separated from bare copper wire rod (cu_wire, 740811). 8544.19 = winding wire of other metal (Al)."
+cu_wire,Copper wire rod & bare drawn wire (8 mm rod),intermediate,ctc_conductor;magnet_wire;chiller;mv_cable;lv_cable,740811;740819,331420,7408.11.00.00,exact,no,Revised scope: draft 'copper wire & winding wire' split; winding wire moved to magnet_wire/ctc_conductor. Other parents in other branches retained by coordinator.
+al_rod,Aluminium wire rod (EC grade) for conductors/windings,intermediate,magnet_wire;mv_cable;lv_cable,760511;760519,331318,7605.11.00.00;7605.19.00.00,approximate,no,7605.11 also holds non-electrical rod.
+wire_enamel,"Wire enamels & insulating varnishes (polyvinyl formal, polyesterimide, polyamide-imide)",intermediate,ctc_conductor;magnet_wire;alternator,320890,325510,3208.90.00.00,poor,no,Shares 3208.90 with all non-aqueous paints/varnishes; no wire-enamel line.
+cellulose_insulation,"Kraft insulating paper, crepe paper & pressboard (transformerboard)",intermediate,ctc_conductor;hv_xfmr;mv_xfmr;bushings,480459;480519;482390,322130,4804.59;4805.93.40;4823.90.86,poor,no,"No dedicated code for electrical-grade kraft/pressboard; spread across 4804 (kraft), 4805 (other paperboard) and 4823.90 (cut-to-shape insulation parts). Few US makers (Weidmann Urbana OH, Cindus Cincinnati OH; DOE22)."
+kraft_pulp,"Unbleached kraft (sulfate) pulp, electrical grade",intermediate,cellulose_insulation,470311,322110,4703.11.00.00,approximate,no,Electrical grade is a small share of unbleached coniferous kraft pulp.
+pulpwood,Softwood pulpwood / logs,raw material,kraft_pulp;densified_wood,440321;440322;440323;440324;440325;440326,113310,,approximate,no,HS 4403.2x coniferous logs (2022 nomenclature splits pine/fir/spruce). Wood species for electrical pulp not sourced.
+aramid_paper,"Aramid (meta-aramid, Nomex-type) insulation paper",intermediate,hv_xfmr;mv_xfmr,560313;560314,325220,,poor,no,Classification uncertain (synthetic-fibre paper vs nonwoven); no dedicated line. Assumption-level code.
+densified_wood,"Laminated densified wood (clamping, supports)",intermediate,hv_xfmr,441300,321999,4413.00.00.00,approximate,no,4413 densified wood; transformer grade share unknown.
+epoxy_resin,"Epoxy resins (core binding, RIP bushings, cast insulation)",intermediate,ctc_conductor;hv_xfmr;bushings;instrument_xfmr,390730,325211,3907.30,approximate,no,"Electrical share of 3907.30 unknown; inputs (bisphenol A, epichlorohydrin) not modelled."
+xfmr_oil_mineral,Mineral (naphthenic) transformer insulating oil,intermediate,hv_xfmr;mv_xfmr;bushings;oltc,271019,324191,2710.19.45.45;2710.12.45.45,exact,no,HTS 2710.19.45.45 'insulating or transformer oils' isolates the product (DOE22 used it); HS6 271019 is poor (all heavy oils). Revises draft xfmr_oil (split into mineral vs natural ester).
+natural_ester,Natural ester dielectric fluid (soy / rapeseed based),intermediate,mv_xfmr;hv_xfmr,151800;150790;151419,325998,1518.00;1507.90.40.40,poor,no,No dedicated code; may enter as refined vegetable oil (1507.90/1514.19) or chemically modified oil (1518). Revises draft xfmr_oil.
+xfmr_oil,Transformer insulating oil / ester fluid (draft umbrella),intermediate,,271019;151800,324191,2710.19.45.45,poor,no,Draft node; propose replacing with xfmr_oil_mineral + natural_ester (edges re-pointed there). Kept for id continuity; no edges.
+soybean_oil,Soybean oil (refined),intermediate,natural_ester,150790;150710,311224,1507.90.40.40;1507.10.00.00,approximate,no,
+rapeseed_oil,Rapeseed / canola oil,intermediate,natural_ester,151419;151411,311224,1514.19.00.00;1514.11.00.00,approximate,no,
+soybeans,Soybeans,raw material,soybean_oil,120190,111110,1201.90.00,exact,no,
+rapeseed,Rapeseed / canola seed,raw material,rapeseed_oil,120510;120590,111120,1205.10.00,exact,no,
+crude_oil,Crude petroleum (incl. naphthenic grades),raw material,needle_coke;conductive_carbon;xfmr_oil_mineral,270900,211120,2709.00,exact,no,Naphthenic crude share not identifiable in code.
+xfmr_tank,"Transformer tank, conservator & radiators (fabricated steel)",intermediate,hv_xfmr;mv_xfmr,850490,332420,8504.90.96.10,poor,no,Enters as transformer parts (8504.90.96.10 'for transformers'); shares with all other transformer parts.
+bushings,Transformer bushings (OIP / RIP condenser; porcelain or composite),intermediate,hv_xfmr;mv_xfmr,854620;854690;853590,335313,8546.20.00.60;8546.90.00.00,poor,no,"Revised: tap changers split out to oltc. Bushings classified by insulator material (8546.20 ceramic / 8546.90 other) shared with line insulators. No dedicated HTS line found. Few US makers (Hitachi Energy Alamo TN, PCORE LeRoy NY, Fostoria OH; DOE22)."
+oltc,"On-load / de-energized tap changers (LTC, DETC)",intermediate,hv_xfmr,853650;853590;850490,335313,8536.50.90.65;8535.90.80.60;8504.90.96.10,poor,no,Split from draft node bushings. No dedicated code; could be entered as switches (8535/8536) or transformer parts. Classification uncertain (assumption).
+xfmr_accessories,"Transformer monitoring & protection accessories (Buchholz gas relay, thermometers, pressure relief, breathers, DGA monitors)",intermediate,hv_xfmr;mv_xfmr,853649;902519;903289,334519,8536.49.00.80;9025.19;9032.89,poor,no,Heterogeneous; shares relay/instrument codes.
+silica_gel,Silica gel desiccant (breathers),intermediate,xfmr_accessories,281122,325180,2811.22,approximate,no,Silicon dioxide 2811.22 includes precipitated/fumed silica.
+porcelain_insulator,Electrical porcelain insulator housings,intermediate,bushings,854620,327110,8546.20.00.60;8546.20.00.90,approximate,no,Shares with line post/suspension insulators (8546.20.00.30 separate).
+silicone_rubber,Silicone rubber (composite insulator housings),intermediate,bushings,391000,325211,3910.00.00.00,poor,no,All silicones in primary forms.
+silicon_metal,Silicon metal (metallurgical grade),intermediate,silicone_rubber,280469,331110,2804.69,exact,no,NAICS: silicon metal smelting sits in 331110 (ferroalloys) per USGS practice - assumption.
+ferrosilicon,Ferrosilicon,intermediate,goes;amorphous_ribbon;noes,720221;720229,331110,7202.21;7202.29.00.50,exact,no,
+silica_quartzite,Silica sand / quartzite (industrial),raw material,sic_powder;silicon_metal;ferrosilicon,250510;250620,212322,2505.10.10.00;2505.10.50.00,approximate,no,Distinct from high-purity quartz (draft node quartz).
+kaolin,Kaolin clay,raw material,porcelain_insulator,250700,212323,,exact,no,
+feldspar,Feldspar,raw material,porcelain_insulator,252910,212390,,exact,no,
+steel_scrap,Ferrous scrap,raw material,goes;noes;engine_castings,720449;720410,423930,7204.49.00;7204.10.00.00,exact,no,Secondary raw material; NAICS = scrap merchant (no production industry).
+pig_iron,Pig iron,intermediate,engine_castings,720110;720120,331110,7201.10.00.00;7201.20.00.00,exact,no,
+mn_alloy,"Manganese ferroalloys & electrolytic manganese metal (FeMn, SiMn, EMM)",intermediate,hpmsm;goes,720211;720219;720230;811100,331110,7202.11;7202.19,approximate,no,
+manganese_ore,Manganese ore & concentrates,raw material,hpmsm;mn_alloy,260200,212290,2602.00.00.40;2602.00.00.60,exact,no,No US production since 1970 (USGS_mn).
+boron,Boron (borates / ferroboron),raw material,goes;amorphous_ribbon,252800;720299,212390,2528.00.00,approximate,no,Ferroboron sits in 7202.99 'other ferroalloys'.
+phosphorus,Elemental phosphorus,intermediate,pcl5;amorphous_ribbon,280470,325180,2804.70.00.00,exact,no,
+antimony,"Antimony (metal, antimonial lead)",raw material,battery_pb;goes,811010;261710,331410,,approximate,no,Antimonial lead itself is in 7801.99.
+aluminium,Unwrought aluminium,intermediate,ups;film_capacitor;al_capacitor_foil;al_battery_foil;hv_xfmr;goes;al_rod;busbar;pdu_busway,760110;760120,331313,,exact,no,Shared node (other parents in other branches).
+bauxite,Bauxite,raw material,aluminium;ath,260600,212290,,exact,no,Shared node.
+steel,Carbon steel (flat & long products),intermediate,ups;battery_li;xfmr_tank;hv_xfmr;oltc;switchgear;pdu_busway;fuel_tank;genset;engine;steel_forgings,720851;721420,331110,,approximate,no,Shared node; representative codes. For tanks: plate 7208.51/52.
+iron_ore,Iron ore,raw material,iron_sulfate;goes;amorphous_ribbon;pig_iron,260111,212210,,exact,no,Shared node.
+cu_refined,Refined copper (cathode),intermediate,dbc_substrate;ups;cu_battery_foil;cu_wire;busbar;cucr_contact;cu_tape,740311,331420,,exact,no,Shared node.
+cu_ore,Copper ores & concentrates,raw material,cobalt;cu_refined,260300,212230,,exact,no,Shared node.
+busbar,"Copper / aluminium busbars & conductor bars, rods, tubes",intermediate,bushings;oltc;switchgear;pdu_busway,740710;760429;760410,331420;331318,7407.10.50;7604.29.30;7604.10,approximate,no,Shares 7407.10/7604 with non-electrical bars.
+switchgear,MV / LV switchgear & switchboards,component,sys_power,853720;853710,335313,8537.20.00.20;8537.10.91.20;8537.10.91.50,exact,no,"HTS stat lines isolate 'switchgear assemblies and switchboards' (>1 kV and <=1 kV) and panelboards. HS6 is approximate (also motor control centres, PLCs)."
+breakers,"Circuit breakers (MV vacuum/SF6, LV ACB/MCCB)",intermediate,switchgear;pdu_busway,853521;853529;853620,335313,8535.21.00.00;8535.29.00.20;8535.29.00.40;8536.20.00.20;8536.20.00.40,exact,no,
+vacuum_interrupter,Vacuum interrupters (vacuum bottles),intermediate,oltc;breakers;switchgear,853590;853890,335313,8535.90.80.60;8538.90.81.20,poor,no,No dedicated line; enters as other switching apparatus or breaker parts. Classification assumption.
+cucr_contact,Copper-chromium contact material (VI contacts),intermediate,vacuum_interrupter,740329;811229,331420,,poor,no,Powder-metallurgy CuCr; no dedicated code (assumption-level codes).
+ag_contact,"Silver-based contact materials (AgW, AgSnO2, AgNi)",intermediate,vacuum_interrupter;breakers,710692;853890,331410,8538.90.81.40,poor,no,HTS 8538.90.81.40 'metal contacts' (parts of switchgear) partially isolates finished contacts.
+technical_ceramic,Technical alumina ceramic envelopes / insulator bodies,intermediate,vacuum_interrupter,690919;854710,327110,6909.19.50;8547.10.80.00,poor,no,
+stainless_steel,Stainless steel flat products (thin strip),intermediate,vacuum_interrupter,722020;721935,331110,7220.20.90;7219.35.00,approximate,no,
+chromium,Ferrochromium & chromium metal,intermediate,cucr_contact;stainless_steel,720241;720249;811221,331110,,approximate,no,
+chromite_ore,Chromium ores & concentrates,raw material,chromium,261000,212290,2610.00.00,exact,no,
+silver,Silver (unwrought),raw material,ag_contact,710691,212220,7106.91,approximate,no,Refined silver; mine NAICS 212220. Much US supply from scrap.
+tungsten,Tungsten ores,raw material,ag_contact,261100,212290,,approximate,no,Shared node.
+sf6,Sulfur hexafluoride (SF6),intermediate,breakers;switchgear,281290,325120,2812.90.00.10,exact,no,HTS 2812.90.00.10 isolates SF6; HS6 281290 is poor.
+sf6_alternative,"SF6-free insulating media (CO2, synthetic air, fluoronitrile/fluoroketone mixtures)",intermediate,switchgear,281121;280430;292690,325120,,poor,no,Heterogeneous; no dedicated codes.
+protective_relay,Protective relays (numerical / microprocessor),intermediate,switchgear,853649;853641,335314,8536.49.00.80;8536.41.00.60,poor,no,Shares relay codes with control relays; digital protection IEDs may also be classified 9032.89 or 8537.
+instrument_xfmr,Instrument transformers (CT / VT),intermediate,protective_relay;switchgear,850431;850490,335311,8504.31.40,poor,no,CTs/VTs mostly in 8504.31 (<1 kVA) with small control transformers.
+ups,"Uninterruptible power supply systems (static, double-conversion)",component,sys_power,850440,335999,8504.40.95.80;8504.40.95.79,poor,no,"No UPS line in HTS; static converters 'other' (8504.40.95.80) or inverters by capacity. Same HS6 as server PSUs, PV inverters, chargers."
+power_semi,Power semiconductors (IGBT / SiC MOSFET / thyristors),intermediate,ups;server_psu;solar_pv;bess,854129;854130,334413,8541.29.00.55;8541.30.00.80,approximate,no,Umbrella node retained (used by compute and grid branches). No SiC vs Si split.
+igbt_module,IGBT power modules,intermediate,power_semi,854129,334413,8541.29.00.55,approximate,no,Modules often 8541.29 (transistors >=1 W); some entered as 8504.90 parts. Shares with discrete MOSFETs.
+sic_mosfet,SiC MOSFET dies & modules,intermediate,power_semi,854129,334413,8541.29.00.40;8541.29.00.55,poor,no,No SiC split in HS/HTS; indistinguishable from Si transistors.
+thyristor,Thyristors (SCR) for static transfer switches / rectifiers,intermediate,ups,854130,334413,8541.30.00.80,exact,no,
+dbc_substrate,Direct-bonded-copper ceramic substrates (Al2O3/AlN/Si3N4),intermediate,igbt_module,690919;854790,327110,,poor,no,Assumption-level node; no dedicated code.
+sic_substrate,SiC single-crystal substrates (wafers),intermediate,sic_mosfet,381800,334413,3818.00,poor,no,"3818 'chemical elements/compounds doped for electronics, wafers' shared with Si and other wafers (classification assumption)."
+sic_powder,Silicon carbide (Acheson / high-purity powder),intermediate,sic_substrate,284920,327910,2849.20,approximate,no,Mostly abrasive/refractory grade; crystal-growth grade small share.
+petcoke,Petroleum coke (green / calcined),intermediate,sic_powder,271311;271312,324199,2713.11.00.00;2713.12.00.00,exact,no,
+si_wafer,Prime polished silicon wafers,intermediate,igbt_module;thyristor,381800,334413,,approximate,no,Shared compute node; power devices use 150-200 mm FZ/epi wafers.
+gallium_germanium,"Gallium, germanium, indium (unwrought)",raw material,power_semi,811292,331410,,poor,no,Shared node.
+film_capacitor,"Film capacitors (PP dielectric; DC-link, AC filter)",intermediate,ups,853225,334416,8532.25.00.40;8532.25.00.80,approximate,no,8532.25 = dielectric of paper or plastics; HTS splits AC service >=1 kV.
+electrolytic_capacitor,"Aluminium electrolytic capacitors (large can, DC link)",intermediate,ups,853222,334416,8532.22.00.85;8532.22.00.55,exact,no,HTS lines by can diameter (>51 mm = power-electronics sizes).
+bopp_film,Capacitor-grade biaxially oriented polypropylene film,intermediate,film_capacitor,392020,326113,3920.20.00,poor,no,Capacitor grade is a small share of PP film.
+al_capacitor_foil,Etched aluminium capacitor foil (anode/cathode),intermediate,electrolytic_capacitor,760719,331315,7607.19.10.00,exact,no,HTS line 'etched capacitor foil' isolates product.
+zinc,Zinc (unwrought),raw material,film_capacitor,790111,331410,,approximate,no,
+power_inductor,"UPS magnetics (filter inductors, isolation transformers)",intermediate,ups,850450;850434,334416,8504.50.80.00,poor,no,Shares 'other inductors'.
+pcba,Assembled printed circuit boards / control electronics,intermediate,ups;battery_li;protective_relay;pdu_busway;genset_controls,,,,poor,no,Shared compute node; referenced only.
+pdu_busway,PDUs / busway / remote power panels,component,sys_power,853710;853690;854460,335313;335931,8537.10.91.50;8536.90,poor,no,Busway (bus duct) has no dedicated line; rack PDUs may be 8537.10 or 8536.69/8536.90.
+genset,Diesel backup generator sets (>375 kVA; datacenter 1.5-3.5 MW),component,sys_power,850213,335312,8502.13.00.40,exact,no,"HTS 8502.13.00.40 (>1,000 kVA) isolates datacenter-class units."
+engine,Large reciprocating diesel engines (>1 MW),intermediate,genset,840890,333618,8408.90.90.50,exact,no,"HTS 8408.90.90.50 (>1,119 kW) isolates large engines; HS6 approximate (also marine/rail/industrial)."
+alternator,AC generators / alternators (>750 kVA),intermediate,genset,850164,335312,8501.64.01.25,exact,no,"HTS 8501.64.01.25 (750-10,000 kVA, non-wind)."
+genset_controls,"Genset controllers, paralleling & governor/ECM",intermediate,genset,853710;903289,335314,8537.10.91.70,poor,no,
+fuel_tank,Genset sub-base / day fuel tanks (steel),intermediate,genset,730900,332420,7309.00.00,poor,no,Shared with all large steel tanks.
+engine_castings,"Engine iron castings (blocks, heads, liners)",intermediate,engine,732510;840999,331511,7325.10.00,poor,no,Often imported as engine parts (8409.99).
+steel_forgings,"Steel forgings (crankshafts, rods)",intermediate,engine,732619;848310,332111,,poor,no,
+turbocharger,Turbochargers,intermediate,engine,841480;840999,336390;333618,8414.80.20,poor,no,Classification assumption: turbochargers as 'other compressors' 8414.80; shares with industrial compressors.
+fuel_injection,"Fuel injection systems (common-rail pumps, injectors)",intermediate,engine,841330;840999,336390,,poor,no,
+mv_cable,"Medium & high-voltage power cable (XLPE, 5-35 kV+)",component,sys_power;sys_grid,854460,335929,8544.60.40.00;8544.60.60.00,approximate,no,HTS splits copper (8544.60.40) vs other (Al) conductors >1 kV.
+lv_cable,Low-voltage building wire & cable (<=1 kV),component,sys_power,854449;854442,335929,8544.49.30.40;8544.49.30.80;8544.49.90.00,approximate,no,8544.49.30 copper conductors (>600 V split); 8544.49.90 other (Al).
+xlpe_compound,Crosslinkable PE insulation compound (LDPE + peroxide),intermediate,mv_cable;lv_cable,390110,325991,3901.10.50,poor,no,Enters as LDPE resin; no compound-specific line.
+semicon_compound,Semiconductive shield compound (carbon-black-filled polymer),intermediate,mv_cable,390190;390110,325991,,poor,no,No dedicated code (assumption-level).
+cu_tape,Copper tape / strip (cable screens),intermediate,mv_cable,740911,331420,7409.11.50,approximate,no,
+lszh_compound,Low-smoke zero-halogen jacket compound,intermediate,mv_cable;lv_cable,390190;390230,325991,,poor,no,No dedicated code; enters as polyolefin compounds (3901.90/3902.30). Assumption.
+pvc_compound,PVC compound (plasticised),intermediate,lv_cable,390422,325991,3904.22.00.00,approximate,no,
+ath,Aluminium trihydroxide (flame retardant),intermediate,lszh_compound,281830,325180,2818.30.00.00,approximate,no,
+organic_peroxide,Organic peroxides (dicumyl peroxide),intermediate,xlpe_compound,290960,325199,2909.60.50.00,approximate,no,
+pe_resin,"Polyethylene resins (LDPE, HDPE, UHMWPE)",intermediate,separator;mv_cable;xlpe_compound;semicon_compound;lszh_compound,390110;390120,325211,3901.10.50;3901.20,approximate,no,
+pp_resin,Polypropylene resin,intermediate,bopp_film;separator;battery_pb,390210,325211,3902.10.00.00,exact,no,
+ethylene,Ethylene,intermediate,pe_resin;pvc_compound,290121,325110,2901.21.00.00,exact,no,Basic chemical; stop node.
+propylene,Propylene,intermediate,pp_resin,290122,325110,,exact,no,Basic chemical; stop node.
+battery_li,"Lithium-ion battery packs / racks (UPS, BBU, BESS)",intermediate,ups;ai_server;bess,850760,335910,8507.60.00.30;8507.60.00.90,approximate,no,HTS 8507.60.00.30 'BESS fully encased in housing' isolates large stationary systems; UPS racks fall in .90. Cells and packs share HS6.
+li_cell,"Lithium-ion cells (LFP / NMC; prismatic, pouch, cylindrical)",intermediate,battery_li,850760,335910,8507.60.00.90,poor,no,"No cell vs pack split in HS/HTS. China ~80% of 2021 cell capacity, US 13% (DOEST)."
+cathode_lfp,LFP cathode active material (LiFePO4/C),intermediate,li_cell,284290,325180,2842.90.90.50,poor,no,Falls in 'other salts of inorganic acids'; no dedicated line.
+cathode_nmc,NMC cathode active material (Li Ni-Mn-Co oxide),intermediate,li_cell,382499,325180,3824.99.39.10,exact,no,HTS 3824.99.39.10 'of lithium nickel cobalt manganese oxides' isolates it; HS6 poor.
+pcam_nmc,"NMC precursor (mixed Ni-Mn-Co hydroxide, pCAM)",intermediate,cathode_nmc,382499;282540,325180,,poor,no,No dedicated code; classification assumption.
+iron_phosphate,Iron(III) phosphate (battery grade FePO4),intermediate,cathode_lfp,283529,325180,2835.29,poor,no,
+phosphoric_acid,Phosphoric acid (purified / wet-process),intermediate,iron_phosphate,280920,325312;325180,2809.20.00.30,approximate,no,HTS .30 = non-fertilizer phosphoric acid (includes food/technical grades).
+phosphate_rock,Phosphate rock,raw material,phosphoric_acid;phosphorus,251010;251020,212390,2510.10.00.00,exact,no,
+iron_sulfate,Iron (ferrous) sulfate,intermediate,iron_phosphate,283329,325180,2833.29.20.00,exact,no,HTS 2833.29.20 'of iron' isolates it.
+nickel_sulfate,Nickel sulfate,intermediate,pcam_nmc,283324,325180,2833.24.00.00,exact,no,
+cobalt_sulfate,Cobalt sulfate,intermediate,pcam_nmc,283329,325180,2833.29.10.00,exact,no,HTS line 'of cobalt'.
+hpmsm,High-purity manganese sulfate monohydrate (HPMSM),intermediate,pcam_nmc,283329,325180,2833.29.51.10,exact,no,HTS 2833.29.51.10 'of manganese'; ~95% of battery HPMSM made in China (DOEST).
+ammonia,Ammonia / ammonium hydroxide,intermediate,pcam_nmc,281410;281420,325311,,approximate,no,
+nickel,"Nickel - Class 1 refined (cathode, briquettes, powder) & intermediates",intermediate,nickel_sulfate;stainless_steel,750210;750110,331410,,approximate,no,Proposed split of draft node nickel_cobalt into nickel + cobalt.
+cobalt,Cobalt - refined metal & intermediates (hydroxide),intermediate,cobalt_sulfate,810520;282200,331410,,approximate,no,Proposed split of draft node nickel_cobalt.
+nickel_cobalt,Nickel & cobalt (unwrought) - draft node,raw material,,750210;810520,331410,,approximate,no,"Propose split into nickel and cobalt (edges re-pointed there); kept for id continuity, no edges."
+nickel_ore,Nickel ores & concentrates (sulfide / laterite),raw material,nickel;cobalt,260400,212230,2604.00.00,exact,no,
+cobalt_ore,Cobalt ores & concentrates,raw material,cobalt,260500,212230,2605.00.00.00,exact,no,Most cobalt is a by-product of Cu and Ni ores (ANL22).
+lithium,Lithium carbonate & hydroxide,intermediate,cathode_lfp;cathode_nmc;lipf6,283691;282520,325180,2836.91.00.50;2825.20.00.00,exact,no,Level revised from raw material to intermediate (refined chemicals); mined input is lithium_ore. Existing edge lithium->battery_li re-pointed to cathodes and LiPF6.
+lithium_ore,Lithium ore (spodumene concentrate) & brine,raw material,lithium,253090,212390,2530.90.80.50,poor,no,Spodumene has no dedicated HS line (2530.90 other mineral substances); brine not traded.
+anode_graphite,"Graphite active anode material (coated spherical, natural/synthetic)",intermediate,li_cell,380110;250410,335991,3801.10.50.10;2504.10.50.00,approximate,no,HTS 3801.10.50.10 'surface-modified spherical graphite' isolates synthetic AAM; natural spherical in 2504.10.
+spherical_graphite,Coated spherical natural graphite,intermediate,anode_graphite,250410,335991,2504.10.50.00,poor,no,Shares 2504.10 with all powdered/flake natural graphite.
+synthetic_graphite,Synthetic graphite anode powder,intermediate,anode_graphite,380110,335991,3801.10.50.10;3801.10.50.90,approximate,no,
+graphite,Natural flake graphite,raw material,spherical_graphite,250410,212390,2504.10.10.00,approximate,no,Revised scope: natural flake graphite only (synthetic split into synthetic_graphite <- needle_coke). Existing edge graphite->battery_li re-pointed via spherical_graphite -> anode_graphite.
+needle_coke,Needle coke (petroleum / coal-tar pitch based),intermediate,synthetic_graphite,271312;270810,324199,2713.12.00.00,poor,no,No needle coke line; shares calcined petcoke (2713.12) or pitch coke (2708.20).
+coal_tar_pitch,Coal tar pitch,intermediate,needle_coke,270810,324199,2708.10,approximate,no,
+coal,Coking coal,raw material,coal_tar_pitch,270112,212115,,approximate,no,NAICS 212115 surface coal mining (or 212114 underground).
+separator,"Li-ion separator film (PE/PP microporous, ceramic-coated)",intermediate,li_cell,392010;392020;392112,326113,3920.10.00.00;3920.20.00,poor,no,No separator line; heading 8507 text covers separators only when part of batteries (8507.90.80). Shares PE/PP film codes.
+electrolyte,Li-ion liquid electrolyte (LiPF6 in carbonates),intermediate,li_cell,382499,325998,,poor,no,Prepared chemical mixture; no dedicated line.
+lipf6,Lithium hexafluorophosphate (LiPF6),intermediate,electrolyte,282690,325180,2826.90.90.10,exact,no,HTS line isolates LiPF6.
+carbonate_solvents,"Carbonate solvents (EC, DMC, EMC, DEC)",intermediate,electrolyte,292090;293299,325199,,poor,no,"Inputs (ethylene oxide, CO2, methanol) not sourced; stop node."
+pcl5,Phosphorus pentachloride,intermediate,lipf6,281214,325180,2812.14.00.00,exact,no,
+hf_anhydrous,Anhydrous hydrogen fluoride (HF),intermediate,lipf6;pvdf_binder;sf6,281111,325180,2811.11.00.00,exact,no,
+fluorspar,Acid-grade fluorspar,raw material,hf_anhydrous,252922,212390,,exact,no,Shared node. US 100% net import reliant (USGS_f).
+pvdf_binder,PVDF binder (polyvinylidene fluoride),intermediate,li_cell,390469,325211,3904.69.50.00,approximate,no,"Shares 3904.69 with other non-elastomeric fluoropolymers (FEP, PFA, ETFE)."
+cmc_sbr_binder,Water-based anode binders (CMC + SBR),intermediate,li_cell,391231;400219,325211;325212,3912.31.00;4002.19.00,poor,no,Battery grade small share.
+nmp_solvent,N-methyl-2-pyrrolidone (NMP) solvent,intermediate,li_cell,293379,325199,2933.79.20.00,exact,no,Process input (evaporated/recovered).
+conductive_carbon,Conductive carbon black (battery / cable semicon grades),intermediate,li_cell;semicon_compound,280300,325180,2803.00.00.10,poor,no,Conductive grades small share of carbon black.
+cu_battery_foil,"Copper battery foil (6-10 um, ED or rolled)",intermediate,li_cell,741011,331420,7410.11.00.00,approximate,no,Same HS6 as compute-branch cu_foil (CCL foil); could merge.
+al_battery_foil,Aluminium battery foil (cathode current collector),intermediate,li_cell,760711,331315,7607.11.60.90;7607.11.30.00,poor,no,Shares with packaging foil.
+alumina,Alumina (calcined Al2O3),intermediate,dbc_substrate;separator;porcelain_insulator;technical_ceramic,281820;281810,331313,2818.20.00.00,approximate,no,
+battery_pb,Lead-acid (VRLA / AGM) stationary batteries,intermediate,ups;genset,850720,335910,8507.20.80.41;8507.20.80.92,approximate,no,HTS 8507.20.80 by voltage; UPS VRLA mostly 12 V blocks (.41). Shares with motive/industrial batteries.
+lead,Refined lead (primary & secondary),intermediate,battery_pb;lead_oxide,780110;780199,331410;331492,,approximate,no,"Level revised to intermediate (refined); mined input lead_ore, recycled input spent_lab_scrap. 67% of US lead to lead-acid batteries (USGS_pb)."
+lead_ore,Lead ores & concentrates,raw material,lead,260700,212230,2607.00.00.20,exact,no,
+spent_lab_scrap,Spent lead-acid batteries (scrap),raw material,lead,854911,423930,8549.11.10.80,exact,no,HS 2022 heading 8549 (e-waste) isolates spent lead-acid accumulators.
+lead_oxide,Lead oxide (leady oxide / litharge),intermediate,battery_pb,282410;282490,325180,2824.10.00.00,approximate,no,
+sulfuric_acid,Sulfuric acid,intermediate,iron_sulfate;phosphoric_acid;nickel;battery_pb,280700,325180,2807.00.00.00,exact,no,
+sulfur,Sulfur (recovered elemental),raw material,sulfuric_acid;sf6,250300,211130;324110,,exact,no,Mostly by-product of oil refining and gas processing (USGS_s).
+agm_separator,Absorbent glass mat (AGM) separator,intermediate,battery_pb,701980;701990;850790,327993,7019.90.51.50;8507.90.40.00,poor,no,
+calcium_metal,Calcium metal (Pb-Ca grid alloy),intermediate,battery_pb,280512,331410,,approximate,no,

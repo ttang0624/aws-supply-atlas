@@ -1,0 +1,106 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Jefferson County, Colorado",3,16,0,1921,334519,08,059
+"Anderson County, Tennessee",3,364,0,42393,334519,47,001
+"Fairfax County, Virginia",3,26,0,3389,334519,51,059
+"Salt Lake County, Utah",6,175,0,13995,334519,49,035
+"New Castle County, Delaware",3,86,0,14394,334519,10,003
+"Rensselaer County, New York",4,81,0,6245,334519,36,083
+"Dallas County, Texas",6,129,0,13086,334519,48,113
+"Essex County, Massachusetts",3,45,0,4000,334519,25,009
+"Bristol County, Massachusetts",4,29,0,2434,334519,25,005
+"Washington County, Oregon",3,274,0,28986,334519,41,067
+"King County, Washington",14,629,0,66550,334519,53,033
+"Boulder County, Colorado",10,267,0,31061,334519,08,013
+"Middlesex County, Massachusetts",24,1173,0,116113,334519,25,017
+"Summit County, Ohio",7,329,0,33348,334519,39,153
+"St. Louis County, Missouri",3,39,0,3568,334519,29,189
+"Bergen County, New Jersey",3,782,0,51736,334519,34,003
+"DuPage County, Illinois",3,9,0,395,334519,17,043
+"Barnstable County, Massachusetts",4,167,0,18190,334519,25,001
+"Chester County, Pennsylvania",6,133,0,15305,334519,42,029
+"Allegheny County, Pennsylvania",7,128,0,11899,334519,42,003
+"Cobb County, Georgia",3,55,0,5353,334519,13,067
+"Bucks County, Pennsylvania",6,138,0,12407,334519,42,017
+"Middlesex County, New Jersey",3,257,0,28128,334519,34,023
+"Butler County, Pennsylvania",5,284,0,24889,334519,42,019
+"Ottawa County, Michigan",4,697,0,45343,334519,26,139
+"Erie County, New York",4,92,0,6649,334519,36,029
+"Macomb County, Michigan",4,25,0,1437,334519,26,099
+"Dane County, Wisconsin",3,203,0,20753,334519,55,025
+"Washtenaw County, Michigan",3,162,0,13463,334519,26,161
+"Lower Connecticut River Valley Planning Region, Connecticut",4,453,0,43256,334519,09,130
+"Pima County, Arizona",3,56,0,3857,334519,04,019
+"Oakland County, Michigan",14,604,0,55663,334519,26,125
+"Naugatuck Valley Planning Region, Connecticut",4,44,0,2943,334519,09,140
+"Capitol Planning Region, Connecticut",7,261,0,21849,334519,09,110
+"Maricopa County, Arizona",11,209,0,18619,334519,04,013
+"Hennepin County, Minnesota",3,889,0,59681,334519,27,053
+"Snohomish County, Washington",6,33,0,2099,334519,53,061
+"Montgomery County, Ohio",4,59,0,5162,334519,39,113
+"Morris County, New Jersey",6,169,0,14516,334519,34,027
+"Knox County, Tennessee",5,240,0,23238,334519,47,093
+"Suffolk County, New York",6,184,0,13125,334519,36,103
+"Hillsborough County, New Hampshire",6,139,0,12903,334519,33,011
+"Kane County, Illinois",5,64,0,5284,334519,17,089
+"Ingham County, Michigan",3,19,0,1633,334519,26,065
+"Sonoma County, California",4,173,0,21543,334519,06,097
+"Durham County, North Carolina",3,123,0,9644,334519,37,063
+"Kent County, Michigan",7,289,0,18835,334519,26,081
+"Santa Cruz County, California",3,23,0,2629,334519,06,087
+"Sedgwick County, Kansas",3,34,0,2151,334519,20,173
+"New York County, New York",5,21,0,1604,334519,36,061
+"Livingston County, Michigan",4,111,0,9405,334519,26,093
+"Fort Bend County, Texas",3,54,0,5874,334519,48,157
+"Clackamas County, Oregon",3,186,0,31138,334519,41,005
+"Douglas County, Nevada",3,66,0,8973,334519,32,005
+"Clark County, Nevada",3,107,0,8732,334519,32,003
+"Monroe County, New York",4,396,0,28747,334519,36,055
+"Wayne County, Michigan",7,765,0,54401,334519,26,163
+"Harris County, Texas",33,1727,0,175533,334519,48,201
+"Santa Clara County, California",16,980,0,93437,334519,06,085
+"Santa Barbara County, California",3,26,0,1597,334519,06,083
+"Cook County, Illinois",8,241,0,18522,334519,17,031
+"Marion County, Indiana",3,25,0,2448,334519,18,097
+"Contra Costa County, California",5,82,0,10860,334519,06,013
+"Alameda County, California",10,276,0,29083,334519,06,001
+"Los Angeles County, California",32,470,0,36725,334519,06,037
+"Montgomery County, Pennsylvania",5,201,0,16634,334519,42,091
+"Brevard County, Florida",7,318,0,35158,334519,12,009
+"Hamilton County, Ohio",6,633,0,55090,334519,39,061
+"Palm Beach County, Florida",3,103,0,6436,334519,12,099
+"Travis County, Texas",5,74,0,6234,334519,48,453
+"South Central Connecticut Planning Region, Connecticut",5,480,0,50362,334519,09,170
+"Broward County, Florida",4,75,0,10439,334519,12,011
+"Pinellas County, Florida",5,53,0,3916,334519,12,103
+"Tarrant County, Texas",5,100,0,7998,334519,48,439
+"Cuyahoga County, Ohio",11,648,0,53935,334519,39,035
+"Riverside County, California",4,63,0,4546,334519,06,065
+"Western Connecticut Planning Region, Connecticut",3,13,0,1359,334519,09,190
+"Weld County, Colorado",3,132,0,12400,334519,08,123
+"Bedford County, Virginia",3,46,0,2931,334519,51,019
+"Anne Arundel County, Maryland",3,53,0,3864,334519,24,003
+"Orange County, California",20,207,0,16205,334519,06,059
+"Fulton County, Georgia",3,116,0,23512,334519,13,121
+"Norfolk County, Massachusetts",8,929,0,93445,334519,25,021
+"Bexar County, Texas",3,30,0,1269,334519,48,029
+"Grand Traverse County, Michigan",3,90,0,5286,334519,26,055
+"Yolo County, California",3,15,0,626,334519,06,113
+"Suffolk County, Massachusetts",3,67,0,6639,334519,25,025
+"Waukesha County, Wisconsin",4,278,0,23165,334519,55,133
+"Ventura County, California",5,910,0,70015,334519,06,111
+"Williamson County, Texas",3,146,0,13063,334519,48,491
+"Larimer County, Colorado",6,273,0,24733,334519,08,069
+"Tulsa County, Oklahoma",4,94,0,9426,334519,40,143
+"Mecklenburg County, North Carolina",3,29,0,3011,334519,37,119
+"Wake County, North Carolina",4,230,0,13970,334519,37,183
+"Greene County, Ohio",3,66,0,7149,334519,39,057
+"Utah County, Utah",3,24,0,1369,334519,49,049
+"San Diego County, California",20,450,0,42683,334519,06,073
+"Miami-Dade County, Florida",4,225,0,11709,334519,12,086
+"Lake County, Illinois",3,7,0,166,334519,17,097
+"Union County, North Carolina",3,52,0,3275,334519,37,179
+"Scott County, Minnesota",3,45,0,3819,334519,27,139
+"San Bernardino County, California",4,36,0,4534,334519,06,071
+"Denver County, Colorado",3,24,0,2218,334519,08,031
+"Multnomah County, Oregon",3,3,0,238,334519,41,051
+"McHenry County, Illinois",3,22,0,1401,334519,17,111

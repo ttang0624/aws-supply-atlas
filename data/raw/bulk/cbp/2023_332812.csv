@@ -1,0 +1,279 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Orange County, California",56,892,0,51487,332812,06,059
+"Jefferson County, Colorado",5,97,0,4161,332812,08,059
+"Horry County, South Carolina",3,9,0,314,332812,45,051
+"Polk County, Wisconsin",3,171,0,8787,332812,55,095
+"Nassau County, New York",7,160,0,14399,332812,36,059
+"Dodge County, Wisconsin",4,325,0,18920,332812,55,027
+"Racine County, Wisconsin",4,82,0,4102,332812,55,101
+"Salt Lake County, Utah",11,151,0,7217,332812,49,035
+"Henry County, Virginia",3,16,0,680,332812,51,089
+"Sacramento County, California",10,48,0,2135,332812,06,067
+"Milwaukee County, Wisconsin",7,228,0,15086,332812,55,079
+"Rowan County, North Carolina",3,8,0,266,332812,37,159
+"Outagamie County, Wisconsin",9,122,0,6021,332812,55,087
+"St. Croix County, Wisconsin",6,185,0,8356,332812,55,109
+"Sauk County, Wisconsin",3,63,0,3190,332812,55,111
+"Hampden County, Massachusetts",13,261,0,15065,332812,25,013
+"Monterey County, California",3,22,0,1267,332812,06,053
+"New Castle County, Delaware",4,74,0,4711,332812,10,003
+"El Paso County, Colorado",6,40,0,1447,332812,08,041
+"Maricopa County, Arizona",34,499,0,25952,332812,04,013
+"Washington County, Oregon",11,253,0,14059,332812,41,067
+"Bristol County, Massachusetts",7,176,0,11286,332812,25,005
+"Oklahoma County, Oklahoma",10,56,0,3789,332812,40,109
+"Boulder County, Colorado",4,18,0,633,332812,08,013
+"Dallas County, Texas",17,358,0,14065,332812,48,113
+"Trumbull County, Ohio",3,75,0,4741,332812,39,155
+"Jefferson County, Kentucky",6,95,0,5805,332812,21,111
+"Yuma County, Arizona",4,32,0,881,332812,04,027
+"Essex County, Massachusetts",4,66,0,4325,332812,25,009
+"Columbia County, Pennsylvania",3,32,0,1114,332812,42,037
+"Summit County, Ohio",13,197,0,10715,332812,39,153
+"Adams County, Colorado",7,118,0,6420,332812,08,001
+"Cumberland County, Pennsylvania",3,62,0,4174,332812,42,041
+"Brazoria County, Texas",5,128,0,6173,332812,48,039
+"Hanover County, Virginia",4,71,0,5814,332812,51,085
+"Virginia Beach city, Virginia",5,12,0,519,332812,51,810
+"Clark County, Washington",6,14,0,602,332812,53,011
+"Arapahoe County, Colorado",5,33,0,2359,332812,08,005
+"Hendricks County, Indiana",3,21,0,901,332812,18,063
+"Randolph County, North Carolina",6,158,0,6000,332812,37,151
+"Bergen County, New Jersey",5,55,0,1406,332812,34,003
+"Baltimore County, Maryland",5,34,0,2274,332812,24,005
+"Monroe County, Michigan",4,209,0,13822,332812,26,115
+"Cambria County, Pennsylvania",4,113,0,3011,332812,42,021
+"Allegheny County, Pennsylvania",13,365,0,39388,332812,42,003
+"Middlesex County, Massachusetts",9,310,0,24450,332812,25,017
+"Butler County, Ohio",5,72,0,4841,332812,39,017
+"Rockingham County, New Hampshire",4,40,0,2877,332812,33,015
+"Chester County, Pennsylvania",4,86,0,5455,332812,42,029
+"Weber County, Utah",6,95,0,4967,332812,49,057
+"Washington County, Indiana",3,19,0,1402,332812,18,175
+"Allen County, Ohio",3,106,0,7297,332812,39,003
+"Centre County, Pennsylvania",4,157,0,9887,332812,42,027
+"Cobb County, Georgia",3,79,0,6987,332812,13,067
+"Shelby County, Tennessee",5,264,0,16431,332812,47,157
+"Essex County, New Jersey",4,73,0,3205,332812,34,013
+"Vanderburgh County, Indiana",3,74,0,2585,332812,18,163
+"Middlesex County, New Jersey",3,86,0,6568,332812,34,023
+"Ottawa County, Michigan",10,107,0,5081,332812,26,139
+"Butler County, Pennsylvania",3,84,0,5042,332812,42,019
+"Putnam County, Tennessee",3,25,0,1125,332812,47,141
+"Lancaster County, Pennsylvania",8,276,0,16075,332812,42,071
+"Erie County, New York",8,179,0,9431,332812,36,029
+"Iredell County, North Carolina",4,34,0,1606,332812,37,097
+"Bucks County, Pennsylvania",15,280,0,21119,332812,42,017
+"LaGrange County, Indiana",4,77,0,3564,332812,18,087
+"Erie County, Pennsylvania",8,97,0,3675,332812,42,049
+"Utah County, Utah",5,57,0,3355,332812,49,049
+"Lake County, Indiana",6,210,0,14803,332812,18,089
+"Washington County, Pennsylvania",3,98,0,6808,332812,42,125
+"Washtenaw County, Michigan",4,49,0,1901,332812,26,161
+"Denton County, Texas",3,19,0,1034,332812,48,121
+"Eaton County, Michigan",3,44,0,2372,332812,26,045
+"Westmoreland County, Pennsylvania",8,55,0,3054,332812,42,129
+"Linn County, Iowa",6,38,0,1095,332812,19,113
+"Winnebago County, Illinois",7,383,0,16505,332812,17,201
+"Wayne County, Michigan",12,206,0,10182,332812,26,163
+"Thurston County, Washington",3,24,0,1090,332812,53,067
+"Oakland County, Michigan",17,507,0,34964,332812,26,125
+"Brown County, Wisconsin",4,101,0,7203,332812,55,009
+"Meeker County, Minnesota",4,163,0,9234,332812,27,093
+"Pima County, Arizona",3,10,0,308,332812,04,019
+"Naugatuck Valley Planning Region, Connecticut",11,125,0,7627,332812,09,140
+"Allen County, Indiana",4,75,0,4214,332812,18,003
+"Greater Bridgeport Planning Region, Connecticut",3,293,0,21788,332812,09,120
+"Snohomish County, Washington",14,223,0,12429,332812,53,061
+"Capitol Planning Region, Connecticut",21,568,0,36074,332812,09,110
+"Kootenai County, Idaho",4,7,0,274,332812,16,055
+"Morris County, New Jersey",5,41,0,2385,332812,34,027
+"Miami County, Ohio",4,56,0,2724,332812,39,109
+"Gregg County, Texas",6,63,0,3407,332812,48,183
+"Clark County, Nevada",17,191,0,8032,332812,32,003
+"Hennepin County, Minnesota",11,169,0,8995,332812,27,053
+"Knox County, Tennessee",3,122,0,3688,332812,47,093
+"Suffolk County, New York",10,276,0,17384,332812,36,103
+"Hillsborough County, New Hampshire",5,244,0,8277,332812,33,011
+"Kane County, Illinois",7,142,0,10538,332812,17,089
+"Montgomery County, Ohio",12,424,0,26887,332812,39,113
+"Otter Tail County, Minnesota",3,123,0,5252,332812,27,111
+"Ector County, Texas",3,101,0,6706,332812,48,135
+"Whatcom County, Washington",4,21,0,953,332812,53,073
+"Hamilton County, Tennessee",4,50,0,4616,332812,47,065
+"Lake County, Ohio",7,102,0,5994,332812,39,085
+"Queens County, New York",5,64,0,2884,332812,36,081
+"Dakota County, Minnesota",5,272,0,16095,332812,27,037
+"Fayette County, Kentucky",3,23,0,1126,332812,21,067
+"McLennan County, Texas",4,142,0,8231,332812,48,309
+"East Baton Rouge Parish, Louisiana",5,116,0,6345,332812,22,033
+"Leavenworth County, Kansas",3,70,0,2068,332812,20,103
+"Polk County, Iowa",3,16,0,744,332812,19,153
+"Eau Claire County, Wisconsin",3,16,0,875,332812,55,035
+"Gaston County, North Carolina",4,116,0,4296,332812,37,071
+"Chippewa County, Wisconsin",3,26,0,584,332812,55,017
+"Forsyth County, North Carolina",3,28,0,1558,332812,37,067
+"Sonoma County, California",5,34,0,2005,332812,06,097
+"Caddo Parish, Louisiana",4,304,0,27368,332812,22,017
+"Kent County, Michigan",20,413,0,21965,332812,26,081
+"Jefferson County, Alabama",8,319,0,30927,332812,01,073
+"Woodbury County, Iowa",3,58,0,2760,332812,19,193
+"Dane County, Wisconsin",5,203,0,10682,332812,55,025
+"Genesee County, Michigan",3,186,0,6466,332812,26,049
+"Sedgwick County, Kansas",6,80,0,2879,332812,20,173
+"New York County, New York",4,5,0,501,332812,36,061
+"Livingston County, Michigan",5,101,0,4004,332812,26,093
+"Macomb County, Michigan",35,1195,0,59047,332812,26,099
+"Washington County, Arkansas",3,57,0,3467,332812,05,143
+"Orleans County, New York",3,88,0,4344,332812,36,073
+"DeKalb County, Georgia",3,12,0,759,332812,13,089
+"Orange County, New York",3,227,0,20172,332812,36,071
+"Clackamas County, Oregon",8,92,0,5648,332812,41,005
+"Washoe County, Nevada",4,90,0,4729,332812,32,031
+"Ellis County, Texas",3,45,0,3215,332812,48,139
+"Anoka County, Minnesota",15,238,0,11950,332812,27,003
+"El Paso County, Texas",3,11,0,297,332812,48,141
+"Duval County, Florida",8,138,0,7333,332812,12,031
+"Ramsey County, Minnesota",7,85,0,5587,332812,27,123
+"Hillsborough County, Florida",6,56,0,2896,332812,12,057
+"Mercer County, Pennsylvania",4,203,0,12080,332812,42,085
+"Volusia County, Florida",3,7,0,252,332812,12,127
+"Montgomery County, Texas",3,62,0,7636,332812,48,339
+"Waukesha County, Wisconsin",10,266,0,15147,332812,55,133
+"Providence County, Rhode Island",14,157,0,6990,332812,44,007
+"San Joaquin County, California",9,316,0,17524,332812,06,077
+"Midland County, Texas",4,73,0,5702,332812,48,329
+"Madison County, Mississippi",3,82,0,4890,332812,28,089
+"San Diego County, California",19,203,0,11979,332812,06,073
+"Passaic County, New Jersey",3,266,0,19483,332812,34,031
+"Brooke County, West Virginia",4,296,0,34933,332812,54,009
+"Tehama County, California",3,11,0,496,332812,06,103
+"Stanislaus County, California",4,16,0,737,332812,06,099
+"Bernalillo County, New Mexico",3,21,0,1155,332812,35,001
+"Howard County, Maryland",3,84,0,8535,332812,24,027
+"Tulare County, California",3,7,0,207,332812,06,107
+"Union County, New Jersey",5,203,0,10783,332812,34,039
+"Monroe County, Wisconsin",5,361,0,16538,332812,55,081
+"Steuben County, Indiana",4,132,0,6094,332812,18,151
+"Santa Barbara County, California",3,19,0,795,332812,06,083
+"Davidson County, Tennessee",4,88,0,5531,332812,47,037
+"Spokane County, Washington",5,104,0,4502,332812,53,063
+"Baltimore city, Maryland",3,56,0,3497,332812,24,510
+"Santa Clara County, California",18,310,0,15699,332812,06,085
+"LaPorte County, Indiana",4,141,0,10496,332812,18,091
+"Marion County, Indiana",10,167,0,8279,332812,18,097
+"Monroe County, New York",15,152,0,8117,332812,36,055
+"Elk County, Pennsylvania",4,163,0,8272,332812,42,047
+"Cook County, Illinois",37,958,0,60484,332812,17,031
+"Lawrence County, Pennsylvania",4,170,0,13040,332812,42,073
+"Contra Costa County, California",5,108,0,7052,332812,06,013
+"Kings County, New York",10,99,0,7254,332812,36,047
+"Flathead County, Montana",4,10,0,301,332812,30,029
+"Lehigh County, Pennsylvania",5,125,0,7855,332812,42,077
+"Sheboygan County, Wisconsin",3,23,0,1034,332812,55,117
+"Montgomery County, Pennsylvania",5,71,0,4082,332812,42,091
+"Deschutes County, Oregon",5,89,0,5037,332812,41,017
+"Los Angeles County, California",105,1480,0,82052,332812,06,037
+"Douglas County, Oregon",3,13,0,439,332812,41,019
+"Madera County, California",4,45,0,2813,332812,06,039
+"Berks County, Pennsylvania",3,17,0,896,332812,42,011
+"Guilford County, North Carolina",7,105,0,5183,332812,37,081
+"Cuyahoga County, Ohio",20,368,0,16313,332812,39,035
+"Cumberland County, Maine",4,9,0,173,332812,23,005
+"Mahoning County, Ohio",6,102,0,7347,332812,39,099
+"Polk County, Florida",6,59,0,4041,332812,12,105
+"Alamance County, North Carolina",7,172,0,8869,332812,37,001
+"Rockwall County, Texas",3,10,0,318,332812,48,397
+"Sarpy County, Nebraska",3,21,0,991,332812,31,153
+"Brevard County, Florida",5,28,0,1612,332812,12,009
+"Shelby County, Alabama",3,10,0,541,332812,01,117
+"Hamilton County, Ohio",10,306,0,23674,332812,39,061
+"Palm Beach County, Florida",8,60,0,3252,332812,12,099
+"Medina County, Ohio",4,87,0,3871,332812,39,103
+"Broward County, Florida",7,45,0,2456,332812,12,011
+"South Central Connecticut Planning Region, Connecticut",10,304,0,21486,332812,09,170
+"Pasco County, Florida",4,8,0,265,332812,12,101
+"Camden County, New Jersey",3,33,0,1929,332812,34,007
+"Pinellas County, Florida",8,79,0,4029,332812,12,103
+"Lucas County, Ohio",3,106,0,5880,332812,39,095
+"Tarrant County, Texas",17,429,0,24192,332812,48,439
+"Lorain County, Ohio",6,173,0,8111,332812,39,093
+"Darke County, Ohio",3,111,0,6712,332812,39,037
+"Riverside County, California",15,198,0,18845,332812,06,065
+"Brunswick County, North Carolina",3,15,0,579,332812,37,019
+"Travis County, Texas",7,90,0,4578,332812,48,453
+"Placer County, California",3,19,0,1041,332812,06,061
+"Tippecanoe County, Indiana",3,133,0,5523,332812,18,157
+"Parker County, Texas",3,9,0,367,332812,48,367
+"Orange County, Florida",7,26,0,1531,332812,12,095
+"Mobile County, Alabama",5,124,0,6802,332812,01,097
+"Forsyth County, Georgia",3,11,0,512,332812,13,117
+"Stark County, Ohio",10,238,0,14213,332812,39,151
+"Norfolk County, Massachusetts",8,176,0,12065,332812,25,021
+"Bowie County, Texas",4,45,0,1869,332812,48,037
+"Ada County, Idaho",4,45,0,1536,332812,16,001
+"Sherburne County, Minnesota",3,106,0,5703,332812,27,141
+"Kaufman County, Texas",4,54,0,1919,332812,48,257
+"Plymouth County, Massachusetts",4,718,0,46067,332812,25,023
+"Columbiana County, Ohio",3,52,0,3046,332812,39,029
+"Bexar County, Texas",9,254,0,7030,332812,48,029
+"Johnson County, Texas",3,28,0,1746,332812,48,251
+"Gwinnett County, Georgia",8,34,0,1232,332812,13,135
+"Kalamazoo County, Michigan",5,107,0,4654,332812,26,077
+"Jefferson County, Texas",3,59,0,3105,332812,48,245
+"Jackson County, Michigan",6,44,0,2978,332812,26,075
+"Harris County, Texas",62,1720,0,108827,332812,48,201
+"Franklin County, Missouri",3,79,0,4219,332812,29,071
+"Cass County, North Dakota",3,23,0,1471,332812,38,017
+"Richland County, Ohio",8,181,0,9117,332812,39,139
+"Ventura County, California",10,178,0,6804,332812,06,111
+"Worcester County, Massachusetts",4,127,0,9914,332812,25,027
+"Winnebago County, Wisconsin",4,130,0,7279,332812,55,139
+"Alameda County, California",13,391,0,30865,332812,06,001
+"Spartanburg County, South Carolina",5,148,0,9264,332812,45,083
+"Williamson County, Texas",4,56,0,2185,332812,48,491
+"Mesa County, Colorado",4,22,0,885,332812,08,077
+"Fresno County, California",9,74,0,3585,332812,06,019
+"Larimer County, Colorado",4,13,0,521,332812,08,069
+"Butler County, Iowa",3,30,0,1436,332812,19,023
+"Berrien County, Michigan",7,230,0,11010,332812,26,021
+"Douglas County, Nebraska",4,7,0,199,332812,31,055
+"Greenville County, South Carolina",6,323,0,16230,332812,45,045
+"Tulsa County, Oklahoma",13,227,0,13147,332812,40,143
+"Mecklenburg County, North Carolina",6,39,0,1622,332812,37,119
+"Dubuque County, Iowa",3,41,0,1542,332812,19,061
+"Wake County, North Carolina",5,83,0,8041,332812,37,183
+"Lincoln County, North Carolina",3,66,0,3416,332812,37,109
+"Boone County, Indiana",3,124,0,7873,332812,18,011
+"Kosciusko County, Indiana",7,163,0,6504,332812,18,085
+"Pierce County, Washington",6,107,0,4435,332812,53,053
+"Dubois County, Indiana",3,13,0,637,332812,18,037
+"Geauga County, Ohio",3,93,0,6772,332812,39,055
+"Miami-Dade County, Florida",13,188,0,8412,332812,12,086
+"Will County, Illinois",6,80,0,4260,332812,17,197
+"DeKalb County, Indiana",3,69,0,4161,332812,18,033
+"St. Charles County, Missouri",3,19,0,720,332812,29,183
+"Anderson County, South Carolina",3,13,0,837,332812,45,007
+"St. Louis County, Missouri",9,96,0,6398,332812,29,189
+"Tazewell County, Illinois",3,147,0,5903,332812,17,179
+"Martin County, Florida",4,22,0,1165,332812,12,085
+"San Luis Obispo County, California",3,18,0,1100,332812,06,079
+"Washington County, Wisconsin",7,376,0,21400,332812,55,131
+"Lake County, Illinois",3,3,0,131,332812,17,097
+"Elkhart County, Indiana",16,369,0,19414,332812,18,039
+"Wright County, Minnesota",3,19,0,1079,332812,27,171
+"Northampton County, Pennsylvania",7,57,0,2661,332812,42,095
+"King County, Washington",10,98,0,4056,332812,53,033
+"St. Joseph County, Indiana",8,385,0,36312,332812,18,141
+"San Mateo County, California",3,12,0,639,332812,06,081
+"San Bernardino County, California",22,361,0,18678,332812,06,071
+"Franklin County, Ohio",4,196,0,18133,332812,39,049
+"Porter County, Indiana",4,127,0,12763,332812,18,127
+"Jackson County, Missouri",12,93,0,4804,332812,29,095
+"DuPage County, Illinois",16,780,0,41562,332812,17,043
+"Madison County, Illinois",4,171,0,22381,332812,17,119
+"Lane County, Oregon",5,25,0,1143,332812,41,039
+"Denver County, Colorado",4,108,0,6744,332812,08,031
+"Jackson County, Oregon",5,17,0,760,332812,41,029
+"Multnomah County, Oregon",10,205,0,12458,332812,41,051
+"McHenry County, Illinois",4,22,0,1057,332812,17,111

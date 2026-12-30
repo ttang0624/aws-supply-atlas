@@ -1,0 +1,88 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Mobile County, Alabama",5,878,0,131594,325199,01,097
+"Tuscaloosa County, Alabama",3,85,0,7328,325199,01,125
+"Maricopa County, Arizona",3,48,0,3279,325199,04,013
+"Alameda County, California",5,207,0,26555,325199,06,001
+"Contra Costa County, California",3,592,0,104317,325199,06,013
+"Los Angeles County, California",12,252,0,24712,325199,06,037
+"Orange County, California",5,43,0,3436,325199,06,059
+"Sacramento County, California",4,14,0,1474,325199,06,067
+"San Bernardino County, California",5,56,0,4280,325199,06,071
+"San Diego County, California",7,1133,0,120600,325199,06,073
+"Santa Clara County, California",5,4533,0,610576,325199,06,085
+"Adams County, Colorado",4,40,0,2481,325199,08,001
+"Weld County, Colorado",3,79,0,7126,325199,08,123
+"Capitol Planning Region, Connecticut",4,107,0,12265,325199,09,110
+"Western Connecticut Planning Region, Connecticut",3,443,0,55636,325199,09,190
+"New Castle County, Delaware",4,320,0,35946,325199,10,003
+"Alachua County, Florida",3,171,0,15173,325199,12,001
+"Escambia County, Florida",3,17,0,1798,325199,12,033
+"Sarasota County, Florida",3,12,0,1015,325199,12,115
+"Gwinnett County, Georgia",5,44,0,4500,325199,13,135
+"Cook County, Illinois",7,502,0,58816,325199,17,031
+"DuPage County, Illinois",6,675,0,68670,325199,17,043
+"Lake County, Illinois",5,194,0,21505,325199,17,097
+"Marshall County, Indiana",3,52,0,5045,325199,18,099
+"Johnson County, Kansas",3,176,0,15754,325199,20,091
+"Jefferson County, Kentucky",6,165,0,19461,325199,21,111
+"Marshall County, Kentucky",7,736,0,88307,325199,21,157
+"Ascension Parish, Louisiana",5,2343,0,316070,325199,22,005
+"Calcasieu Parish, Louisiana",5,906,0,107022,325199,22,019
+"East Baton Rouge Parish, Louisiana",4,224,0,39896,325199,22,033
+"Iberville Parish, Louisiana",3,176,0,24706,325199,22,047
+"St. Charles Parish, Louisiana",3,281,0,43300,325199,22,089
+"Baltimore County, Maryland",4,191,0,14746,325199,24,005
+"Essex County, Massachusetts",4,609,0,98911,325199,25,009
+"Middlesex County, Massachusetts",3,287,0,33883,325199,25,017
+"Midland County, Michigan",3,1561,0,158834,325199,26,111
+"Muskegon County, Michigan",3,137,0,11904,325199,26,121
+"Oakland County, Michigan",3,133,0,10341,325199,26,125
+"Wayne County, Michigan",6,66,0,5388,325199,26,163
+"Washington County, Nebraska",3,367,0,33291,325199,31,177
+"Bergen County, New Jersey",7,416,0,38963,325199,34,003
+"Burlington County, New Jersey",3,42,0,3458,325199,34,005
+"Essex County, New Jersey",7,282,0,26704,325199,34,013
+"Middlesex County, New Jersey",6,724,0,89474,325199,34,023
+"Morris County, New Jersey",4,1359,0,179334,325199,34,027
+"Passaic County, New Jersey",5,23,0,2638,325199,34,031
+"Somerset County, New Jersey",4,110,0,11911,325199,34,035
+"Union County, New Jersey",3,426,0,50724,325199,34,039
+"Niagara County, New York",6,663,0,55385,325199,36,063
+"Suffolk County, New York",4,137,0,9781,325199,36,103
+"Guilford County, North Carolina",5,205,0,16909,325199,37,081
+"Wake County, North Carolina",4,728,0,89733,325199,37,183
+"Cuyahoga County, Ohio",11,973,0,123702,325199,39,035
+"Franklin County, Ohio",3,51,0,5186,325199,39,049
+"Hamilton County, Ohio",5,801,0,73994,325199,39,061
+"Lake County, Ohio",3,50,0,5943,325199,39,085
+"Montgomery County, Ohio",3,234,0,20258,325199,39,113
+"Summit County, Ohio",3,270,0,20998,325199,39,153
+"Tuscarawas County, Ohio",3,322,0,28922,325199,39,157
+"Oklahoma County, Oklahoma",3,21,0,2385,325199,40,109
+"Multnomah County, Oregon",3,31,0,4025,325199,41,051
+"Bucks County, Pennsylvania",3,262,0,25329,325199,42,017
+"Chester County, Pennsylvania",4,120,0,13121,325199,42,029
+"Delaware County, Pennsylvania",6,90,0,7554,325199,42,045
+"Lackawanna County, Pennsylvania",3,49,0,5763,325199,42,069
+"Lehigh County, Pennsylvania",3,65,0,5634,325199,42,077
+"Montgomery County, Pennsylvania",4,308,0,32273,325199,42,091
+"Northampton County, Pennsylvania",3,33,0,4875,325199,42,095
+"Greenville County, South Carolina",3,3,0,404,325199,45,045
+"Spartanburg County, South Carolina",3,184,0,19360,325199,45,083
+"Shelby County, Tennessee",8,610,0,61593,325199,47,157
+"Brazoria County, Texas",11,2263,0,295756,325199,48,039
+"Dallas County, Texas",5,224,0,24417,325199,48,113
+"Fort Bend County, Texas",3,198,0,14996,325199,48,157
+"Galveston County, Texas",3,483,0,66064,325199,48,167
+"Harris County, Texas",55,5634,0,883102,325199,48,201
+"Jefferson County, Texas",8,1494,0,204750,325199,48,245
+"Matagorda County, Texas",3,305,0,27805,325199,48,321
+"Midland County, Texas",6,135,0,10708,325199,48,329
+"Tarrant County, Texas",5,86,0,6588,325199,48,439
+"Travis County, Texas",3,46,0,7516,325199,48,453
+"Utah County, Utah",4,194,0,11936,325199,49,049
+"King County, Washington",3,23,0,1882,325199,53,033
+"Kanawha County, West Virginia",5,269,0,27549,325199,54,039
+"Milwaukee County, Wisconsin",5,834,0,42037,325199,55,079
+"Sheboygan County, Wisconsin",3,523,0,12467,325199,55,117
+"Laramie County, Wyoming",3,96,0,10912,325199,56,021

@@ -1,0 +1,107 @@
+id,name,level,parents,hs2022,naics2022,expected_fit,ai_specific,notes
+facility,Hyperscale / AI datacenter campus,facility,,,518210,,no,"Root. 518210 is the using industry (data processing, hosting); not a product code"
+sys_compute,Compute (IT equipment),system,facility,,,,no,
+sys_network,Networking,system,facility,,,,no,
+sys_power,Power & electrical distribution (on-site),system,facility,,,,no,
+sys_cooling,Cooling & thermal management,system,facility,,,,no,
+sys_construct,Building shell & construction,system,facility,,,,no,
+sys_grid,Grid connection & generation,system,facility,,,,no,Boundary question: utility-side assets and PPA-backed generation
+ai_server,AI accelerator server (GPU / Trainium node),component,sys_compute,847150,334111,approximate,yes,847150 = all processing units; no split by accelerator content or value
+gp_server,General-purpose CPU server,component,sys_compute,847150,334111,approximate,no,Same code as AI servers
+storage_sys,Storage servers & arrays,component,sys_compute,847170,334112,approximate,no,
+rack,Server racks & enclosures,component,sys_compute,940320;732690,332322,poor,no,"Racks classified variously as metal furniture, steel articles or computer parts"
+server_psu,Server power supply / power shelf,intermediate,ai_server;gp_server,850440,335999,poor,no,"850440 static converters lumps PSUs with UPS, inverters, chargers"
+gpu,GPU / AI accelerator (packaged),intermediate,ai_server,854231;847330,334413,poor,yes,854231 = all processors & controllers; accelerator modules also enter as computer parts (847330)
+cpu,Server CPU,intermediate,ai_server;gp_server,854231,334413,poor,no,Same code as GPUs and microcontrollers
+hbm,High-bandwidth memory (HBM stacks),intermediate,gpu,854232,334413,poor,yes,Indistinguishable from commodity DRAM in 854232
+dram,Server DRAM modules,intermediate,ai_server;gp_server,847330;854232,334413,approximate,no,"Modules usually under 847330, chips under 854232"
+ssd,Solid-state drives / NAND flash,intermediate,storage_sys;ai_server;gp_server,852351;854232,334112,approximate,no,
+hdd,Hard disk drives,intermediate,storage_sys,847170,334112,approximate,no,Shares 847170 with all storage units
+pcba,Server motherboard / accelerator baseboard (assembled),intermediate,ai_server;gp_server;switch,847330,334418,approximate,no,
+bare_pcb,Bare printed circuit board (high layer count),intermediate,pcba,853400,334412,approximate,no,No split by layer count or HDI
+ic_substrate,IC package substrate (ABF / BT),intermediate,gpu;cpu;switch_asic,853400,334412,poor,yes,No dedicated code; shares 853400 with all bare PCBs. Classification gap
+adv_pkg,Advanced packaging (2.5D / CoWoS-type),intermediate,gpu;hbm,,334413,poor,yes,"A process, not a traded product; silicon interposers fall inside 8542. Classification gap"
+logic_wafer,Leading-edge logic wafer fabrication (<=5nm),intermediate,gpu;cpu;switch_asic,854231,334413,poor,yes,Processed uncut wafers classify as ICs (HS note 8542); no process-node split. Classification gap
+mem_wafer,DRAM / NAND wafer fabrication,intermediate,hbm;dram;ssd,854232,334413,poor,no,
+passives,Passive components (MLCC & tantalum capacitors & inductors),intermediate,pcba;server_psu,853224;853221;850450,334416,approximate,no,
+connectors,High-speed board connectors,intermediate,pcba,853669,334417,approximate,no,
+si_wafer,Prime polished silicon wafers (300mm),intermediate,logic_wafer;mem_wafer,381800,334413,approximate,no,3818 doped elements in wafer form; includes non-semiconductor-grade and other diameters
+photoresist,Photoresists & lithography materials,intermediate,logic_wafer;mem_wafer,370790,325992,poor,no,No dedicated code; shares 370790 with photographic chemicals
+wet_chem,High-purity process chemicals (HF / H2SO4 / H2O2),intermediate,logic_wafer;mem_wafer,281111;280700;284700,325180,approximate,no,No electronic-grade vs industrial-grade split. Classification gap
+spec_gas,Electronic specialty gases (NF3 / WF6 / etc.),intermediate,logic_wafer;mem_wafer,281290;282619,325120,poor,no,
+fab_tools,Semiconductor fab equipment (lithography / deposition / etch),intermediate,logic_wafer;mem_wafer,848620,333242,approximate,no,"Capital good of the fab, one level only (boundary)"
+abf_film,Build-up dielectric film,intermediate,ic_substrate,392099,326113,poor,yes,Specialty resin film under generic plastic-film code
+ccl,Copper-clad laminate,intermediate,bare_pcb;ic_substrate,741021,326130,approximate,no,
+cu_foil,Electrodeposited copper foil,intermediate,ccl,741011,331420,approximate,no,
+glass_cloth,E-glass / low-Dk glass fiber cloth,intermediate,ccl,701963,327212,approximate,no,
+switch,Datacenter switches & routers (Ethernet / InfiniBand),component,sys_network,851762,334210,approximate,no,"851762 includes all data-network apparatus, also home routers"
+transceiver,Optical transceivers (400G / 800G / 1.6T),component,sys_network,851762;851779,334210,poor,yes,Classified variably as apparatus or parts
+fiber_cable,Fiber-optic cable,component,sys_network,854470,335921,exact,no,
+dac_cable,Copper interconnect cables (DAC / AEC),component,sys_network,854442,335929,approximate,no,
+switch_asic,Switch ASIC,intermediate,switch,854231;854239,334413,poor,yes,
+laser,Laser diodes & photonic ICs (InP / silicon photonics),intermediate,transceiver,854149,334413,poor,yes,8541.49 'other photosensitive devices'; silicon photonics may sit in 8542
+optical_fiber,Optical fiber & preform,intermediate,fiber_cable,900110,327212,approximate,no,
+inp_wafer,Indium phosphide / GaAs substrates,intermediate,laser,381800,334413,poor,no,Shares 381800 with silicon wafers
+hv_xfmr,Substation power transformer (>10 MVA),component,sys_power;sys_grid,850423,335311,exact,no,Size band in code matches the product
+mv_xfmr,Medium-voltage distribution transformer,component,sys_power,850422;850433,335311,approximate,no,
+switchgear,MV / LV switchgear & switchboards,component,sys_power,853720;853710,335313,approximate,no,
+breakers,Circuit breakers,intermediate,switchgear,853521;853529;853620,335313,approximate,no,
+ups,Uninterruptible power supply systems,component,sys_power,850440,335999,poor,no,"Same code as server PSUs, inverters, chargers. Classification gap"
+pdu_busway,PDUs / busway / remote power panels,component,sys_power,853710;853690,335313,poor,no,
+genset,Diesel backup generator sets,component,sys_power,850213,335312,approximate,no,850213 = diesel gensets >375 kVA; matches datacenter class (1.5-3 MW)
+mv_cable,Medium & high-voltage power cable,component,sys_power;sys_grid,854460,335929,approximate,no,
+lv_cable,Low-voltage building wire & cable,component,sys_power,854449,335929,approximate,no,
+power_semi,Power semiconductors (IGBT / SiC MOSFET),intermediate,ups;server_psu;solar_pv;bess,854129,334413,approximate,no,No SiC vs silicon split
+battery_li,Lithium-ion battery packs (UPS / BBU / BESS),intermediate,ups;ai_server;bess,850760,335910,approximate,no,
+battery_pb,Lead-acid (VRLA) batteries,intermediate,ups,850720,335910,approximate,no,
+goes,Grain-oriented electrical steel,intermediate,hv_xfmr;mv_xfmr,722511;722611,331110,exact,no,
+xfmr_oil,Transformer insulating oil / ester fluid,intermediate,hv_xfmr;mv_xfmr,271019;151800,324191,poor,no,Mineral insulating oil sits inside 'other heavy oils'
+bushings,Transformer bushings & tap changers,intermediate,hv_xfmr,853590;854690,335313,poor,no,
+cu_wire,Copper wire & winding (magnet) wire,intermediate,hv_xfmr;mv_xfmr;mv_cable;lv_cable;genset;chiller,740811;854411,331420;335929,approximate,no,
+engine,Large reciprocating diesel engines,intermediate,genset,840890,333618,approximate,no,
+alternator,Alternators (>750 kVA),intermediate,genset,850164,335312,approximate,no,
+steel,Carbon steel (flat & long products),intermediate,struct_steel;rebar;rack;switchgear;hv_xfmr;transmission,720851;721420,331110,approximate,no,Representative codes only; steel spans many HS headings
+chiller,Chillers (air- / water-cooled),component,sys_cooling,841869,333415,approximate,no,
+crah,CRAH / CRAC units & fan walls,component,sys_cooling,841582;841583,333415,approximate,no,
+cooling_tower,Cooling towers & dry coolers,component,sys_cooling,841989,333415,poor,no,
+cdu,Liquid-cooling coolant distribution units,component,sys_cooling;ai_server,841950,333415,poor,yes,New product (2023+) with no code; falls in generic heat exchangers. Classification gap
+cold_plate,Direct-to-chip cold plates & manifolds,intermediate,cdu;ai_server,841950;847330,332999,poor,yes,
+compressor,Refrigeration compressors,intermediate,chiller;crah,841430,333415,approximate,no,
+pumps,Centrifugal pumps,intermediate,chiller;cdu;cooling_tower,841370,333914,approximate,no,
+fans,Industrial fans & EC motors,intermediate,crah;cooling_tower;ai_server,841459,333413,approximate,no,
+heat_exch,Heat exchangers & coils,intermediate,chiller;crah;cdu,841950,332410,approximate,no,
+refrigerant,Refrigerants (HFC / HFO),intermediate,chiller;crah,290345;290351,325120,approximate,no,
+cu_tube,Copper tube,intermediate,heat_exch;cold_plate,741110,331420,approximate,no,
+struct_steel,Fabricated structural steel,component,sys_construct,730890,332312,approximate,no,
+concrete,Ready-mix & precast concrete,component,sys_construct,382450;681091,327320;327390,poor,no,Ready-mix is essentially untraded; local production
+rebar,Reinforcing bar,intermediate,concrete,721420,331110,exact,no,
+cement,Portland cement,intermediate,concrete,252329,327310,exact,no,
+aggregates,Crushed stone & sand,raw material,concrete,251710;250510,212321;212312,approximate,no,
+fire_supp,Fire detection & suppression systems,component,sys_construct,842410;853110,333998;334290,approximate,no,
+construction_svc,"General contracting, electrical & mechanical installation",component,sys_construct,,236220;238210;238220,,no,Services: no HS code. Largest cost share of the shell; outside trade data
+transmission,Transmission lines & utility substations,component,sys_grid,730820;761410,237130,poor,no,Built on site; codes capture towers and conductor only
+gas_turbine,Gas turbines (CCGT / peakers),component,sys_grid,841182,333611,approximate,no,
+solar_pv,Solar PV modules,component,sys_grid,854143,334413,exact,no,
+wind,Wind turbine generator sets,component,sys_grid,850231,333611,approximate,no,
+bess,Grid-scale battery storage,component,sys_grid,850760,335910,approximate,no,Same code as all Li-ion batteries
+nuclear,Nuclear (SMR) reactors & fuel,component,sys_grid,840110;284420,332410;325180,approximate,no,"Emerging (announced, not built)"
+polysilicon,Polysilicon,intermediate,si_wafer;solar_pv,280461,325180,approximate,no,No electronic-grade vs solar-grade split. Classification gap
+quartz,High-purity quartz,raw material,polysilicon;optical_fiber,250610,212322,approximate,no,
+cu_refined,Refined copper (cathode),intermediate,cu_wire;cu_foil;cu_tube;pcba,740311,331420,exact,no,
+cu_ore,Copper ores & concentrates,raw material,cu_refined,260300,212230,exact,no,
+aluminium,Unwrought aluminium,intermediate,transmission;mv_cable;heat_exch;rack,760110,331313,exact,no,
+bauxite,Bauxite,raw material,aluminium,260600,212290,exact,no,
+iron_ore,Iron ore,raw material,steel;goes,260111,212210,exact,no,
+gallium_germanium,"Gallium, germanium, indium (unwrought)",raw material,logic_wafer;inp_wafer;optical_fiber;power_semi,811292,331410,poor,no,Single HS6 lumps several minor metals; USGS needed for production
+tantalum,Tantalum,raw material,passives,810320,331410,approximate,no,
+rare_earths,Rare-earth metals (magnets),raw material,fans;wind;pumps,280530,331410,approximate,no,
+helium,Helium,raw material,logic_wafer;mem_wafer;optical_fiber,280429,325120,poor,no,"Shares 280429 with neon, krypton, xenon"
+neon,Neon (lithography laser gas),raw material,fab_tools,280429,325120,poor,no,Shares 280429 with helium
+fluorspar,Acid-grade fluorspar,raw material,wet_chem;spec_gas;refrigerant,252922,212390,exact,no,
+lithium,Lithium carbonate & hydroxide,raw material,battery_li,283691;282520,325180,exact,no,
+graphite,Graphite (natural & synthetic),raw material,battery_li,250410;380110,212390;335991,approximate,no,
+nickel_cobalt,Nickel & cobalt (unwrought),raw material,battery_li,750210;810520,331410,approximate,no,
+lead,Refined lead,raw material,battery_pb,780110,331410,approximate,no,
+tin,Tin (solder),raw material,pcba,800110,331410,approximate,no,
+gold,Gold (bonding & plating),raw material,pcba;connectors,710812,212220,approximate,no,
+tungsten,Tungsten ores,raw material,spec_gas,261100,212290,approximate,no,

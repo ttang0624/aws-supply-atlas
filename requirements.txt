@@ -1,0 +1,8 @@
+pandas>=2.2
+pyarrow
+openpyxl
+networkx
+requests
+python-dotenv
+# Optional, only for code/wrds_aws_links.py (needs a WRDS account):
+# wrds

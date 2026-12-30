@@ -1,0 +1,17 @@
+NAME,ESTAB,EMP,EMP_N,PAYANN,NAICS2017,state,county
+"Los Angeles County, California",3,77,0,8267,333612,06,037
+"Cook County, Illinois",11,386,0,34025,333612,17,031
+"DuPage County, Illinois",7,223,0,19039,333612,17,043
+"Winnebago County, Illinois",5,264,0,18613,333612,17,201
+"Macomb County, Michigan",6,300,0,20956,333612,26,099
+"Jackson County, Missouri",3,20,0,1692,333612,29,095
+"Erie County, New York",3,115,0,7884,333612,36,029
+"Nassau County, New York",3,209,0,14247,333612,36,059
+"Niagara County, New York",3,126,0,8823,333612,36,063
+"Cuyahoga County, Ohio",4,286,0,23816,333612,39,035
+"Lake County, Ohio",3,28,0,1421,333612,39,085
+"Montgomery County, Pennsylvania",3,38,0,2614,333612,42,091
+"Spartanburg County, South Carolina",3,558,0,41344,333612,45,083
+"Dallas County, Texas",3,113,0,7300,333612,48,113
+"Lubbock County, Texas",3,67,0,2684,333612,48,303
+"Milwaukee County, Wisconsin",5,371,0,24659,333612,55,079
